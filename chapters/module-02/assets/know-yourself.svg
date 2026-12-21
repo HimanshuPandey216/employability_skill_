@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Student reflecting on personal strengths and interests">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF8EB"/>
+      <stop offset="55%" stop-color="#F7FBFF"/>
+      <stop offset="100%" stop-color="#EAF3FF"/>
+    </linearGradient>
+    <linearGradient id="jacket" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#315DA8"/>
+      <stop offset="100%" stop-color="#1E3F70"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFC857" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#FF8066" stop-opacity="0.06"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <!-- Soft decorative aura -->
+  <circle cx="400" cy="295" r="215" fill="url(#glow)"/>
+  <circle cx="400" cy="295" r="245" fill="none" stroke="#315DA8" stroke-width="2" stroke-dasharray="9 9" opacity="0.24"/>
+  <circle cx="140" cy="110" r="18" fill="#FFC857" opacity="0.35"/>
+  <circle cx="660" cy="490" r="26" fill="#1FA8A0" opacity="0.22"/>
+  <circle cx="690" cy="130" r="12" fill="#FF8066" opacity="0.4"/>
+
+  <!-- Orbiting strength icons -->
+  <!-- Palette (top-left) -->
+  <g transform="translate(135,195)">
+    <rect x="-36" y="-36" width="72" height="72" rx="22" fill="#FFFFFF" stroke="#142D52" stroke-width="2.5"/>
+    <path d="M-16 0C-16 -12 -6 -19 7 -18C18 -17 22 -8 20 -2C19 2 13 2 12 6C11 10 15 16 7 18C-8 20 -16 10 -16 0Z" fill="#FFC857" stroke="#142D52" stroke-width="2"/>
+    <circle cx="-5" cy="-7" r="3" fill="#FF8066"/>
+    <circle cx="5" cy="-9" r="3" fill="#315DA8"/>
+    <circle cx="11" cy="-2" r="3" fill="#1FA8A0"/>
+  </g>
+  <!-- Star (top) -->
+  <g transform="translate(400,66)">
+    <circle r="30" fill="#FFF1CC" stroke="#142D52" stroke-width="2.5"/>
+    <path d="M0 -15L4.4 -5L15.2 -3.8L7.2 3.5L9.4 14.2L0 8.8L-9.4 14.2L-7.2 3.5L-15.2 -3.8L-4.4 -5Z" fill="#FFC857" stroke="#142D52" stroke-width="2" stroke-linejoin="round"/>
+  </g>
+  <!-- Lightbulb (top-right) -->
+  <g transform="translate(658,195)">
+    <rect x="-36" y="-36" width="72" height="72" rx="22" fill="#FFFFFF" stroke="#142D52" stroke-width="2.5"/>
+    <path d="M0 -19C-9 -19 -15 -12 -15 -4C-15 2 -11 7 -7 10V16H7V10C11 7 15 2 15 -4C15 -12 9 -19 0 -19Z" fill="#FFC857" stroke="#142D52" stroke-width="2"/>
+    <rect x="-6" y="16" width="12" height="6" rx="2" fill="#315DA8"/>
+  </g>
+  <!-- Music Note (bottom-left) -->
+  <g transform="translate(155,390)">
+    <rect x="-34" y="-34" width="68" height="68" rx="20" fill="#E0F7F5" stroke="#142D52" stroke-width="2.5"/>
+    <path d="M-8 10V-12L12 -16V6" fill="none" stroke="#142D52" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-12" cy="11" r="6" fill="#FF8066" stroke="#142D52" stroke-width="2"/>
+    <circle cx="8" cy="7" r="6" fill="#FF8066" stroke="#142D52" stroke-width="2"/>
+  </g>
+  <!-- Compass (bottom-right) -->
+  <g transform="translate(642,390)">
+    <rect x="-34" y="-34" width="68" height="68" rx="20" fill="#FFE6E0" stroke="#142D52" stroke-width="2.5"/>
+    <circle r="18" fill="#FFFFFF" stroke="#142D52" stroke-width="2.2"/>
+    <polygon points="9,-9 3,3 -9,9 -3,-3" fill="#FF8066" stroke="#142D52" stroke-width="1.8" stroke-linejoin="round"/>
+    <circle r="2.6" fill="#142D52"/>
+  </g>
+
+  <!-- Floating sparkles -->
+  <path d="M265 110L270 122L282 127L270 132L265 144L260 132L248 127L260 122Z" fill="#FF8066"/>
+  <path d="M540 105L544 115L554 119L544 123L540 133L536 123L526 119L536 115Z" fill="#1FA8A0"/>
+
+  <!-- Central Reflective Indian Student -->
+  <!-- Desk edge -->
+  <rect x="200" y="458" width="400" height="24" rx="12" fill="#E8C99B" stroke="#142D52" stroke-width="2.5"/>
+  <rect x="220" y="482" width="360" height="118" fill="#F3E2C7" stroke="#142D52" stroke-width="2.5"/>
+
+  <!-- Shoulders & Torso -->
+  <path d="M292 458C292 385 335 344 400 344C465 344 508 385 508 458Z" fill="url(#jacket)" stroke="#142D52" stroke-width="3"/>
+  <path d="M366 348L400 412L434 348Z" fill="#FFFFFF" stroke="#142D52" stroke-width="2.5" stroke-linejoin="round"/>
+
+  <!-- Neck & Face -->
+  <rect x="380" y="308" width="40" height="46" rx="14" fill="#D9986A" stroke="#142D52" stroke-width="2.8"/>
+  <ellipse cx="400" cy="260" rx="54" ry="62" fill="#E2A476" stroke="#142D52" stroke-width="3"/>
+  <!-- Hair -->
+  <path d="M342 254C338 205 365 182 404 182C445 182 468 212 458 260C450 232 428 220 398 218C370 216 352 232 342 254Z" fill="#182742" stroke="#142D52" stroke-width="2.5"/>
+  <circle cx="348" cy="264" r="9" fill="#E2A476" stroke="#142D52" stroke-width="2.5"/>
+  <circle cx="452" cy="264" r="9" fill="#E2A476" stroke="#142D52" stroke-width="2.5"/>
+  <!-- Eyes & warm smile -->
+  <circle cx="381" cy="260" r="4.5" fill="#142D52"/>
+  <circle cx="419" cy="260" r="4.5" fill="#142D52"/>
+  <path d="M372 246Q381 240 390 245" fill="none" stroke="#142D52" stroke-width="3" stroke-linecap="round"/>
+  <path d="M410 245Q419 240 428 246" fill="none" stroke="#142D52" stroke-width="3" stroke-linecap="round"/>
+  <path d="M383 284Q400 299 417 284" fill="none" stroke="#142D52" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Subtle blush -->
+  <ellipse cx="368" cy="274" rx="7" ry="4" fill="#FF8066" opacity="0.35"/>
+  <ellipse cx="432" cy="274" rx="7" ry="4" fill="#FF8066" opacity="0.35"/>
+
+  <!-- Open Reflection Journal -->
+  <g transform="translate(400,452)">
+    <path d="M-112 8C-65 -8 -18 -4 0 10C18 -4 65 -8 112 8L102 48C58 34 18 38 0 50C-18 38 -58 34 -102 48Z" fill="#FFFFFF" stroke="#142D52" stroke-width="2.8" stroke-linejoin="round"/>
+    <line x1="0" y1="10" x2="0" y2="50" stroke="#315DA8" stroke-width="2.6"/>
+    <path d="M-84 15Q-48 8 -18 16M-80 27Q-46 21 -18 28" fill="none" stroke="#CBD8EC" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M18 16Q48 8 84 15M18 28Q46 21 80 27" fill="none" stroke="#CBD8EC" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <!-- Hands holding pen -->
+  <ellipse cx="316" cy="452" rx="18" ry="12" fill="#E2A476" stroke="#142D52" stroke-width="2.5"/>
+  <ellipse cx="484" cy="448" rx="18" ry="12" fill="#E2A476" stroke="#142D52" stroke-width="2.5"/>
+  <rect x="466" y="405" width="9" height="44" rx="4" transform="rotate(28 470 427)" fill="#FFC857" stroke="#142D52" stroke-width="2.2"/>
+</svg>

@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grammar Academy — SkillQuest</title>
+  <meta name="description" content="Build Better English. Speak with Confidence. Write with Clarity. Complete 17-module interactive English Grammar Academy with all 12 tenses, speaking studio, writing studio, and practice tools." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/design-system.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="grammar.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header id="site-header" class="site-header">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand-logo" aria-label="SkillQuest Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#FFC857"/><path d="M16 9.5L18.7 13.8L23 16L18.7 18.2L16 22.5L13.3 18.2L9 16L13.3 13.8L16 9.5Z" fill="#FF8066"/><circle cx="16" cy="16" r="2.6" fill="#FFFFFF"/></svg></span>
+        <span class="brand-text"><span class="brand-name">Skill<span>Quest</span></span><span class="brand-tagline">Learn Today. Lead Tomorrow.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Grammar Academy Navigation">
+        <a href="../index.html" class="nav-link">SkillQuest Home</a>
+        <a href="index.html" class="nav-link is-active">Grammar Academy</a>
+        <a href="tenses.html" class="nav-link">12 Tenses</a>
+        <a href="speaking.html" class="nav-link">Speaking</a>
+        <a href="writing.html" class="nav-link">Writing</a>
+        <a href="tools.html" class="nav-link">Tools &amp; Reference</a>
+      </nav>
+      <div class="nav-actions">
+        <a id="continue-top-btn" href="lesson.html?m=1" class="btn btn-coral btn-sm btn-start-desktop">Continue Learning &rarr;</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span class="hamburger"><span></span><span></span><span></span></span></button>
+      </div>
+    </div>
+    <div id="scroll-progress" class="scroll-progress"></div>
+  </header>
+
+  <div id="mobile-backdrop" class="mobile-nav-backdrop"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-header"><span class="brand-name">Skill<span>Quest</span></span><button id="drawer-close" class="drawer-close" type="button" aria-label="Close menu">&times;</button></div>
+    <nav class="mobile-nav-links">
+      <a href="../index.html" class="mobile-nav-link">SkillQuest Home</a>
+      <a href="index.html" class="mobile-nav-link">Grammar Academy</a>
+      <a href="tenses.html" class="mobile-nav-link">12 Tenses Dashboard</a>
+      <a href="speaking.html" class="mobile-nav-link">Speaking Studio</a>
+      <a href="writing.html" class="mobile-nav-link">Writing Studio</a>
+      <a href="tools.html" class="mobile-nav-link">Tools &amp; Reference</a>
+    </nav>
+  </aside>
+
+  <main id="main-content">
+    <!-- HERO -->
+    <section class="ga-hero">
+      <div class="container">
+        <nav class="ga-breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">SkillQuest Home</a><span>/</span><span>Grammar Academy</span>
+        </nav>
+
+        <div class="ga-hero-grid">
+          <div class="hero-enter delay-1">
+            <span class="ga-badge">SKILLQUEST &bull; GRAMMAR ACADEMY</span>
+            <h1 class="ga-title">GRAMMAR <span class="text-highlight">ACADEMY</span></h1>
+            <p class="ga-tagline">Build Better English. Speak with Confidence. Write with Clarity.</p>
+            <p class="ga-subtitle">
+              Learn English grammar step by step, from basic sentence formation to advanced grammar. Practise real-life conversations, improve your writing and develop the confidence to communicate effectively.
+            </p>
+
+            <div class="ga-stats-row">
+              <span class="ga-stat-pill">17 Complete Modules</span>
+              <span class="ga-stat-pill">All 12 Tenses</span>
+              <span class="ga-stat-pill">~11 Hours Total</span>
+              <span class="ga-stat-pill">Beginner &rarr; Advanced</span>
+            </div>
+
+            <div class="ga-progress-card" aria-live="polite">
+              <div class="ga-progress-top">
+                <span>Your Overall Grammar Progress</span>
+                <span id="ga-pct" style="color:var(--ga-accent-deep);">0% (0/17)</span>
+              </div>
+              <div class="ga-progress-track"><div id="ga-fill" class="ga-progress-fill"></div></div>
+              <p id="ga-hint" style="margin:0.42rem 0 0;font-size:0.78rem;color:var(--sq-text-muted);">Start at Module 1 or jump straight to any topic below!</p>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+              <a id="continue-hero-btn" href="lesson.html?m=1" class="btn btn-primary btn-lg">Continue Learning &rarr;</a>
+              <a href="#roadmap" class="btn btn-secondary btn-lg">Browse 17 Modules</a>
+            </div>
+          </div>
+
+          <div class="hero-enter-visual delay-2">
+            <div class="ga-art-card float-slow">
+              <img src="assets/grammar-hero.svg" alt="Grammar Academy visual showing Subject + Verb + Object, 12 Tenses, Articles, and 8 Parts of Speech" width="800" height="600" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SPECIAL STUDIOS & TOOLS -->
+    <section class="ga-section ga-section--cream">
+      <div class="container">
+        <div class="ga-sec-head reveal">
+          <span class="ga-pill">Interactive Learning Destinations</span>
+          <h2>Learn by Doing, Speaking &amp; Writing</h2>
+          <p>Jump straight into our dedicated interactive studios and quick-revision tools.</p>
+        </div>
+
+        <div class="ga-grid-4 reveal">
+          <div class="ga-dest-card" style="background:linear-gradient(145deg,#E65D41,#B8422B);">
+            <h3>12 Tenses Master</h3>
+            <p>Timeline, full structures (+, −, Y/N, WH), comparison table &amp; working Tense Converter.</p>
+            <a href="tenses.html" class="btn btn-yellow btn-sm">Open Dashboard &rarr;</a>
+          </div>
+          <div class="ga-dest-card" style="background:linear-gradient(145deg,#1FA8A0,#127B75);">
+            <h3>Speaking Studio</h3>
+            <p>10 real-life dialogues from introductions to workplace interviews with grammar highlights.</p>
+            <a href="speaking.html" class="btn btn-yellow btn-sm">Practise Speaking &rarr;</a>
+          </div>
+          <div class="ga-dest-card" style="background:linear-gradient(145deg,#315DA8,#142D52);">
+            <h3>Writing Studio</h3>
+            <p>Emails, paragraphs, applications &amp; messages with live preview, checklist &amp; copy.</p>
+            <a href="writing.html" class="btn btn-yellow btn-sm">Open Workspace &rarr;</a>
+          </div>
+          <div class="ga-dest-card" style="background:linear-gradient(145deg,#5A54D1,#3D37A8);">
+            <h3>Tools &amp; Reference</h3>
+            <p>Searchable cheat sheet, 3D flashcards, Sentence Builder, Question Builder &amp; Detective.</p>
+            <a href="tools.html" class="btn btn-yellow btn-sm">Explore Tools &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 17-MODULE ROADMAP -->
+    <section id="roadmap" class="ga-section ga-section--indigo">
+      <div class="container">
+        <div class="ga-sec-head reveal">
+          <span class="ga-pill ga-pill--blue">Complete Curriculum</span>
+          <h2>Your 17-Module Grammar Roadmap</h2>
+          <p>Filter by level to follow a gentle step-by-step path from Beginner to Advanced.</p>
+        </div>
+
+        <div class="ga-filters reveal" role="tablist" aria-label="Filter modules by level">
+          <button type="button" class="ga-chip is-active" data-level="All">All 17 Modules</button>
+          <button type="button" class="ga-chip" data-level="Beginner">Beginner (6)</button>
+          <button type="button" class="ga-chip" data-level="Intermediate">Intermediate (8)</button>
+          <button type="button" class="ga-chip" data-level="Advanced">Advanced (3)</button>
+        </div>
+
+        <div id="ga-modules-grid" class="ga-modules-grid reveal"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand-logo brand-logo--light">
+            <span class="brand-mark"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#142D52"/><circle cx="16" cy="16" r="3.4" fill="#FFFFFF"/></svg></span>
+            <span class="brand-text"><span class="brand-name">Skill<span>Quest</span></span><span class="brand-tagline">Learn Today. Lead Tomorrow.</span></span>
+          </a>
+          <p>SkillQuest Grammar Academy — complete interactive English grammar for everyday speaking, study, interviews, and workplace writing.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Grammar Academy</h4>
+          <ul class="footer-links">
+            <li><a href="lesson.html?m=1">Module 1: Introduction</a></li>
+            <li><a href="tenses.html">Module 6: All 12 Tenses</a></li>
+            <li><a href="speaking.html">Module 16: Speaking Studio</a></li>
+            <li><a href="writing.html">Module 17: Writing Studio</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="tools.html">Cheat Sheet &amp; Flashcards</a></li>
+            <li><a href="../index.html">SkillQuest Homepage</a></li>
+            <li><a href="../index.html#modules">Employability Modules</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="yr">2026</span> <strong>SkillQuest</strong> &bull; Grammar Academy</p>
+        <p>Progress saved privately in your browser.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/shared.js"></script>
+  <script src="grammar-store.js"></script>
+  <script src="data-core.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('yr').textContent = new Date().getFullYear();
+      const store = window.GrammarStore;
+      const st = store.load();
+      const pct = store.getPct(st);
+      document.getElementById('ga-pct').textContent = `${pct}% (${st.completed.length}/${store.TOTAL_MODULES})`;
+      document.getElementById('ga-fill').style.width = `${pct}%`;
+      if (st.practiceDone > 0) {
+        document.getElementById('ga-hint').textContent = `${st.practiceDone} practice activity response(s) completed so far — keep going!`;
+      }
+
+      const nextUrl = store.getModuleUrl(st.lastVisited || 1);
+      document.getElementById('continue-top-btn').href = nextUrl;
+      document.getElementById('continue-hero-btn').href = nextUrl;
+
+      const grid = document.getElementById('ga-modules-grid');
+      function render(level) {
+        grid.innerHTML = '';
+        window.GRAMMAR_META.filter((m) => level === 'All' || m.level === level).forEach((m) => {
+          const done = st.completed.includes(m.num);
+          const url = store.getModuleUrl(m.num);
+          const lvlClass = m.level.toLowerCase();
+          const card = document.createElement('article');
+          card.className = 'ga-mod-card';
+          card.style.setProperty('--m-color', m.color);
+          card.style.setProperty('--m-soft', m.soft);
+          card.innerHTML = `
+            <div class="ga-mod-top">
+              <span class="ga-mod-num">Module ${String(m.num).padStart(2, '0')}</span>
+              ${done ? '<span class="ga-done-badge">&#10003; Completed</span>' : `<span class="ga-pill ga-pill--${lvlClass}" style="padding:0.2rem 0.6rem;">${m.level}</span>`}
+            </div>
+            <h3>${m.title}</h3>
+            <p>${m.desc}</p>
+            <div class="ga-mod-footer">
+              <span style="font-size:0.8rem;font-weight:600;color:var(--sq-text-muted);">${m.time}</span>
+              <a href="${url}" class="btn btn-primary btn-sm" style="background:${m.color};box-shadow:none;">${done ? 'Review' : 'Open'} &rarr;</a>
+            </div>
+          `;
+          grid.appendChild(card);
+        });
+      }
+
+      document.querySelectorAll('[data-level]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('[data-level]').forEach((b) => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          render(btn.dataset.level);
+        });
+      });
+      render('All');
+    });
+  </script>
+</body>
+</html>

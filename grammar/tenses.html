@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 06: All 12 English Tenses — Grammar Academy | SkillQuest</title>
+  <meta name="description" content="Master all 12 English tenses with a visual timeline, full structures (+, −, Y/N, WH), comparison table, working Tense Converter, and confusing pairs guide." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/design-system.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="grammar.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header id="site-header" class="site-header">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand-logo" aria-label="SkillQuest Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#FFC857"/><path d="M16 9.5L18.7 13.8L23 16L18.7 18.2L16 22.5L13.3 18.2L9 16L13.3 13.8L16 9.5Z" fill="#FF8066"/><circle cx="16" cy="16" r="2.6" fill="#FFFFFF"/></svg></span>
+        <span class="brand-text"><span class="brand-name">Skill<span>Quest</span></span><span class="brand-tagline">Learn Today. Lead Tomorrow.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Grammar Academy Navigation">
+        <a href="../index.html" class="nav-link">SkillQuest Home</a>
+        <a href="index.html" class="nav-link">Grammar Academy</a>
+        <a href="tenses.html" class="nav-link is-active">12 Tenses</a>
+        <a href="speaking.html" class="nav-link">Speaking</a>
+        <a href="writing.html" class="nav-link">Writing</a>
+        <a href="tools.html" class="nav-link">Tools &amp; Reference</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="index.html#roadmap" class="btn btn-coral btn-sm btn-start-desktop">All 17 Modules &rarr;</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span class="hamburger"><span></span><span></span><span></span></span></button>
+      </div>
+    </div>
+    <div id="scroll-progress" class="scroll-progress"></div>
+  </header>
+
+  <div id="mobile-backdrop" class="mobile-nav-backdrop"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-header"><span class="brand-name">Skill<span>Quest</span></span><button id="drawer-close" class="drawer-close" type="button" aria-label="Close menu">&times;</button></div>
+    <nav class="mobile-nav-links">
+      <a href="../index.html" class="mobile-nav-link">SkillQuest Home</a>
+      <a href="index.html" class="mobile-nav-link">Grammar Academy</a>
+      <a href="tenses.html" class="mobile-nav-link">12 Tenses Dashboard</a>
+      <a href="speaking.html" class="mobile-nav-link">Speaking Studio</a>
+      <a href="writing.html" class="mobile-nav-link">Writing Studio</a>
+      <a href="tools.html" class="mobile-nav-link">Tools &amp; Reference</a>
+    </nav>
+  </aside>
+
+  <main id="main-content">
+    <section class="ga-hero" style="padding-bottom:2.6rem;">
+      <div class="container">
+        <nav class="ga-breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">SkillQuest Home</a><span>/</span>
+          <a href="index.html">Grammar Academy</a><span>/</span>
+          <span>Module 06: All 12 Tenses</span>
+        </nav>
+
+        <div class="hero-enter delay-1" style="max-width:860px;">
+          <span class="ga-badge">MODULE 06 &bull; INTERMEDIATE &bull; 90 MIN</span>
+          <h1 class="ga-title">Complete English <span class="text-highlight">Tenses Dashboard</span></h1>
+          <p class="ga-tagline">All 12 Tenses — Past, Present &amp; Future — Made Visual &amp; Practical</p>
+          <p class="ga-subtitle">
+            Every tense shows when to use it, its exact formula, positive/negative/question forms, 5 real-life examples, common mistakes, plus speaking and writing lines.
+          </p>
+          <div class="ga-stats-row">
+            <span class="ga-stat-pill">4 Present Tenses</span>
+            <span class="ga-stat-pill">4 Past Tenses</span>
+            <span class="ga-stat-pill">4 Future Tenses</span>
+            <span class="ga-stat-pill">Interactive Converter</span>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <a href="#explorer" class="btn btn-primary">Explore All 12 Tenses &darr;</a>
+            <a href="#converter" class="btn btn-secondary">Try Tense Converter</a>
+            <button id="complete-top-btn" type="button" class="btn btn-yellow">Mark Module Complete</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="ga-subnav">
+      <div class="container ga-subnav-inner">
+        <div class="ga-subnav-pills">
+          <a href="#timeline" class="ga-subnav-pill is-active">Timeline</a>
+          <a href="#explorer" class="ga-subnav-pill">12 Tenses Explorer</a>
+          <a href="#table" class="ga-subnav-pill">Comparison Table</a>
+          <a href="#converter" class="ga-subnav-pill">Tense Converter</a>
+          <a href="#pairs" class="ga-subnav-pill">Confusing Pairs</a>
+        </div>
+        <span style="font-size:0.78rem;font-weight:700;color:var(--ga-accent-deep);white-space:nowrap;">Module 06 / 17</span>
+      </div>
+    </div>
+
+    <!-- TIMELINE VISUAL -->
+    <section id="timeline" class="ga-section ga-section--cream">
+      <div class="container">
+        <div class="ga-sec-head reveal">
+          <span class="ga-pill">Visual Overview</span>
+          <h2>Tense Timeline: Past &rarr; Present &rarr; Future</h2>
+          <p>See how all 12 English tenses map onto time so you can pick the right form naturally.</p>
+        </div>
+
+        <div class="ga-timeline reveal">
+          <div class="ga-tl-col">
+            <h4>&#9664; Past Time</h4>
+            <div class="ga-tl-dot-row">
+              <div><strong>Simple Past:</strong> finished action (V2)</div>
+              <div><strong>Past Continuous:</strong> ongoing then (was/were + ing)</div>
+              <div><strong>Past Perfect:</strong> earlier of 2 past events (had + V3)</div>
+              <div><strong>Past Perfect Cont.:</strong> duration before past (had been + ing)</div>
+            </div>
+          </div>
+          <div class="ga-tl-col" style="border-color:rgba(255,200,87,0.6);background:rgba(255,200,87,0.14);">
+            <h4>&#9679; Present Time (Now)</h4>
+            <div class="ga-tl-dot-row">
+              <div><strong>Simple Present:</strong> habits &amp; facts (V1/s/es)</div>
+              <div><strong>Present Continuous:</strong> happening right now (am/is/are + ing)</div>
+              <div><strong>Present Perfect:</strong> past linked to now (has/have + V3)</div>
+              <div><strong>Present Perfect Cont.:</strong> started past, still now (has/have been + ing)</div>
+            </div>
+          </div>
+          <div class="ga-tl-col">
+            <h4>Future Time &#9654;</h4>
+            <div class="ga-tl-dot-row">
+              <div><strong>Simple Future:</strong> will + V1 (plans/decisions)</div>
+              <div><strong>Future Continuous:</strong> ongoing at future time (will be + ing)</div>
+              <div><strong>Future Perfect:</strong> done before future time (will have + V3)</div>
+              <div><strong>Future Perfect Cont.:</strong> duration until future (will have been + ing)</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12 TENSES EXPLORER -->
+    <section id="explorer" class="ga-section ga-section--indigo">
+      <div class="container">
+        <div class="ga-sec-head reveal">
+          <span class="ga-pill ga-pill--blue">Interactive Explorer</span>
+          <h2>Learn Every Tense Step by Step</h2>
+          <p>Filter by time group or inspect all 12 tenses with structures, examples, mistakes, and speaking/writing models.</p>
+        </div>
+
+        <div class="ga-filters reveal" role="tablist" aria-label="Filter tenses by group">
+          <button type="button" class="ga-chip is-active" data-group="All">All 12 Tenses</button>
+          <button type="button" class="ga-chip" data-group="Present">Present (4)</button>
+          <button type="button" class="ga-chip" data-group="Past">Past (4)</button>
+          <button type="button" class="ga-chip" data-group="Future">Future (4)</button>
+        </div>
+
+        <div id="tenses-list" class="reveal"></div>
+      </div>
+    </section>
+
+    <!-- COMPARISON TABLE -->
+    <section id="table" class="ga-section">
+      <div class="container">
+        <div class="ga-sec-head reveal">
+          <span class="ga-pill ga-pill--teal">Quick Revision</span>
+          <h2>All 12 Tenses Comparison Table</h2>
+          <p>One clean reference sheet comparing formulas, positive sentences, and signal words.</p>
+        </div>
+        <div class="ga-table-wrap reveal">
+          <table class="ga-table">
+            <thead>
+              <tr>
+                <th>Tense</th>
+                <th>Group</th>
+                <th>Formula</th>
+                <th>Example</th>
+                <th>Key Time Words</th>
+              </tr>
+            </thead>
+            <tbody id="tense-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TENSE CONVERTER -->
+    <section id="converter" class="ga-section ga-section--cream">
+      <div class="container">
+        <div class="ga-sec-head reveal">
+          <span class="ga-pill ga-pill--intermediate">Interactive Tool</span>
+          <h2>Working Tense Converter</h2>
+          <p>Choose a base sentence and watch it transform cleanly across all 12 English tenses.</p>
+        </div>
+
+        <div class="ga-card reveal">
+          <div class="ga-filters" style="margin-bottom:1.1rem;" role="group" aria-label="Choose a preset sentence">
+            <button type="button" class="ga-chip is-active" data-preset="play">I play cricket.</button>
+            <button type="button" class="ga-chip" data-preset="study">She studies English.</button>
+            <button type="button" class="ga-chip" data-preset="work">They work in Chennai.</button>
+          </div>
+          <div id="converter-grid" class="ga-grid-3"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONFUSING PAIRS -->
+    <section id="pairs" class="ga-section ga-section--indigo">
+      <div class="container">
+        <div class="ga-sec-head reveal">
+          <span class="ga-pill ga-pill--advanced">Common Confusions</span>
+          <h2>6 Confusing Tense Pairs Explained</h2>
+          <p>Spot the exact difference between the pairs learners mix up most often.</p>
+        </div>
+        <div id="pairs-grid" class="ga-grid-2 reveal"></div>
+      </div>
+    </section>
+
+    <!-- BOTTOM NAV -->
+    <section class="ga-section ga-section--navy" style="padding:2.5rem 0;">
+      <div class="container">
+        <div class="ga-nav-bar" style="border-top:none;padding-top:0;">
+          <a href="lesson.html?m=5" class="btn btn-secondary">&larr; Module 05: Subject-Verb Agreement</a>
+          <button id="complete-bottom-btn" type="button" class="btn btn-yellow">Mark Module 06 Complete</button>
+          <a href="lesson.html?m=7" class="btn btn-coral">Module 07: Modal Verbs &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand-logo brand-logo--light">
+            <span class="brand-mark"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#142D52"/><circle cx="16" cy="16" r="3.4" fill="#FFFFFF"/></svg></span>
+            <span class="brand-text"><span class="brand-name">Skill<span>Quest</span></span><span class="brand-tagline">Learn Today. Lead Tomorrow.</span></span>
+          </a>
+          <p>SkillQuest Grammar Academy — complete interactive English grammar for everyday speaking, study, interviews, and workplace writing.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Grammar Academy</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Academy Home</a></li>
+            <li><a href="speaking.html">Speaking Studio</a></li>
+            <li><a href="writing.html">Writing Studio</a></li>
+            <li><a href="tools.html">Tools &amp; Reference</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>SkillQuest</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">SkillQuest Homepage</a></li>
+            <li><a href="../index.html#modules">Employability Modules</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="yr">2026</span> <strong>SkillQuest</strong> &bull; Grammar Academy</p>
+        <p>Progress saved privately in your browser.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/shared.js"></script>
+  <script src="grammar-store.js"></script>
+  <script src="data-tenses.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('yr').textContent = new Date().getFullYear();
+      const store = window.GrammarStore;
+      const MOD = 6;
+      store.markStarted(MOD);
+
+      const topBtn = document.getElementById('complete-top-btn');
+      const botBtn = document.getElementById('complete-bottom-btn');
+      function syncDone(isDone) {
+        const label = isDone ? '✓ Module 06 Completed' : 'Mark Module 06 Complete';
+        topBtn.textContent = isDone ? '✓ Completed' : 'Mark Module Complete';
+        botBtn.textContent = label;
+        topBtn.classList.toggle('btn-primary', isDone);
+        topBtn.classList.toggle('btn-yellow', !isDone);
+        botBtn.classList.toggle('btn-primary', isDone);
+        botBtn.classList.toggle('btn-yellow', !isDone);
+      }
+      syncDone(store.load().completed.includes(MOD));
+      [topBtn, botBtn].forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const { nowDone } = store.toggleComplete(MOD);
+          syncDone(nowDone);
+        });
+      });
+
+      const listEl = document.getElementById('tenses-list');
+      const groupColor = { Present: '#22A06B', Past: '#315DA8', Future: '#E65D41' };
+
+      function renderTenses(group) {
+        listEl.innerHTML = '';
+        window.ALL_12_TENSES
+          .filter((t) => group === 'All' || t.group === group)
+          .forEach((t, idx) => {
+            const color = groupColor[t.group] || '#5A54D1';
+            const block = document.createElement('article');
+            block.className = 'ga-topic-block';
+            block.style.borderTop = `4px solid ${color}`;
+            block.innerHTML = `
+              <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.5rem;margin-bottom:0.5rem;">
+                <h3 style="margin:0;">${idx + 1}. ${t.name}</h3>
+                <span class="ga-pill" style="background:${color}1A;color:${color};">${t.group} Tense</span>
+              </div>
+              <p style="margin:0 0 0.4rem;color:var(--sq-text-secondary);"><strong>Meaning:</strong> ${t.def}</p>
+              <p style="margin:0 0 0.7rem;font-size:0.93rem;color:var(--sq-text-secondary);"><strong>When to use:</strong> ${t.when}</p>
+              <div class="ga-formula" style="margin-bottom:0.95rem;">Formula: <span>${t.structure}</span></div>
+              <div class="ga-grid-2" style="margin-bottom:0.85rem;">
+                <div class="ga-example-item" style="border-left-color:#22A06B;"><strong>+ Positive:</strong> ${t.pos}</div>
+                <div class="ga-example-item" style="border-left-color:#E65D41;"><strong>&minus; Negative:</strong> ${t.neg}</div>
+                <div class="ga-example-item" style="border-left-color:#315DA8;"><strong>? Yes/No:</strong> ${t.yn}</div>
+                <div class="ga-example-item" style="border-left-color:#5A54D1;"><strong>? WH Question:</strong> ${t.wh}</div>
+              </div>
+              <p style="font-family:var(--sq-font-heading);font-size:0.82rem;font-weight:700;color:var(--sq-navy);margin:0.75rem 0 0.4rem;text-transform:uppercase;letter-spacing:0.05em;">5 Practical Examples</p>
+              <div class="ga-example-list" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr));">
+                ${t.examples.map((ex) => `<div class="ga-example-item">${ex}</div>`).join('')}
+              </div>
+              <div class="ga-grid-2" style="margin-top:0.85rem;">
+                <div class="ga-note" style="margin-top:0;"><strong>&#128483; Speaking:</strong> ${t.speaking}</div>
+                <div class="ga-note" style="margin-top:0;background:#EEF6FF;border-color:rgba(49,93,168,0.28);"><strong>&#9997; Writing:</strong> ${t.writing}</div>
+              </div>
+              <p style="margin:0.75rem 0 0;font-size:0.86rem;color:var(--sq-text-secondary);"><strong>Time expressions:</strong> ${t.time}</p>
+              <div class="ga-box-bad" style="margin-top:0.75rem;"><strong>Watch Out — Common Mistake</strong>${t.mistake}</div>
+            `;
+            listEl.appendChild(block);
+          });
+      }
+
+      document.querySelectorAll('[data-group]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('[data-group]').forEach((b) => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          renderTenses(btn.dataset.group);
+        });
+      });
+      renderTenses('All');
+
+      // Comparison Table
+      const tbody = document.getElementById('tense-table-body');
+      window.ALL_12_TENSES.forEach((t) => {
+        const tr = document.createElement('tr');
+        tr.innerHTML = `
+          <td><strong>${t.name}</strong></td>
+          <td>${t.group}</td>
+          <td><code>${t.structure}</code></td>
+          <td>${t.pos}</td>
+          <td style="color:var(--sq-text-secondary);">${t.time}</td>
+        `;
+        tbody.appendChild(tr);
+      });
+
+      // Tense Converter
+      const convGrid = document.getElementById('converter-grid');
+      function renderConverter(presetKey) {
+        const preset = window.TENSE_CONVERTER_PRESETS[presetKey];
+        if (!preset) return;
+        convGrid.innerHTML = '';
+        Object.entries(preset.forms).forEach(([tenseName, sentence]) => {
+          const card = document.createElement('div');
+          card.className = 'ga-example-item';
+          card.style.margin = '0';
+          card.style.borderLeftColor = tenseName.includes('Past') ? '#315DA8' : tenseName.includes('Future') ? '#E65D41' : '#22A06B';
+          card.innerHTML = `<div style="font-size:0.72rem;font-weight:800;text-transform:uppercase;letter-spacing:0.05em;color:var(--sq-text-muted);margin-bottom:0.2rem;">${tenseName}</div><div>${sentence}</div>`;
+          convGrid.appendChild(card);
+        });
+      }
+      document.querySelectorAll('[data-preset]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('[data-preset]').forEach((b) => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          renderConverter(btn.dataset.preset);
+        });
+      });
+      renderConverter('play');
+
+      // Confusing Pairs
+      const pairsGrid = document.getElementById('pairs-grid');
+      window.TENSE_COMPARISONS.forEach((p) => {
+        const card = document.createElement('article');
+        card.className = 'ga-card';
+        card.innerHTML = `
+          <h3 style="font-size:1.12rem;margin-bottom:0.7rem;color:var(--sq-navy);">${p.pair}</h3>
+          <div class="ga-example-item" style="border-left-color:#315DA8;margin-bottom:0.5rem;">${p.a}</div>
+          <div class="ga-example-item" style="border-left-color:#E65D41;margin-bottom:0.7rem;">${p.b}</div>
+          <div class="ga-note" style="margin-top:0;"><strong>&#128161; Quick Rule:</strong> ${p.tip}</div>
+        `;
+        pairsGrid.appendChild(card);
+      });
+    });
+  </script>
+</body>
+</html>

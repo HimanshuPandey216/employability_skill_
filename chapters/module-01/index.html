@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 01: Introduction to Employability Skills — SkillQuest</title>
+  <meta
+    name="description"
+    content="Discover the skills that help you succeed in your career and everyday life. Explore Lesson 1.1 (Importance of Employability Skills) and Lesson 1.2 (Learning Employability Skills Online)."
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="../../css/design-system.css" />
+  <link rel="stylesheet" href="../../css/animations.css" />
+  <link rel="stylesheet" href="module-01.css" />
+
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23142D52'/%3E%3Cpath d='M32 14L40 28L50 32L40 36L32 50L24 36L14 32L24 28L32 14Z' fill='%23FFC857'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23FF8066'/%3E%3C/svg%3E"
+  />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- SHARED STICKY NAVIGATION BAR -->
+  <header id="site-header" class="site-header">
+    <div class="container nav-inner">
+      <a href="../../index.html" class="brand-logo" aria-label="SkillQuest Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#FFC857"/>
+            <path d="M16 9.5L18.7 13.8L23 16L18.7 18.2L16 22.5L13.3 18.2L9 16L13.3 13.8L16 9.5Z" fill="#FF8066"/>
+            <circle cx="16" cy="16" r="2.6" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Skill<span>Quest</span></span>
+          <span class="brand-tagline">Learn Today. Lead Tomorrow.</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="../../index.html" class="nav-link">Home</a>
+        <a href="../../index.html#modules" class="nav-link is-active">Explore Learning</a>
+        <a href="lesson-1-1.html" class="nav-link">Lesson 1.1</a>
+        <a href="lesson-1-2.html" class="nav-link">Lesson 1.2</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="lesson-1-1.html" class="btn btn-coral btn-sm btn-start-desktop">
+          Start Lesson 1.1
+          <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6"/>
+          </svg>
+        </a>
+
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="hamburger" aria-hidden="true"><span></span><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <!-- Mobile Drawer -->
+  <div id="mobile-backdrop" class="mobile-nav-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <a href="../../index.html" class="brand-logo" data-close-drawer>
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#FFC857"/>
+            <path d="M16 9.5L18.7 13.8L23 16L18.7 18.2L16 22.5L13.3 18.2L9 16L13.3 13.8L16 9.5Z" fill="#FF8066"/>
+            <circle cx="16" cy="16" r="2.6" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        <span class="brand-text"><span class="brand-name">Skill<span>Quest</span></span></span>
+      </a>
+      <button id="drawer-close" class="drawer-close" type="button" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M18 6L6 18M6 6l12 12"/></svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-links" aria-label="Mobile Links">
+      <a href="../../index.html" class="mobile-nav-link">Home</a>
+      <a href="../../index.html#modules" class="mobile-nav-link">All Modules</a>
+      <a href="lesson-1-1.html" class="mobile-nav-link">Lesson 1.1: Importance</a>
+      <a href="lesson-1-2.html" class="mobile-nav-link">Lesson 1.2: Online Learning</a>
+    </nav>
+    <div class="mobile-drawer-footer">
+      <a href="lesson-1-1.html" class="btn btn-coral" data-close-drawer>Start Lesson 1.1</a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- ==================================================================
+         MODULE 01 HERO
+         ================================================================== -->
+    <section class="mod-hero">
+      <div class="container">
+        <nav class="mod-breadcrumb" aria-label="Breadcrumb">
+          <a href="../../index.html">Home</a>
+          <span class="sep">/</span>
+          <a href="../../index.html#modules">Employability Skills</a>
+          <span class="sep">/</span>
+          <span aria-current="page">Module 01</span>
+        </nav>
+
+        <div class="mod-hero-grid">
+          <div class="hero-enter delay-1">
+            <span class="mod-badge">MODULE 01</span>
+            <h1 class="mod-hero-title">Introduction to <span class="text-highlight">Employability Skills</span></h1>
+            <p class="mod-hero-subtitle">
+              Discover the skills that help you succeed in your career and everyday life.
+            </p>
+
+            <div class="mod-stats-pills">
+              <span class="mod-stat-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                  <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                </svg>
+                2 Interactive Lessons
+              </span>
+              <span class="mod-stat-pill">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M12 7v5l3 2"/>
+                </svg>
+                2 hrs (1.1) + 3 hrs (1.2)
+              </span>
+            </div>
+
+            <div class="progress-widget" aria-live="polite">
+              <div class="progress-widget-top">
+                <span>Module 01 Progress</span>
+                <span id="mod-progress-pct" class="progress-pct">0%</span>
+              </div>
+              <div class="progress-track">
+                <div id="mod-progress-fill" class="progress-fill"></div>
+              </div>
+              <p id="mod-progress-hint" class="progress-hint">Check off the Key Takeaways at the end of each lesson to track your progress!</p>
+            </div>
+          </div>
+
+          <div class="mod-hero-art hero-enter-visual delay-2">
+            <div class="mod-art-card float-slow">
+              <img
+                src="assets/module01-hero.jpg"
+                alt="Diverse Indian students exploring careers with a laptop, creative sketches, teamwork, and floating career symbols"
+                width="800"
+                height="600"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         LEARNING OBJECTIVES & MOTIVATIONAL INTRO
+         ================================================================== -->
+    <section class="lesson-section">
+      <div class="container">
+        <div class="mod-motivation-card reveal">
+          <div class="mod-motivation-text">
+            <span class="stage-tag stage-tag--discover">Welcome to Module 01</span>
+            <p>Every successful journey begins with learning the right skills.</p>
+            <p>
+              You may already know how to perform a task, but what helps you work confidently, communicate with others, solve problems and grow in your career? That’s where <strong>Employability Skills</strong> come in!
+            </p>
+            <p>
+              In this module, you will discover what these skills mean, why employers value them, how to become an independent learner and how online learning can help you grow throughout your life.
+            </p>
+            <p>Get ready to discover your potential!</p>
+          </div>
+
+          <div class="mod-motivation-highlights">
+            <div class="mini-focus-tile mini-focus-tile--blue">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#315DA8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+              </svg>
+              <strong>Real Meaning</strong>
+              <span>Beyond textbook definitions</span>
+            </div>
+            <div class="mini-focus-tile">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#9A6400" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 2a7 7 0 0 0-4 12.7V18h8v-3.3A7 7 0 0 0 12 2z"/><path d="M9 21h6"/>
+              </svg>
+              <strong>Growth Mindset</strong>
+              <span>Learn from every mistake</span>
+            </div>
+            <div class="mini-focus-tile mini-focus-tile--coral">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#E65D41" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+              <strong>Real Scenarios</strong>
+              <span>Workplace stories</span>
+            </div>
+            <div class="mini-focus-tile mini-focus-tile--teal">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1FA8A0" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>
+              </svg>
+              <strong>7 E-Portals</strong>
+              <span>Official learning guides</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="objectives-panel reveal">
+          <h2>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#FFC857" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/>
+            </svg>
+            Module 01 Learning Objectives
+          </h2>
+          <div class="objectives-list">
+            <div class="objective-item">
+              <span class="objective-num">1</span>
+              <span>Understand what employability skills are and how they combine with technical skills.</span>
+            </div>
+            <div class="objective-item">
+              <span class="objective-num">2</span>
+              <span>Recognise why employers value employability skills across real workplaces.</span>
+            </div>
+            <div class="objective-item">
+              <span class="objective-num">3</span>
+              <span>Practice becoming an independent self-learner with a strong growth mindset.</span>
+            </div>
+            <div class="objective-item">
+              <span class="objective-num">4</span>
+              <span>Explore e-learning, its benefits, and 7 trusted online learning portals safely.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================
+         2 LESSON CARDS
+         ================================================================== -->
+    <section id="lessons" class="lesson-section lesson-section--cream">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="stage-tag stage-tag--explore">Choose a Lesson</span>
+          <h2 class="section-heading">Inside Module 01</h2>
+          <p class="section-subheading">
+            Two engaging, visual lessons designed to build confidence and prepare you for lifelong learning.
+          </p>
+        </div>
+
+        <div class="lessons-grid">
+          <!-- CARD 01: LESSON 1.1 -->
+          <article class="lesson-card reveal" style="--lesson-accent: #315DA8;">
+            <div class="lesson-card-media">
+              <img
+                src="assets/self-learning.jpg"
+                alt="Indian student learning independently with books, laptop design tools, headphones and glowing lightbulb"
+                width="800"
+                height="450"
+                loading="lazy"
+              />
+              <span class="lesson-card-num">Lesson 1.1</span>
+              <span id="status-l1" class="lesson-card-status">0% Done</span>
+            </div>
+            <div class="lesson-card-body">
+              <h3>1.1 Importance of Employability Skills</h3>
+              <p>
+                Discover the EMPLOY + ABILITY + SKILL formula, compare technical and employability skills, explore two workplace stories, become your own teacher, and understand the power of a growth mindset.
+              </p>
+              <div class="lesson-card-topics">
+                <span class="topic-chip">Interactive Formula</span>
+                <span class="topic-chip">2 Scenarios</span>
+                <span class="topic-chip">Self-Learning</span>
+                <span class="topic-chip">Growth Mindset</span>
+              </div>
+              <div class="lesson-card-footer">
+                <span class="lesson-time">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+                  </svg>
+                  Estimated time: 2 Hours
+                </span>
+                <a href="lesson-1-1.html" class="btn btn-primary btn-sm">
+                  Start Lesson
+                  <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- CARD 02: LESSON 1.2 -->
+          <article class="lesson-card reveal" style="--lesson-accent: #1FA8A0; transition-delay: 90ms;">
+            <div class="lesson-card-media">
+              <img
+                src="assets/lesson1-2-hero.jpg"
+                alt="Three young Indian students learning online with laptop, tablet and smartphone connected by e-learning icons"
+                width="800"
+                height="450"
+                loading="lazy"
+              />
+              <span class="lesson-card-num" style="background: #127B75;">Lesson 1.2</span>
+              <span id="status-l2" class="lesson-card-status">0% Done</span>
+            </div>
+            <div class="lesson-card-body">
+              <h3>1.2 Learning Employability Skills Online</h3>
+              <p>
+                Step into the world of e-learning! Explore its benefits, browse 7 official portals with direct links, follow an interactive 11-step Bharat Skills Portal walkthrough, and write your personal learning plan.
+              </p>
+              <div class="lesson-card-topics">
+                <span class="topic-chip" style="background: var(--sq-teal-soft);">E-Learning Hub</span>
+                <span class="topic-chip" style="background: var(--sq-teal-soft);">7 Portals</span>
+                <span class="topic-chip" style="background: var(--sq-teal-soft);">11-Step Guide</span>
+                <span class="topic-chip" style="background: var(--sq-teal-soft);">Reflection Journal</span>
+              </div>
+              <div class="lesson-card-footer">
+                <span class="lesson-time">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>
+                  </svg>
+                  Estimated time: 3 Hours
+                </span>
+                <a href="lesson-1-2.html" class="btn btn-coral btn-sm">
+                  Start Lesson
+                  <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M5 12h14M13 6l6 6-6 6"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div style="margin-top: 2.5rem; text-align: center;">
+          <a href="../../index.html#modules" class="btn btn-secondary">
+            &larr; Back to All 8 Modules
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SHARED FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../../index.html" class="brand-logo brand-logo--light">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#142D52"/>
+                <circle cx="16" cy="16" r="3.4" fill="#FFFFFF"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">Skill<span>Quest</span></span>
+              <span class="brand-tagline">Learn Today. Lead Tomorrow.</span>
+            </span>
+          </a>
+          <p>An interactive learning adventure helping students build essential life skills, digital confidence and career readiness.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Module 01</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Module Overview</a></li>
+            <li><a href="lesson-1-1.html">1.1 Importance of Employability Skills</a></li>
+            <li><a href="lesson-1-2.html">1.2 Learning Employability Skills Online</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>SkillQuest</h4>
+          <ul class="footer-links">
+            <li><a href="../../index.html">Home</a></li>
+            <li><a href="../../index.html#modules">All 8 Modules</a></li>
+            <li><a href="../../index.html#why-skillquest">About</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="mod-year">2026</span> <strong>SkillQuest</strong>. All rights reserved.</p>
+        <p>Module 01 &bull; Introduction to Employability Skills</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/shared.js"></script>
+  <script src="module-01.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const year = document.getElementById('mod-year');
+      if (year) year.textContent = new Date().getFullYear();
+
+      const store = window.Module1Store;
+      if (!store) return;
+      const state = store.loadState();
+      const l1 = store.getLessonPct(state, 'l1');
+      const l2 = store.getLessonPct(state, 'l2');
+      const total = store.getModulePct(state);
+
+      document.getElementById('mod-progress-pct').textContent = `${total}%`;
+      document.getElementById('mod-progress-fill').style.width = `${total}%`;
+
+      const hint = document.getElementById('mod-progress-hint');
+      if (total === 100) {
+        hint.textContent = 'Amazing work! You completed all Key Takeaways in Module 01.';
+      } else if (total > 0) {
+        hint.textContent = 'Great momentum! Keep exploring both lessons to reach 100%.';
+      }
+
+      const s1 = document.getElementById('status-l1');
+      const s2 = document.getElementById('status-l2');
+      if (s1) {
+        s1.textContent = l1 === 100 ? 'Completed' : `${l1}% Done`;
+        s1.classList.toggle('is-done', l1 === 100);
+      }
+      if (s2) {
+        s2.textContent = l2 === 100 ? 'Completed' : `${l2}% Done`;
+        s2.classList.toggle('is-done', l2 === 100);
+      }
+    });
+  </script>
+</body>
+</html>

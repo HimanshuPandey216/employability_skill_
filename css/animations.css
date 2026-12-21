@@ -1,0 +1,172 @@
+/* ==========================================================================
+   SkillQuest Animations & Motion System
+   Smooth, playful-yet-premium transitions with full reduced-motion support.
+   ========================================================================== */
+
+/* Hero Entrance Sequence */
+@keyframes sqFadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(28px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes sqFadeScale {
+  from {
+    opacity: 0;
+    transform: scale(0.94) translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+/* Gentle Organic Floating */
+@keyframes sqFloatY {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-11px);
+  }
+}
+
+@keyframes sqFloatTilt {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-12px) rotate(3deg);
+  }
+}
+
+@keyframes sqFloatTiltReverse {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(10px) rotate(-3deg);
+  }
+}
+
+/* Slow Decorative Rotation */
+@keyframes sqSlowSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Soft Pulse Glow */
+@keyframes sqSoftPulse {
+  0%, 100% {
+    opacity: 0.55;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.85;
+    transform: scale(1.06);
+  }
+}
+
+/* Book Float */
+@keyframes sqBookBreath {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+/* Hero Immediate Entrance Classes */
+.hero-enter {
+  opacity: 0;
+  animation: sqFadeUp 0.78s var(--sq-ease) forwards;
+}
+
+.hero-enter-visual {
+  opacity: 0;
+  animation: sqFadeScale 0.9s var(--sq-ease) forwards;
+}
+
+.delay-1 { animation-delay: 0.08s; }
+.delay-2 { animation-delay: 0.18s; }
+.delay-3 { animation-delay: 0.28s; }
+.delay-4 { animation-delay: 0.38s; }
+.delay-5 { animation-delay: 0.48s; }
+
+/* Scroll Reveal System */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.72s var(--sq-ease), transform 0.72s var(--sq-ease);
+  will-change: opacity, transform;
+}
+
+.reveal.reveal-left {
+  transform: translateX(-32px);
+}
+
+.reveal.reveal-right {
+  transform: translateX(32px);
+}
+
+.reveal.reveal-scale {
+  transform: scale(0.94) translateY(18px);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translate(0, 0) scale(1);
+}
+
+/* Utility Float Classes */
+.float-slow {
+  animation: sqFloatY 5.4s ease-in-out infinite;
+}
+
+.float-tilt {
+  animation: sqFloatTilt 6.2s ease-in-out infinite;
+}
+
+.float-tilt-alt {
+  animation: sqFloatTiltReverse 6.8s ease-in-out infinite;
+}
+
+.spin-very-slow {
+  animation: sqSlowSpin 34s linear infinite;
+}
+
+/* Respect Reduced Motion Preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .hero-enter,
+  .hero-enter-visual,
+  .reveal {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .book-3d-wrapper:hover .book-3d {
+    transform: none !important;
+  }
+}

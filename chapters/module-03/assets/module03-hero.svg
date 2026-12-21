@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Students building Basic English skills with speech bubbles, books, and digital communication">
+  <defs>
+    <linearGradient id="m3bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E0F7F5"/>
+      <stop offset="52%" stop-color="#F7FBFF"/>
+      <stop offset="100%" stop-color="#FFF8EB"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#m3bg)"/>
+  <circle cx="170" cy="140" r="95" fill="#1FA8A0" opacity="0.14"/>
+  <circle cx="660" cy="160" r="115" fill="#FFC857" opacity="0.22"/>
+  <circle cx="400" cy="300" r="215" fill="none" stroke="#1FA8A0" stroke-width="2" stroke-dasharray="9 9" opacity="0.28"/>
+
+  <!-- Floating speech bubbles -->
+  <g transform="translate(230,118)">
+    <rect x="-82" y="-32" width="164" height="62" rx="24" fill="#1FA8A0" stroke="#142D52" stroke-width="3"/>
+    <path d="M-38 30L-56 48L-18 30Z" fill="#1FA8A0" stroke="#142D52" stroke-width="3"/>
+    <rect x="-54" y="-10" width="108" height="9" rx="4.5" fill="#FFFFFF" opacity="0.95"/>
+    <rect x="-54" y="8" width="76" height="9" rx="4.5" fill="#E0F7F5"/>
+  </g>
+  <g transform="translate(575,132)">
+    <rect x="-78" y="-30" width="156" height="58" rx="22" fill="#FFC857" stroke="#142D52" stroke-width="3"/>
+    <path d="M36 28L54 46L18 28Z" fill="#FFC857" stroke="#142D52" stroke-width="3"/>
+    <circle cx="-30" cy="-1" r="6" fill="#142D52"/>
+    <circle cx="0" cy="-1" r="6" fill="#142D52"/>
+    <circle cx="30" cy="-1" r="6" fill="#142D52"/>
+  </g>
+  <!-- Question & Sparkle Icon -->
+  <g transform="translate(405,82)">
+    <circle r="30" fill="#FFFFFF" stroke="#142D52" stroke-width="2.8"/>
+    <text x="0" y="10" text-anchor="middle" font-family="Poppins,sans-serif" font-size="30" font-weight="800" fill="#FF8066">?</text>
+  </g>
+
+  <!-- Floating Envelope / Cover Letter Icon -->
+  <g transform="translate(120,305) rotate(-8)">
+    <rect x="-42" y="-28" width="84" height="56" rx="12" fill="#FFFFFF" stroke="#142D52" stroke-width="2.6"/>
+    <path d="M-40 -22L0 8L40 -22" fill="none" stroke="#FF8066" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <!-- Floating Open Book -->
+  <g transform="translate(684,300) rotate(8)">
+    <rect x="-42" y="-28" width="84" height="56" rx="10" fill="#FFFFFF" stroke="#142D52" stroke-width="2.6"/>
+    <line x1="0" y1="-26" x2="0" y2="26" stroke="#315DA8" stroke-width="2.5"/>
+    <path d="M-30 -10H-10M-30 2H-10M-30 14H-14" stroke="#1FA8A0" stroke-width="3" stroke-linecap="round"/>
+    <path d="M10 -10H30M10 2H30M10 14H26" stroke="#FFC857" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Left Student -->
+  <g transform="translate(278,315)">
+    <path d="M-76 140C-70 72 -34 46 0 46C34 46 70 72 76 140Z" fill="#FF8066" stroke="#142D52" stroke-width="3"/>
+    <path d="M-20 46L0 92L20 46Z" fill="#FFF8EB"/>
+    <rect x="-14" y="12" width="28" height="38" rx="10" fill="#DC9C6E" stroke="#142D52" stroke-width="2.6"/>
+    <ellipse cx="0" cy="-24" rx="40" ry="46" fill="#E3A578" stroke="#142D52" stroke-width="3"/>
+    <path d="M-40 -28C-40 -66 -16 -78 12 -76C38 -74 48 -50 40 -22C24 -42 -4 -46 -40 -28Z" fill="#182742"/>
+    <circle cx="-13" cy="-22" r="3.8" fill="#142D52"/>
+    <circle cx="13" cy="-22" r="3.8" fill="#142D52"/>
+    <path d="M-12 -2Q0 12 13 -2" fill="none" stroke="#142D52" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Right Student -->
+  <g transform="translate(522,315)">
+    <path d="M-76 140C-70 72 -34 46 0 46C34 46 70 72 76 140Z" fill="#315DA8" stroke="#142D52" stroke-width="3"/>
+    <path d="M-20 46L0 92L20 46Z" fill="#FFFFFF"/>
+    <rect x="-14" y="12" width="28" height="38" rx="10" fill="#D29264" stroke="#142D52" stroke-width="2.6"/>
+    <ellipse cx="0" cy="-24" rx="40" ry="46" fill="#DC9D6F" stroke="#142D52" stroke-width="3"/>
+    <path d="M-42 -16C-44 -60 -20 -78 8 -78C36 -78 48 -52 42 -14C30 -40 8 -48 -18 -44C-30 -42 -38 -32 -42 -16Z" fill="#182742"/>
+    <circle cx="-13" cy="-22" r="3.8" fill="#142D52"/>
+    <circle cx="13" cy="-22" r="3.8" fill="#142D52"/>
+    <path d="M-12 -2Q0 12 13 -2" fill="none" stroke="#142D52" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Shared Table + Laptop & Notebook -->
+  <rect x="140" y="452" width="520" height="24" rx="12" fill="#E8C99B" stroke="#142D52" stroke-width="3"/>
+  <rect x="170" y="476" width="460" height="124" fill="#F4E5CE" stroke="#142D52" stroke-width="3"/>
+  <g transform="translate(400,418)">
+    <rect x="-66" y="-44" width="132" height="78" rx="10" fill="#142D52" stroke="#142D52" stroke-width="2.5"/>
+    <rect x="-56" y="-34" width="112" height="58" rx="5" fill="#EAF3FF"/>
+    <rect x="-40" y="-20" width="80" height="8" rx="4" fill="#1FA8A0"/>
+    <rect x="-40" y="-4" width="56" height="8" rx="4" fill="#FFC857"/>
+    <circle cx="0" cy="-2" r="6" fill="#FFFFFF" opacity="0.25"/>
+    <path d="M-84 34H84L74 44H-74Z" fill="#CBD8EC" stroke="#142D52" stroke-width="2.2"/>
+  </g>
+</svg>

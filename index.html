@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SkillQuest — Learn Today. Lead Tomorrow.</title>
+  <meta
+    name="description"
+    content="SkillQuest is an interactive learning adventure that helps students develop essential life skills, confidence, communication abilities, digital knowledge and career readiness."
+  />
+
+  <!-- Typography: Poppins (Headings) + Inter (Body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- SkillQuest Modular Stylesheets -->
+  <link rel="stylesheet" href="css/design-system.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/home.css" />
+
+  <!-- Favicon (Original SkillQuest Compass-Spark Mark) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23142D52'/%3E%3Cpath d='M32 14L40 28L50 32L40 36L32 50L24 36L14 32L24 28L32 14Z' fill='%23FFC857'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23FF8066'/%3E%3C/svg%3E"
+  />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ======================================================================
+       STICKY NAVIGATION BAR
+       ====================================================================== -->
+  <header id="site-header" class="site-header">
+    <div class="container nav-inner">
+      <!-- Original SkillQuest Logo -->
+      <a href="#home" class="brand-logo" aria-label="SkillQuest Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#FFC857"/>
+            <path d="M16 9.5L18.7 13.8L23 16L18.7 18.2L16 22.5L13.3 18.2L9 16L13.3 13.8L16 9.5Z" fill="#FF8066"/>
+            <circle cx="16" cy="16" r="2.6" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Skill<span>Quest</span></span>
+          <span class="brand-tagline">Learn Today. Lead Tomorrow.</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#home" class="nav-link is-active">Home</a>
+        <a href="#modules" class="nav-link">Explore Learning</a>
+        <a href="#why-skillquest" class="nav-link">About</a>
+        <a href="grammar/index.html" class="nav-link">Grammar Academy</a>
+        <button type="button" class="nav-link" data-open-learning-modal>
+          My Learning
+          <span class="nav-link-pill">Soon</span>
+        </button>
+      </nav>
+
+      <!-- Desktop CTA + Mobile Toggle -->
+      <div class="nav-actions">
+        <a href="#book-showcase" class="btn btn-coral btn-sm btn-start-desktop">
+          Start Learning
+          <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6"/>
+          </svg>
+        </a>
+
+        <button
+          id="menu-toggle"
+          class="menu-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="hamburger" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-backdrop" class="mobile-nav-backdrop" aria-hidden="true"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-label="Mobile Navigation" aria-hidden="true">
+    <div class="mobile-drawer-header">
+      <a href="#home" class="brand-logo" data-close-drawer>
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#FFC857"/>
+            <path d="M16 9.5L18.7 13.8L23 16L18.7 18.2L16 22.5L13.3 18.2L9 16L13.3 13.8L16 9.5Z" fill="#FF8066"/>
+            <circle cx="16" cy="16" r="2.6" fill="#FFFFFF"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Skill<span>Quest</span></span>
+        </span>
+      </a>
+      <button id="drawer-close" class="drawer-close" type="button" aria-label="Close menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+    </div>
+
+    <nav class="mobile-nav-links" aria-label="Mobile Links">
+      <a href="#home" class="mobile-nav-link">Home</a>
+      <a href="#modules" class="mobile-nav-link">Explore Learning</a>
+      <a href="grammar/index.html" class="mobile-nav-link">Grammar Academy</a>
+      <a href="#why-skillquest" class="mobile-nav-link">About</a>
+      <button type="button" class="mobile-nav-link" data-open-learning-modal data-close-drawer>
+        <span>My Learning</span>
+        <span class="nav-link-pill">Soon</span>
+      </button>
+    </nav>
+
+    <div class="mobile-drawer-footer">
+      <a href="#book-showcase" class="btn btn-coral" data-close-drawer>
+        Start Learning
+        <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M5 12h14M13 6l6 6-6 6"/>
+        </svg>
+      </a>
+    </div>
+  </aside>
+
+  <main id="main-content">
+    <!-- ====================================================================
+         SECTION 1: HERO
+         ==================================================================== -->
+    <section id="home" class="hero">
+      <!-- Decorative moving shapes -->
+      <div class="hero-bg-shapes" aria-hidden="true">
+        <div class="hero-blob hero-blob--1" data-parallax="-0.06"></div>
+        <div class="hero-blob hero-blob--2" data-parallax="0.08"></div>
+        <div class="hero-ring hero-ring--1 spin-very-slow"></div>
+        <div class="hero-ring hero-ring--2 float-slow"></div>
+
+        <svg class="hero-spark hero-spark--1 float-tilt" width="28" height="28" viewBox="0 0 28 28" fill="currentColor">
+          <path d="M14 0L17.2 10.8L28 14L17.2 17.2L14 28L10.8 17.2L0 14L10.8 10.8L14 0Z"/>
+        </svg>
+        <svg class="hero-spark hero-spark--2 float-tilt-alt" width="22" height="22" viewBox="0 0 28 28" fill="currentColor">
+          <path d="M14 0L17.2 10.8L28 14L17.2 17.2L14 28L10.8 17.2L0 14L10.8 10.8L14 0Z"/>
+        </svg>
+        <svg class="hero-spark hero-spark--3 float-slow" width="18" height="18" viewBox="0 0 28 28" fill="currentColor">
+          <circle cx="14" cy="14" r="7"/>
+        </svg>
+      </div>
+
+      <div class="container hero-grid">
+        <!-- Hero Text Content -->
+        <div class="hero-content">
+          <div class="hero-badge hero-enter delay-1">
+            <span class="hero-badge-icon" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2L14.8 8.5L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.5L12 2Z"/>
+              </svg>
+            </span>
+            Interactive Employability Skills Journey
+          </div>
+
+          <h1 class="hero-title hero-enter delay-2">
+            Your Future Starts With the <span class="text-highlight">Skills</span> You Build Today!
+          </h1>
+
+          <p class="hero-description hero-enter delay-3">
+            Discover the skills that help you communicate confidently, think creatively, work with others and prepare for exciting career opportunities. Learning is not just about knowing things. It’s about becoming ready for the real world!
+          </p>
+
+          <div class="hero-cta-group hero-enter delay-4">
+            <a href="#modules" class="btn btn-primary btn-lg">
+              Explore Your Learning Journey
+              <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6"/>
+              </svg>
+            </a>
+            <a href="#book-showcase" class="btn btn-secondary btn-lg">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+              </svg>
+              Discover the Book
+            </a>
+          </div>
+
+          <div class="hero-metrics hero-enter delay-5">
+            <div class="hero-metric">
+              <span class="hero-metric-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7" rx="1.5"/>
+                  <rect x="14" y="3" width="7" height="7" rx="1.5"/>
+                  <rect x="3" y="14" width="7" height="7" rx="1.5"/>
+                  <rect x="14" y="14" width="7" height="7" rx="1.5"/>
+                </svg>
+              </span>
+              <div>
+                <strong>8 Modules</strong>
+                <span>Structured path</span>
+              </div>
+            </div>
+
+            <div class="hero-metric">
+              <span class="hero-metric-icon hero-metric-icon--warm" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="9"/>
+                  <path d="M12 7v5l3 2"/>
+                </svg>
+              </span>
+              <div>
+                <strong>30 Hours</strong>
+                <span>Guided learning</span>
+              </div>
+            </div>
+
+            <div class="hero-metric">
+              <span class="hero-metric-icon hero-metric-icon--gold" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 3l8 4-8 4-8-4 8-4z"/>
+                  <path d="M4 12l8 4 8-4"/>
+                  <path d="M4 17l8 4 8-4"/>
+                </svg>
+              </span>
+              <div>
+                <strong>Real-World Ready</strong>
+                <span>Practical life skills</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Hero Original Illustration + Floating Interactive Chips -->
+        <div class="hero-visual hero-enter-visual delay-2">
+          <div class="hero-art-frame" data-parallax="0.03">
+            <img
+              src="assets/images/hero-students.jpg"
+              alt="Diverse Indian students collaborating around laptops, books and creative learning symbols"
+              width="800"
+              height="600"
+            />
+          </div>
+
+          <div class="hero-float-chip hero-float-chip--top float-slow" aria-hidden="true">
+            <span class="chip-icon" style="background: #FFE6E0; color: #E65D41;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+              </svg>
+            </span>
+            <div>
+              <strong>Confidence</strong>
+              <span>Speak &amp; shine</span>
+            </div>
+          </div>
+
+          <div class="hero-float-chip hero-float-chip--side float-tilt" aria-hidden="true">
+            <span class="chip-icon" style="background: #FFF1CC; color: #9A6400;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a7 7 0 0 0-4 12.7V18h8v-3.3A7 7 0 0 0 12 2z"/>
+                <path d="M9 21h6"/>
+              </svg>
+            </span>
+            <div>
+              <strong>Smart Ideas</strong>
+              <span>Solve problems</span>
+            </div>
+          </div>
+
+          <div class="hero-float-chip hero-float-chip--bottom float-tilt-alt" aria-hidden="true">
+            <span class="chip-icon" style="background: #EAF3FF; color: #315DA8;">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                <path d="M22 4L12 14.01l-3-3"/>
+              </svg>
+            </span>
+            <div>
+              <strong>Career Ready</strong>
+              <span>Step ahead</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Smooth bottom wave divider -->
+      <div class="hero-wave" aria-hidden="true">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none" fill="#FFFFFF">
+          <path d="M0,40 C280,92 540,0 860,36 C1120,66 1310,48 1440,22 L1440,80 L0,80 Z"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 2: INTRODUCTION – WHY SKILLQUEST?
+         ==================================================================== -->
+    <section id="why-skillquest" class="intro-section">
+      <div class="container">
+        <div class="intro-top-grid">
+          <!-- Original Intro Illustration -->
+          <div class="reveal reveal-left">
+            <div class="intro-visual-card">
+              <img
+                src="assets/images/intro-skills.jpg"
+                alt="Smiling young Indian student holding a compass and notebook surrounded by skill icons"
+                width="600"
+                height="600"
+                loading="lazy"
+              />
+              <div class="intro-visual-badge">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2L14.8 8.5L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.5L12 2Z"/>
+                </svg>
+                Every expert was once a beginner
+              </div>
+            </div>
+          </div>
+
+          <!-- Engaging Editorial Narrative -->
+          <div class="reveal reveal-right">
+            <span class="section-eyebrow section-eyebrow--warm">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Why SkillQuest?
+            </span>
+            <h2 class="section-heading">
+              More Than Lessons. <span class="text-gradient">Real Skills for Real Life.</span>
+            </h2>
+            <p class="intro-lead-text">
+              Imagine a world where you can confidently introduce yourself, express your ideas, solve problems, manage your money, use technology and work with different people. <strong>Sounds exciting, right?</strong>
+            </p>
+
+            <div class="intro-keyword-row" aria-label="Core SkillQuest abilities">
+              <span class="keyword-pill">Introduce Yourself</span>
+              <span class="keyword-pill keyword-pill--coral">Express Ideas</span>
+              <span class="keyword-pill keyword-pill--warm">Solve Problems</span>
+              <span class="keyword-pill keyword-pill--teal">Manage Money</span>
+              <span class="keyword-pill">Use Technology</span>
+              <span class="keyword-pill keyword-pill--coral">Work Together</span>
+            </div>
+
+            <div class="intro-quote-box">
+              <p>
+                These are not just classroom lessons. These are skills that help you in everyday life and prepare you for the opportunities waiting ahead. Welcome to <strong>SkillQuest</strong> — your personal journey towards becoming a confident, responsible and future-ready individual!
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3 Engaging Story Cards -->
+        <div class="intro-cards-grid">
+          <article class="intro-story-card intro-story-card--1 reveal">
+            <div class="intro-card-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+              </svg>
+            </div>
+            <h3>What You Will Explore</h3>
+            <p>
+              Discover how to communicate effectively, understand yourself, make thoughtful decisions, use digital tools, plan your career and prepare for the world of work.
+            </p>
+          </article>
+
+          <article class="intro-story-card intro-story-card--2 reveal" style="transition-delay: 80ms;">
+            <div class="intro-card-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/>
+              </svg>
+            </div>
+            <h3>Start Right Where You Are</h3>
+            <p>
+              You don’t need to know everything from the beginning. Every expert was once a beginner — curiosity and practice are all you need to take the first step.
+            </p>
+          </article>
+
+          <article class="intro-story-card intro-story-card--3 reveal" style="transition-delay: 160ms;">
+            <div class="intro-card-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+              </svg>
+            </div>
+            <h3>Action Creates Growth</h3>
+            <p>
+              Your journey doesn’t end with a lesson. It begins with what you do with what you learn — trying skills in real life, learning from mistakes and growing stronger.
+            </p>
+          </article>
+        </div>
+
+        <!-- Growth Mindset Loop Banner -->
+        <div class="growth-strip reveal">
+          <div class="growth-steps" aria-label="Growth cycle">
+            <span class="growth-step"><span class="growth-step-num">1</span>Learn</span>
+            <span class="growth-arrow" aria-hidden="true">&rarr;</span>
+            <span class="growth-step"><span class="growth-step-num">2</span>Try in Real Life</span>
+            <span class="growth-arrow" aria-hidden="true">&rarr;</span>
+            <span class="growth-step"><span class="growth-step-num">3</span>Make Mistakes</span>
+            <span class="growth-arrow" aria-hidden="true">&rarr;</span>
+            <span class="growth-step"><span class="growth-step-num">4</span>Improve &amp; Grow</span>
+          </div>
+          <p class="growth-message">
+            Your journey doesn’t end with a lesson. <span>It begins with what you do next!</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 3: MAIN BOOK SHOWCASE – 3D INTERACTIVE DIGITAL WORKBOOK
+         ==================================================================== -->
+    <section id="book-showcase" class="book-showcase-section pattern-dots">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-eyebrow section-eyebrow--coral">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Featured Digital Book
+          </span>
+          <h2 class="section-heading">Your Learning Adventure Begins Here!</h2>
+          <p class="section-subheading">
+            One learning journey. Eight exciting areas. Countless possibilities.
+          </p>
+        </div>
+
+        <div class="book-showcase-card reveal reveal-scale">
+          <!-- Interactive 3D Book Stage -->
+          <div id="book-stage" class="book-stage">
+            <div class="book-glow" aria-hidden="true"></div>
+
+            <!-- Subtle floating educational orbit icons -->
+            <div class="book-orbit-item book-orbit-item--1 float-slow" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2a7 7 0 0 0-4 12.7V18h8v-3.3A7 7 0 0 0 12 2z"/>
+                <path d="M9 21h6"/>
+              </svg>
+            </div>
+            <div class="book-orbit-item book-orbit-item--2 float-tilt" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+              </svg>
+            </div>
+            <div class="book-orbit-item book-orbit-item--3 float-tilt-alt" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"/>
+                <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+              </svg>
+            </div>
+            <div class="book-orbit-item book-orbit-item--4 float-slow" aria-hidden="true">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/>
+                <path d="M12 15l-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/>
+              </svg>
+            </div>
+
+            <!-- The 3D Interactive Book -->
+            <div
+              id="book-3d-wrapper"
+              class="book-3d-wrapper"
+              role="button"
+              tabindex="0"
+              aria-label="Explore Employability Skills Book Modules"
+            >
+              <div id="book-3d" class="book-3d">
+                <div class="book-spine" aria-hidden="true">
+                  <span>EMPLOYABILITY SKILLS &bull; SKILLQUEST</span>
+                </div>
+
+                <div class="book-cover">
+                  <img
+                    src="assets/images/book-cover-art.jpg"
+                    alt="Original SkillQuest Employability Skills illustrated cover showing ascending golden pathway toward sunrise"
+                    class="book-cover-img"
+                    width="600"
+                    height="800"
+                    loading="lazy"
+                  />
+                  <div id="book-cover-glare" class="book-cover-glare" aria-hidden="true"></div>
+
+                  <div class="book-cover-content">
+                    <div class="book-cover-top">
+                      <span class="book-edition-tag">Digital Edition</span>
+                    </div>
+
+                    <div class="book-cover-title-block">
+                      <span class="book-cover-kicker">Interactive Workbook</span>
+                      <div class="book-cover-title">
+                        EMPLOYABILITY
+                        <span>SKILLS</span>
+                      </div>
+                      <p class="book-cover-subtitle">Student Learning Edition</p>
+                    </div>
+
+                    <div class="book-cover-bottom">
+                      <span class="book-cover-brand">Skill<span>Quest</span></span>
+                      <span class="book-cover-meta">8 Modules &bull; 30 Hrs</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="book-pages" aria-hidden="true"></div>
+              </div>
+            </div>
+
+            <div class="book-shadow" aria-hidden="true"></div>
+          </div>
+
+          <!-- Book Information Panel -->
+          <div class="book-details">
+            <span class="book-details-eyebrow">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 2L14.8 8.5L22 9.3L16.5 14L18.2 21L12 17.3L5.8 21L7.5 14L2 9.3L9.2 8.5L12 2Z"/>
+              </svg>
+              Original Interactive Series
+            </span>
+
+            <h3 class="book-details-title">EMPLOYABILITY SKILLS</h3>
+            <p class="book-details-subtitle">Student Learning Edition</p>
+
+            <p class="book-details-desc">
+              Designed especially for school learners and vocational students, this interactive digital book turns essential life and career concepts into clear, visual, easy-to-follow learning experiences — built to help you grow with confidence, chapter by chapter.
+            </p>
+
+            <div class="book-indicators">
+              <div class="book-indicator">
+                <span class="book-indicator-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+                    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong>8 Modules</strong>
+                  <span>Progressive skill areas</span>
+                </div>
+              </div>
+
+              <div class="book-indicator book-indicator--warm">
+                <span class="book-indicator-icon" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="9"/>
+                    <path d="M12 7v5l3 2"/>
+                  </svg>
+                </span>
+                <div>
+                  <strong>30 Hours</strong>
+                  <span>Complete learning journey</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="book-perks-list">
+              <div class="book-perk">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5"/>
+                </svg>
+                Visual, student-friendly explanations
+              </div>
+              <div class="book-perk">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5"/>
+                </svg>
+                Real-life examples &amp; stories
+              </div>
+              <div class="book-perk">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5"/>
+                </svg>
+                Interactive chapters added progressively
+              </div>
+              <div class="book-perk">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6L9 17l-5-5"/>
+                </svg>
+                Learn smoothly on any screen
+              </div>
+            </div>
+
+            <div class="book-actions">
+              <a href="#modules" class="btn btn-coral btn-lg">
+                Explore This Book
+                <svg class="icon-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 5v14M6 13l6 6 6-6"/>
+                </svg>
+              </a>
+              <span class="book-hover-hint">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>
+                </svg>
+                Hover book to tilt in 3D
+              </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 4: LEARNING MODULES (8 Module Placeholder Cards)
+         ==================================================================== -->
+    <section id="modules" class="modules-section">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Course Roadmap
+          </span>
+          <h2 class="section-heading">Explore Your Learning Journey</h2>
+          <p class="section-subheading">
+            Eight thoughtfully structured modules guiding you from foundational life skills to career and workplace readiness.
+          </p>
+          <div class="modules-meta-bar">
+            <span><strong>8</strong> Modules</span>
+            <span class="meta-dot" aria-hidden="true"></span>
+            <span><strong>30 Hours</strong> Total Duration</span>
+            <span class="meta-dot" aria-hidden="true"></span>
+            <span>Chapters launching soon</span>
+          </div>
+        </div>
+
+        <!-- Populated dynamically from js/modules-data.js so future chapters plug in seamlessly -->
+        <div id="modules-grid" class="modules-grid" aria-live="polite"></div>
+
+        <div class="modules-roadmap-note reveal">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"/>
+            <path d="M12 16v-4M12 8h.01"/>
+          </svg>
+          <span>
+            Interactive chapters for each module are being crafted step by step and will unlock right here as they launch.
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 5: WHY LEARN THESE SKILLS? (6 Skill Highlights)
+         ==================================================================== -->
+    <section id="why-skills" class="why-skills-section">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="section-eyebrow section-eyebrow--warm">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Your Superpowers
+          </span>
+          <h2 class="section-heading">Why Learn These Skills?</h2>
+          <p class="section-subheading">
+            Six everyday strengths that help you shine in school, friendships, future workplaces and beyond.
+          </p>
+        </div>
+
+        <!-- Populated cleanly from js/modules-data.js -->
+        <div id="skills-highlight-grid" class="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SECTION 6: MOTIVATIONAL SECTION
+         ==================================================================== -->
+    <section id="motivation" class="motivational-section">
+      <div class="container">
+        <div class="motivational-banner reveal reveal-scale">
+          <img
+            src="assets/images/motivational-journey.jpg"
+            alt="Diverse young Indian students walking upward along a golden pathway toward a bright sunrise horizon"
+            class="motivational-bg-img"
+            width="1280"
+            height="720"
+            loading="lazy"
+          />
+          <div class="motivational-scrim" aria-hidden="true"></div>
+
+          <div class="motivational-content">
+            <span class="section-eyebrow section-eyebrow--light">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Keep Moving Forward
+            </span>
+            <h2>
+              Small Steps Today. <span>Big Opportunities</span> Tomorrow.
+            </h2>
+            <p>
+              Every new skill you learn makes you more confident and capable. Keep exploring, keep practising and never stop growing.
+            </p>
+            <div class="motivational-actions">
+              <a href="#book-showcase" class="btn btn-yellow btn-lg">
+                Discover the Book
+                <svg class="icon-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14M13 6l6 6-6 6"/>
+                </svg>
+              </a>
+              <a href="#modules" class="btn btn-secondary btn-lg">
+                View All 8 Modules
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       FOOTER
+       ====================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo brand-logo--light" aria-label="SkillQuest Home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg viewBox="0 0 32 32" fill="none">
+                <path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#142D52"/>
+                <circle cx="16" cy="16" r="3.4" fill="#FFFFFF"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">Skill<span>Quest</span></span>
+              <span class="brand-tagline">Learn Today. Lead Tomorrow.</span>
+            </span>
+          </a>
+          <p>
+            An interactive learning adventure that helps students develop essential life skills, confidence, communication abilities, digital knowledge and career readiness.
+          </p>
+          <div class="footer-badge-row">
+            <span class="footer-mini-badge">8 Modules</span>
+            <span class="footer-mini-badge">30-Hour Journey</span>
+            <span class="footer-mini-badge">Student Learning Edition</span>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#modules">Explore Learning</a></li>
+            <li><a href="#why-skillquest">About</a></li>
+            <li><button type="button" data-open-learning-modal>My Learning</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Explore More</h4>
+          <ul class="footer-links">
+            <li><a href="#book-showcase">Employability Skills Book</a></li>
+            <li><a href="#why-skills">Why Learn These Skills?</a></li>
+            <li><a href="#motivation">Your Growth Journey</a></li>
+            <li><a href="grammar/index.html">Grammar Academy</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="current-year">2026</span> <strong>SkillQuest</strong>. All rights reserved.</p>
+        <p>Built with care for curious, future-ready learners.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       "MY LEARNING" PLACEHOLDER MODAL
+       ====================================================================== -->
+  <div id="my-learning-modal" class="sq-modal-overlay" role="dialog" aria-modal="true" aria-labelledby="learning-modal-title" aria-hidden="true">
+    <div class="sq-modal">
+      <div class="sq-modal-accent" aria-hidden="true"></div>
+      <button type="button" class="sq-modal-close" aria-label="Close My Learning dialog">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round">
+          <path d="M18 6L6 18M6 6l12 12"/>
+        </svg>
+      </button>
+
+      <div class="sq-modal-icon" aria-hidden="true">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+          <path d="M12 7v5l3 2"/>
+        </svg>
+      </div>
+
+      <h3 id="learning-modal-title">Your Personal Learning Hub</h3>
+      <p>
+        Soon, <strong>My Learning</strong> will track your completed chapters, learning streaks, and saved bookmarks across the Employability Skills journey!
+      </p>
+
+      <div class="modal-stats-row">
+        <div class="modal-stat-box">
+          <strong id="modal-total-modules">8</strong>
+          <span>Modules</span>
+        </div>
+        <div class="modal-stat-box">
+          <strong id="modal-total-hours">30h</strong>
+          <span>Total Plan</span>
+        </div>
+        <div class="modal-stat-box">
+          <strong id="modal-live-chapters">0</strong>
+          <span>Chapters Live</span>
+        </div>
+      </div>
+
+      <div class="modal-progress-bar" aria-hidden="true">
+        <div class="modal-progress-fill"></div>
+      </div>
+      <p class="modal-progress-note">Modules 01–04 are live — 14 interactive lessons ready to explore.</p>
+
+      <div class="sq-modal-actions">
+        <a href="#modules" class="btn btn-primary btn-sm" data-close-modal>
+          Browse 8 Modules
+        </a>
+        <button type="button" class="btn btn-secondary btn-sm" data-close-modal>
+          Back to Home
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SkillQuest Modular JavaScript -->
+  <script src="js/modules-data.js?v=4"></script>
+  <script src="js/skill-icons.js"></script>
+  <script src="js/shared.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

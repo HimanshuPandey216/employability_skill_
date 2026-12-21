@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grammar Tools, Cheat Sheet &amp; Flashcards — Grammar Academy | SkillQuest</title>
+  <meta name="description" content="Searchable English grammar cheat sheet, 3D revision flashcards, multi-challenge Sentence Builder, Active-to-Passive converter, and Grammar Mistake Detective." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/design-system.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="grammar.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header id="site-header" class="site-header">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand-logo" aria-label="SkillQuest Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#FFC857"/><path d="M16 9.5L18.7 13.8L23 16L18.7 18.2L16 22.5L13.3 18.2L9 16L13.3 13.8L16 9.5Z" fill="#FF8066"/><circle cx="16" cy="16" r="2.6" fill="#FFFFFF"/></svg></span>
+        <span class="brand-text"><span class="brand-name">Skill<span>Quest</span></span><span class="brand-tagline">Learn Today. Lead Tomorrow.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Grammar Academy Navigation">
+        <a href="../index.html" class="nav-link">SkillQuest Home</a>
+        <a href="index.html" class="nav-link">Grammar Academy</a>
+        <a href="tenses.html" class="nav-link">12 Tenses</a>
+        <a href="speaking.html" class="nav-link">Speaking</a>
+        <a href="writing.html" class="nav-link">Writing</a>
+        <a href="tools.html" class="nav-link is-active">Tools &amp; Reference</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="index.html#roadmap" class="btn btn-coral btn-sm btn-start-desktop">All 17 Modules &rarr;</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span class="hamburger"><span></span><span></span><span></span></span></button>
+      </div>
+    </div>
+    <div id="scroll-progress" class="scroll-progress"></div>
+  </header>
+
+  <div id="mobile-backdrop" class="mobile-nav-backdrop"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-header"><span class="brand-name">Skill<span>Quest</span></span><button id="drawer-close" class="drawer-close" type="button" aria-label="Close menu">&times;</button></div>
+    <nav class="mobile-nav-links">
+      <a href="../index.html" class="mobile-nav-link">SkillQuest Home</a>
+      <a href="index.html" class="mobile-nav-link">Grammar Academy</a>
+      <a href="tenses.html" class="mobile-nav-link">12 Tenses Dashboard</a>
+      <a href="speaking.html" class="mobile-nav-link">Speaking Studio</a>
+      <a href="writing.html" class="mobile-nav-link">Writing Studio</a>
+      <a href="tools.html" class="mobile-nav-link">Tools &amp; Reference</a>
+    </nav>
+  </aside>
+
+  <main id="main-content">
+    <section class="ga-hero" style="padding-bottom:2.6rem;">
+      <div class="container">
+        <nav class="ga-breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">SkillQuest Home</a><span>/</span>
+          <a href="index.html">Grammar Academy</a><span>/</span>
+          <span>Tools &amp; Quick Reference</span>
+        </nav>
+
+        <div class="hero-enter delay-1" style="max-width:860px;">
+          <span class="ga-badge">INTERACTIVE LAB &amp; CHEAT SHEET</span>
+          <h1 class="ga-title">Grammar Tools &amp; <span class="text-highlight">Quick Reference</span></h1>
+          <p class="ga-tagline">Revise Faster with Searchable Rules, Flashcards &amp; Hands-On Builders</p>
+          <p class="ga-subtitle">
+            Everything you need for quick revision before class, exams, or interviews — including the classic Parts of Speech memory trick:
+            <em>“Nice People Visit All Amazing Places Carrying Ice-creams!”</em>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <div class="ga-subnav">
+      <div class="container ga-subnav-inner">
+        <div class="ga-subnav-pills">
+          <a href="#cheatsheet" class="ga-subnav-pill is-active">Cheat Sheet</a>
+          <a href="#flashcards" class="ga-subnav-pill">3D Flashcards</a>
+          <a href="#builder" class="ga-subnav-pill">Sentence Builder</a>
+          <a href="#passive" class="ga-subnav-pill">Active &rarr; Passive</a>
+          <a href="#detective" class="ga-subnav-pill">Mistake Detective</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- SEARCHABLE CHEAT SHEET -->
+    <section id="cheatsheet" class="ga-section ga-section--cream">
+      <div class="container">
+        <div class="ga-sec-head reveal">
+          <span class="ga-pill">Quick Reference</span>
+          <h2>Searchable Grammar Cheat Sheet</h2>
+          <p>Type any keyword (like “noun”, “since”, “passive”, or “trick”) or filter by category.</p>
+        </div>
+
+        <div class="ga-field reveal" style="max-width:520px;">
+          <label for="cs-search">Search Rules &amp; Examples</label>
+          <input id="cs-search" type="search" placeholder="Search grammar topics..." />
+        </div>
+        <div class="ga-filters reveal" id="cs-filters"></div>
+        <div class="ga-table-wrap reveal">
+          <table class="ga-table">
+            <thead>
+              <tr><th>Topic</th><th>Category</th><th>Rule</th><th>Example</th></tr>
+            </thead>
+            <tbody id="cs-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3D FLIP FLASHCARDS -->
+    <section id="flashcards" class="ga-section ga-section--indigo">
+      <div class="container">
+        <div class="ga-sec-head reveal" style="margin-left:auto;margin-right:auto;text-align:center;">
+          <span class="ga-pill ga-pill--blue">Active Recall</span>
+          <h2>3D Revision Flashcards</h2>
+          <p>Click the card to flip between the prompt and the answer.</p>
+        </div>
+
+        <div class="ga-flash-wrap reveal">
+          <div id="flash-card" class="ga-flash" tabindex="0" role="button" aria-label="Flip flashcard">
+            <div class="ga-flash-face ga-flash-front">
+              <span id="flash-counter" style="font-size:0.78rem;opacity:0.8;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.6rem;">Card 1 / 10</span>
+              <h3 id="flash-front-text" style="color:#fff;font-size:1.28rem;line-height:1.45;margin:0;"></h3>
+              <span style="margin-top:1rem;font-size:0.8rem;opacity:0.8;">Tap / Click to flip</span>
+            </div>
+            <div class="ga-flash-face ga-flash-back">
+              <span style="font-size:0.75rem;font-weight:800;color:#9A6400;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:0.6rem;">Answer</span>
+              <p id="flash-back-text" style="font-size:1.1rem;font-weight:700;color:var(--sq-navy);line-height:1.5;margin:0;"></p>
+            </div>
+          </div>
+        </div>
+
+        <div style="display:flex;justify-content:center;gap:0.75rem;flex-wrap:wrap;">
+          <button type="button" id="flash-prev" class="btn btn-secondary">&larr; Previous</button>
+          <button type="button" id="flash-flip-btn" class="btn btn-yellow">Flip Card</button>
+          <button type="button" id="flash-next" class="btn btn-primary">Next &rarr;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SENTENCE BUILDER -->
+    <section id="builder" class="ga-section">
+      <div class="container">
+        <div class="ga-sec-head reveal">
+          <span class="ga-pill ga-pill--teal">Hands-On Practice</span>
+          <h2>Multi-Challenge Sentence Builder</h2>
+          <p>Tap the scrambled words in the right Subject + Verb + Object order.</p>
+        </div>
+
+        <div class="ga-card reveal">
+          <div class="ga-filters" id="sb-tabs"></div>
+          <p style="font-size:0.9rem;color:var(--sq-text-secondary);margin-bottom:0.5rem;"><strong>Your sentence:</strong> (tap a placed word to return it)</p>
+          <div id="sb-slot" class="ga-word-slot" aria-live="polite"></div>
+          <p style="font-size:0.9rem;color:var(--sq-text-secondary);margin-bottom:0.5rem;"><strong>Word bank:</strong></p>
+          <div id="sb-bank" class="ga-word-bank"></div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.6rem;align-items:center;">
+            <button type="button" id="sb-check" class="btn btn-primary btn-sm">Check Sentence</button>
+            <button type="button" id="sb-reset" class="btn btn-secondary btn-sm">Reset</button>
+            <span id="sb-feedback" style="font-weight:700;font-size:0.92rem;"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACTIVE TO PASSIVE CONVERTER -->
+    <section id="passive" class="ga-section ga-section--cream">
+      <div class="container">
+        <div class="ga-sec-head reveal">
+          <span class="ga-pill ga-pill--intermediate">Transformation Lab</span>
+          <h2>Active &rarr; Passive Quick Converter</h2>
+          <p>Click any example to reveal how Subject, Verb, and Object swap positions.</p>
+        </div>
+
+        <div class="ga-grid-2 reveal" id="passive-grid"></div>
+      </div>
+    </section>
+
+    <!-- GRAMMAR MISTAKE DETECTIVE -->
+    <section id="detective" class="ga-section ga-section--indigo">
+      <div class="container">
+        <div class="ga-sec-head reveal">
+          <span class="ga-pill ga-pill--advanced">Error Spotting</span>
+          <h2>Grammar Mistake Detective</h2>
+          <p>Try fixing each common mistake mentally first, then click <strong>Reveal Fix</strong> to check your understanding.</p>
+        </div>
+
+        <div class="ga-grid-2 reveal" id="detective-grid"></div>
+      </div>
+    </section>
+
+    <section class="ga-section ga-section--navy" style="padding:2.5rem 0;">
+      <div class="container">
+        <div class="ga-nav-bar" style="border-top:none;padding-top:0;">
+          <a href="index.html" class="btn btn-secondary">&larr; Grammar Academy Home</a>
+          <a href="tenses.html" class="btn btn-yellow">12 Tenses Dashboard</a>
+          <a href="writing.html" class="btn btn-coral">Writing Studio &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand-logo brand-logo--light">
+            <span class="brand-mark"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#142D52"/><circle cx="16" cy="16" r="3.4" fill="#FFFFFF"/></svg></span>
+            <span class="brand-text"><span class="brand-name">Skill<span>Quest</span></span><span class="brand-tagline">Learn Today. Lead Tomorrow.</span></span>
+          </a>
+          <p>SkillQuest Grammar Academy — complete interactive English grammar for everyday speaking, study, interviews, and workplace writing.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Grammar Academy</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Academy Home</a></li>
+            <li><a href="tenses.html">12 Tenses Dashboard</a></li>
+            <li><a href="speaking.html">Speaking Studio</a></li>
+            <li><a href="writing.html">Writing Studio</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>SkillQuest</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">SkillQuest Homepage</a></li>
+            <li><a href="../index.html#modules">Employability Modules</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="yr">2026</span> <strong>SkillQuest</strong> &bull; Grammar Academy</p>
+        <p>Progress saved privately in your browser.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/shared.js"></script>
+  <script src="grammar-store.js"></script>
+  <script src="data-studios.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('yr').textContent = new Date().getFullYear();
+
+      // 1. Searchable Cheat Sheet
+      const csData = window.GRAMMAR_CHEATSHEET;
+      const cats = ['All', ...new Set(csData.map((r) => r.category))];
+      let activeCat = 'All';
+      const csFilters = document.getElementById('cs-filters');
+      const csSearch = document.getElementById('cs-search');
+      const csBody = document.getElementById('cs-body');
+
+      function renderCS() {
+        const q = csSearch.value.trim().toLowerCase();
+        const rows = csData.filter((r) => {
+          const catOk = activeCat === 'All' || r.category === activeCat;
+          const qOk = !q || `${r.topic} ${r.category} ${r.rule} ${r.ex}`.toLowerCase().includes(q);
+          return catOk && qOk;
+        });
+        csBody.innerHTML = rows.length
+          ? rows.map((r) => `
+            <tr>
+              <td><strong>${r.topic}</strong></td>
+              <td><span class="ga-pill ga-pill--blue" style="padding:0.18rem 0.55rem;font-size:0.68rem;">${r.category}</span></td>
+              <td>${r.rule}</td>
+              <td>${r.ex}</td>
+            </tr>`).join('')
+          : '<tr><td colspan="4" style="text-align:center;color:var(--sq-text-muted);padding:1.4rem;">No matching grammar rules found. Try another keyword.</td></tr>';
+      }
+
+      cats.forEach((c) => {
+        const b = document.createElement('button');
+        b.type = 'button';
+        b.className = `ga-chip${c === 'All' ? ' is-active' : ''}`;
+        b.textContent = c;
+        b.addEventListener('click', () => {
+          activeCat = c;
+          csFilters.querySelectorAll('.ga-chip').forEach((x) => x.classList.remove('is-active'));
+          b.classList.add('is-active');
+          renderCS();
+        });
+        csFilters.appendChild(b);
+      });
+      csSearch.addEventListener('input', renderCS);
+      renderCS();
+
+      // 2. 3D Flip Flashcards
+      const cards = window.GRAMMAR_FLASHCARDS;
+      let fIdx = 0;
+      const flashEl = document.getElementById('flash-card');
+      function renderFlash() {
+        flashEl.classList.remove('is-flipped');
+        document.getElementById('flash-counter').textContent = `Card ${fIdx + 1} / ${cards.length}`;
+        document.getElementById('flash-front-text').textContent = cards[fIdx].front;
+        document.getElementById('flash-back-text').textContent = cards[fIdx].back;
+      }
+      function flipFlash() { flashEl.classList.toggle('is-flipped'); }
+      flashEl.addEventListener('click', flipFlash);
+      flashEl.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); flipFlash(); }
+      });
+      document.getElementById('flash-flip-btn').addEventListener('click', flipFlash);
+      document.getElementById('flash-prev').addEventListener('click', () => {
+        fIdx = (fIdx - 1 + cards.length) % cards.length;
+        renderFlash();
+      });
+      document.getElementById('flash-next').addEventListener('click', () => {
+        fIdx = (fIdx + 1) % cards.length;
+        renderFlash();
+      });
+      renderFlash();
+
+      // 3. Multi-Challenge Sentence Builder
+      const challenges = [
+        { label: 'Challenge 1', words: ['books', 'reads', 'She'], answer: 'She reads books' },
+        { label: 'Challenge 2', words: ['football', 'play', 'They'], answer: 'They play football' },
+        { label: 'Challenge 3', words: ['English', 'studies', 'Ravi'], answer: 'Ravi studies English' },
+        { label: 'Challenge 4', words: ['every day', 'practise', 'We'], answer: 'We practise every day' }
+      ];
+      let cIdx = 0;
+      let bank = [];
+      let chosen = [];
+      const sbTabs = document.getElementById('sb-tabs');
+      const sbBank = document.getElementById('sb-bank');
+      const sbSlot = document.getElementById('sb-slot');
+      const sbFb = document.getElementById('sb-feedback');
+
+      function renderSB() {
+        sbSlot.innerHTML = '';
+        chosen.forEach((w, i) => {
+          const t = document.createElement('button');
+          t.type = 'button'; t.className = 'ga-word-tile'; t.textContent = w;
+          t.addEventListener('click', () => { chosen.splice(i, 1); bank.push(w); renderSB(); });
+          sbSlot.appendChild(t);
+        });
+        sbBank.innerHTML = '';
+        bank.forEach((w, i) => {
+          const t = document.createElement('button');
+          t.type = 'button'; t.className = 'ga-word-tile'; t.textContent = w;
+          t.addEventListener('click', () => { bank.splice(i, 1); chosen.push(w); renderSB(); });
+          sbBank.appendChild(t);
+        });
+      }
+      function loadChallenge(i) {
+        cIdx = i;
+        bank = [...challenges[i].words];
+        chosen = [];
+        sbFb.textContent = '';
+        sbTabs.querySelectorAll('.ga-chip').forEach((b, bi) => b.classList.toggle('is-active', bi === i));
+        renderSB();
+      }
+      challenges.forEach((c, i) => {
+        const b = document.createElement('button');
+        b.type = 'button'; b.className = 'ga-chip'; b.textContent = c.label;
+        b.addEventListener('click', () => loadChallenge(i));
+        sbTabs.appendChild(b);
+      });
+      document.getElementById('sb-check').addEventListener('click', () => {
+        const built = chosen.join(' ');
+        if (built === challenges[cIdx].answer) {
+          sbFb.style.color = 'var(--ga-green)';
+          sbFb.textContent = `✓ Correct! “${challenges[cIdx].answer}.”`;
+          window.GrammarStore.recordPractice();
+        } else {
+          sbFb.style.color = 'var(--ga-red)';
+          sbFb.textContent = `Try again — remember: Subject + Verb + Object.`;
+        }
+      });
+      document.getElementById('sb-reset').addEventListener('click', () => loadChallenge(cIdx));
+      loadChallenge(0);
+
+      // 4. Active to Passive Converter
+      const passiveItems = [
+        { active: 'The bird ate the seeds.', passive: 'The seeds were eaten by the bird.', note: 'Simple Past: Object + was/were + V3' },
+        { active: 'She writes a report.', passive: 'A report is written by her.', note: 'Simple Present: Object + am/is/are + V3' },
+        { active: 'They built a new bridge.', passive: 'A new bridge was built by them.', note: 'Singular object → “was built”' },
+        { active: 'The teacher will check the papers.', passive: 'The papers will be checked by the teacher.', note: 'Simple Future: Object + will be + V3' }
+      ];
+      const pGrid = document.getElementById('passive-grid');
+      passiveItems.forEach((item) => {
+        const card = document.createElement('article');
+        card.className = 'ga-card';
+        card.innerHTML = `
+          <div class="ga-example-item" style="border-left-color:#315DA8;margin-bottom:0.75rem;"><strong>Active:</strong> ${item.active}</div>
+          <button type="button" class="btn btn-primary btn-sm">Show Passive Form</button>
+          <div class="ga-box-ok" style="display:none;margin-top:0.75rem;">
+            <strong>Passive Voice</strong>${item.passive}
+            <div style="font-size:0.82rem;color:var(--sq-text-secondary);margin-top:0.25rem;">${item.note}</div>
+          </div>
+        `;
+        card.querySelector('button').addEventListener('click', (e) => {
+          const box = card.querySelector('.ga-box-ok');
+          const open = box.style.display === 'block';
+          box.style.display = open ? 'none' : 'block';
+          e.currentTarget.textContent = open ? 'Show Passive Form' : 'Hide Passive Form';
+        });
+        pGrid.appendChild(card);
+      });
+
+      // 5. Grammar Mistake Detective
+      const mistakes = [
+        { bad: 'He go to school every day.', good: 'He goes to school every day.', why: 'Add -s/-es for he/she/it in Simple Present.' },
+        { bad: 'I are happy today.', good: 'I am happy today.', why: 'Always pair “I” with “am” in Present Tense.' },
+        { bad: 'She have a new pen.', good: 'She has a new pen.', why: 'Use “has” with singular third-person subjects (he/she/it).' },
+        { bad: 'They is ready for the meeting.', good: 'They are ready for the meeting.', why: 'Use “are” with plural subjects (we/you/they).' },
+        { bad: 'She did not went yesterday.', good: 'She did not go yesterday.', why: 'Always use V1 (base verb) after did / didn’t.' },
+        { bad: 'I am living here since 2022.', good: 'I have been living here since 2022.', why: 'Use Present Perfect Continuous with “since” + starting point.' }
+      ];
+      const dGrid = document.getElementById('detective-grid');
+      mistakes.forEach((m) => {
+        const card = document.createElement('article');
+        card.className = 'ga-card';
+        card.innerHTML = `
+          <div class="ga-box-bad" style="margin-bottom:0.75rem;"><strong>Spot the Error</strong>${m.bad}</div>
+          <button type="button" class="btn btn-coral btn-sm">Reveal Fix</button>
+          <div class="ga-box-ok" style="display:none;margin-top:0.75rem;">
+            <strong>Correct Sentence</strong>${m.good}
+            <div style="font-size:0.82rem;color:var(--sq-text-secondary);margin-top:0.25rem;">${m.why}</div>
+          </div>
+        `;
+        card.querySelector('button').addEventListener('click', (e) => {
+          const box = card.querySelector('.ga-box-ok');
+          const open = box.style.display === 'block';
+          box.style.display = open ? 'none' : 'block';
+          e.currentTarget.textContent = open ? 'Reveal Fix' : 'Hide Fix';
+        });
+        dGrid.appendChild(card);
+      });
+    });
+  </script>
+</body>
+</html>

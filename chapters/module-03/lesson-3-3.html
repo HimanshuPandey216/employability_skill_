@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesson 3.3: Speaking — SkillQuest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/design-system.css" />
+  <link rel="stylesheet" href="../../css/animations.css" />
+  <link rel="stylesheet" href="module-03.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header id="site-header" class="site-header">
+    <div class="container nav-inner">
+      <a href="../../index.html" class="brand-logo"><span class="brand-mark"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#FFC857"/><circle cx="16" cy="16" r="2.6" fill="#FFFFFF"/></svg></span><span class="brand-text"><span class="brand-name">Skill<span>Quest</span></span><span class="brand-tagline">Learn Today. Lead Tomorrow.</span></span></a>
+      <nav class="nav-links">
+        <a href="../../index.html" class="nav-link">Home</a><a href="index.html" class="nav-link">Module 03</a>
+        <a href="lesson-3-1.html" class="nav-link">3.1</a><a href="lesson-3-2.html" class="nav-link">3.2</a>
+        <a href="lesson-3-3.html" class="nav-link is-active">3.3</a><a href="lesson-3-4.html" class="nav-link">3.4</a><a href="lesson-3-5.html" class="nav-link">3.5</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="lesson-3-4.html" class="btn btn-coral btn-sm btn-start-desktop">Next: 3.4 &rarr;</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span class="hamburger"><span></span><span></span><span></span></span></button>
+      </div>
+    </div>
+    <div id="scroll-progress" class="scroll-progress"></div>
+  </header>
+  <div id="mobile-backdrop" class="mobile-nav-backdrop"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-header"><span class="brand-name">Skill<span>Quest</span></span><button id="drawer-close" class="drawer-close" type="button">&times;</button></div>
+    <nav class="mobile-nav-links">
+      <a href="../../index.html" class="mobile-nav-link">Home</a><a href="index.html" class="mobile-nav-link">Module 03</a>
+      <a href="lesson-3-1.html" class="mobile-nav-link">3.1 Describing</a><a href="lesson-3-2.html" class="mobile-nav-link">3.2 Questions</a>
+      <a href="lesson-3-3.html" class="mobile-nav-link">3.3 Speaking</a><a href="lesson-3-4.html" class="mobile-nav-link">3.4 Job Descriptions</a><a href="lesson-3-5.html" class="mobile-nav-link">3.5 Applications</a>
+    </nav>
+  </aside>
+
+  <main id="main-content">
+    <section class="m3-hero">
+      <div class="container">
+        <nav class="m3-breadcrumb"><a href="../../index.html">Home</a><span>/</span><a href="index.html">Module 03</a><span>/</span><span>Lesson 3.3</span></nav>
+        <div class="m3-hero-grid">
+          <div class="hero-enter delay-1">
+            <span class="m3-badge">MODULE 03 &bull; LESSON 3.3</span>
+            <h1 class="m3-title">Speaking With <span class="text-highlight">Expression &amp; Respect</span></h1>
+            <p class="m3-subtitle">Good communication is more than choosing the right words — discover how voice tone, facial expressions, eye contact, and opinion phrases make your message shine!</p>
+            <div class="m3-obj-box" style="padding:1.15rem 1.35rem;">
+              <h3 style="font-size:0.95rem;">In this lesson you will learn:</h3>
+              <div class="m3-obj-list" style="grid-template-columns:1fr;">
+                <div class="m3-obj-item" style="padding:0.5rem 0.8rem;"><span class="m3-obj-num">1</span><span>Appropriate voice and facial expressions while speaking</span></div>
+                <div class="m3-obj-item" style="padding:0.5rem 0.8rem;"><span class="m3-obj-num">2</span><span>How to clearly communicate facts and opinions respectfully</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="hero-enter-visual delay-2">
+            <div class="m3-art-card float-slow"><img src="assets/module03-hero.svg" alt="Students practising expressive speaking" width="800" height="600" /></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="m3-subnav">
+      <div class="container m3-subnav-inner">
+        <nav class="m3-subnav-pills">
+          <a href="#s1" class="m3-subnav-pill is-active">1. Emotions</a>
+          <a href="#s2" class="m3-subnav-pill">2. Voice</a>
+          <a href="#s3" class="m3-subnav-pill">3. Face</a>
+          <a href="#s4" class="m3-subnav-pill">4. Formula</a>
+          <a href="#s5" class="m3-subnav-pill">5. Practice</a>
+          <a href="#s6" class="m3-subnav-pill">6. Fact/Opinion</a>
+          <a href="#s7" class="m3-subnav-pill">7. Phrases</a>
+          <a href="#s8" class="m3-subnav-pill">8. Write</a>
+        </nav>
+        <div class="m3-mini-prog"><div class="m3-mini-bar"><div id="l3-fill" class="m3-mini-fill"></div></div><span id="l3-pct">0%</span></div>
+      </div>
+    </div>
+
+    <!-- SECTION 1 & 2: SAME SENTENCE, DIFFERENT EMOTIONS + VOICE TONE -->
+    <section id="s1" class="m3-section">
+      <div class="container">
+        <div class="m3-sec-head reveal">
+          <span class="m3-stage m3-stage--coral">Section 1 &amp; 2 &bull; Voice &amp; Emotion</span>
+          <h2>Speaking Is More Than Words</h2>
+          <p>People hear emotions in your <strong>voice tone</strong> and see them in your <strong>facial expressions</strong>. Click an emotion below to see how the exact same sentence feels completely different!</p>
+        </div>
+
+        <div class="m3-card reveal" style="margin-bottom:1.5rem;">
+          <div id="emotion-tabs" style="display:flex;flex-wrap:wrap;gap:0.6rem;margin-bottom:1.25rem;"></div>
+          <div id="emotion-stage" style="display:flex;flex-wrap:wrap;align-items:center;gap:1.5rem;background:var(--sq-cream);padding:1.5rem;border-radius:22px;"></div>
+        </div>
+
+        <div id="s2" class="m3-dual reveal">
+          <div class="m3-card" style="background:var(--sq-blue-soft);">
+            <h3>Voice Tone Tips</h3>
+            <ul style="display:grid;gap:0.45rem;font-size:0.94rem;color:var(--sq-text-secondary);margin-top:0.5rem;">
+              <li>&bull; Avoid speaking in one flat, emotionless tone.</li>
+              <li>&bull; Use a <strong>happy, excited voice</strong> for exciting topics.</li>
+              <li>&bull; Use a <strong>calm, lower voice</strong> for serious or sad topics.</li>
+            </ul>
+          </div>
+          <div class="m3-card" style="background:var(--sq-teal-soft);">
+            <h3>Voice Volume Tips</h3>
+            <ul style="display:grid;gap:0.45rem;font-size:0.94rem;color:var(--sq-text-secondary);margin-top:0.5rem;">
+              <li>&bull; Speak <strong>loudly and slowly</strong> for a large group or crowded room.</li>
+              <li>&bull; Speak in a <strong>quieter voice</strong> when talking to one or a few people.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: FACIAL EXPRESSIONS & EYE CONTACT -->
+    <section id="s3" class="m3-section m3-section--teal">
+      <div class="container">
+        <div class="m3-sec-head reveal">
+          <span class="m3-stage">Section 3 &bull; Understand</span>
+          <h2>Expressions of Your Face &amp; Eye Contact</h2>
+          <p>People use both their <strong>eyes and ears</strong> when communicating — that’s why video calls feel so connected! Natural eye contact helps people feel heard without forcing rigid, uninterrupted staring.</p>
+        </div>
+        <div class="m3-tri reveal">
+          <div class="m3-card"><h3>Appropriate Eye Contact</h3><p style="margin:0;color:var(--sq-text-secondary);">Helps listeners feel connected and confident. In a group, gently move eye contact from one person to another.</p></div>
+          <div class="m3-card"><h3>Looking Away Constantly</h3><p style="margin:0;color:var(--sq-text-secondary);">Avoiding eye contact completely can make communication feel less confident or distracted.</p></div>
+          <div class="m3-card"><h3>Matching Expressions</h3><p style="margin:0;color:var(--sq-text-secondary);">Let your face naturally match your message — warm for good news, thoughtful for serious topics.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: FORMULA -->
+    <section id="s4" class="m3-section">
+      <div class="container">
+        <div class="transform-box reveal">
+          <span style="font-size:0.78rem;letter-spacing:0.1em;text-transform:uppercase;color:#B4D2FF;font-weight:700;">Section 4 &bull; Remember the Formula</span>
+          <div class="transform-sentence" style="margin:0.9rem 0;">
+            Suitable Facial Expressions + Proper Voice Tone = <span style="color:#FFFFFF;">Effective Communication</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: MIRROR SPEAKING PRACTICE -->
+    <section id="s5" class="m3-section m3-section--cream">
+      <div class="container">
+        <div class="m3-sec-head reveal">
+          <span class="m3-stage m3-stage--warm">Section 5 &bull; Speaking Practice</span>
+          <h2>Tell a Childhood Story in Front of a Mirror</h2>
+          <p>Pick a simple, popular story you know from childhood and practise telling the whole story in front of a mirror. Tick off what you practised:</p>
+        </div>
+        <div id="mirror-checks" class="m3-card reveal" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:0.75rem;"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: FACTS VS OPINIONS -->
+    <section id="s6" class="m3-section">
+      <div class="container">
+        <div class="m3-sec-head reveal">
+          <span class="m3-stage m3-stage--blue">Section 6 &bull; Understand</span>
+          <h2>Facts vs Opinions</h2>
+        </div>
+        <div class="m3-dual reveal">
+          <div class="m3-card" style="background:var(--sq-emerald-soft);border-color:rgba(34,160,107,0.3);">
+            <span class="m3-stage m3-stage--green" style="margin-bottom:0.5rem;">Fact</span>
+            <h3 style="margin-bottom:0.4rem;">“Apples contain Vitamin C.”</h3>
+            <p style="margin:0;color:var(--sq-text);">Can be checked and verified as true or false. It does not change from person to person or place to place.</p>
+          </div>
+          <div class="m3-card" style="background:var(--sq-yellow-soft);border-color:rgba(217,143,0,0.3);">
+            <span class="m3-stage m3-stage--warm" style="margin-bottom:0.5rem;">Opinion</span>
+            <h3 style="margin-bottom:0.4rem;">“Apples are better than bananas.”</h3>
+            <p style="margin:0;color:var(--sq-text);">Depends on personal preference! Suresh prefers apples while his sister Sangeetha prefers bananas. Different opinions are totally normal.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7 & 8: OPINION PHRASES + WRITING -->
+    <section id="s7" class="m3-section m3-section--teal">
+      <div class="container">
+        <div class="m3-sec-head reveal">
+          <span class="m3-stage">Section 7 &bull; Useful Phrases</span>
+          <h2>How to Share Opinions Respectfully</h2>
+          <p>It is normal and acceptable to disagree with someone. Always communicate respectfully!</p>
+        </div>
+        <table class="m3-table reveal" style="margin-bottom:2rem;">
+          <thead><tr><th>Opinion Phrase</th><th>Example</th></tr></thead>
+          <tbody>
+            <tr><td><strong>“I feel that…”</strong></td><td>I feel that these yellow lights are too bright.</td></tr>
+            <tr><td><strong>“In my opinion…”</strong></td><td>In my opinion, Mrs. Sharma is the best teacher in the school.</td></tr>
+            <tr><td><strong>“Personally, I think…”</strong></td><td>Personally, I think this house is too small.</td></tr>
+            <tr><td><strong>“I respectfully disagree…”</strong></td><td>I respectfully disagree with what you are saying. It is up to people to decide.</td></tr>
+          </tbody>
+        </table>
+
+        <div id="s8" class="m3-card reveal">
+          <span class="m3-stage m3-stage--coral" style="margin-bottom:0.5rem;">Section 8 &bull; Writing Activity</span>
+          <h3 style="margin-bottom:0.45rem;">Write 4–5 sentences about the place where you live</h3>
+          <p style="font-size:0.9rem;color:var(--sq-text-secondary);margin-bottom:0.9rem;">Use at least two opinion phrases from the table above!</p>
+          <div class="m3-field"><textarea id="local-opinions" placeholder="In my opinion, my town has a very friendly community. Personally, I think the morning market is the liveliest place..."></textarea></div>
+          <div style="display:flex;align-items:center;gap:0.85rem;">
+            <button id="save-op" type="button" class="btn btn-primary btn-sm">Save My Writing</button>
+            <span id="op-saved" style="display:none;color:var(--sq-emerald);font-weight:600;font-size:0.85rem;">&#10003; Saved locally</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="tk" class="m3-section m3-section--navy">
+      <div class="container">
+        <div class="m3-sec-head reveal"><span class="m3-stage" style="background:rgba(255,200,87,0.2);color:#FFC857;">Remember</span><h2>Lesson 3.3 Key Takeaways</h2></div>
+        <div id="tk-33" class="m3-takeaways reveal"></div>
+        <div class="m3-nav-bar">
+          <a href="lesson-3-2.html" class="btn btn-secondary">&larr; Previous: 3.2</a>
+          <a href="lesson-3-4.html" class="btn btn-yellow btn-lg">Next: Lesson 3.4 &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="container"><div class="footer-bottom" style="padding-top:0;"><p>&copy; <span id="yr">2026</span> <strong>SkillQuest</strong> &bull; Module 03, Lesson 3.3</p><p><a href="index.html" style="color:var(--sq-yellow);">Module 03</a> | <a href="../../index.html" style="color:#fff;">Home</a></p></div></div></footer>
+
+  <script src="../../js/shared.js"></script>
+  <script src="module-03.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('yr').textContent = new Date().getFullYear();
+
+      const emotions = [
+        { label: 'Excited & Confident', emoji: '😄', tone: 'Bright, upbeat, energetic voice', face: 'Smiling, relaxed shoulders, open eye contact', meaning: 'Sounds like: “I’m well-prepared and ready to do great!”' },
+        { label: 'Nervous & Worried', emoji: '😟', tone: 'Softer, slightly lower, hurried voice', face: 'Raised eyebrows, tense expression, looking away', meaning: 'Sounds like: “Oh no, I’m worried I might forget what I studied.”' },
+        { label: 'Calm & Serious', emoji: '😐', tone: 'Steady, clear, measured pace', face: 'Composed expression, attentive posture', meaning: 'Sounds like: “I’m sharing an important fact on my schedule.”' }
+      ];
+      const eTabs = document.getElementById('emotion-tabs');
+      const eStage = document.getElementById('emotion-stage');
+      function showEm(i) {
+        const e = emotions[i];
+        eTabs.querySelectorAll('button').forEach((b, idx) => b.classList.toggle('is-active', idx === i));
+        eStage.innerHTML = `<div class="expr-face">${e.emoji}</div>
+          <div style="flex:1;min-width:240px;">
+            <div style="font-family:var(--sq-font-heading);font-size:1.3rem;font-weight:800;color:#142D52;margin-bottom:0.3rem;">“I am writing my exams tomorrow.”</div>
+            <p style="margin:0 0 0.25rem;font-size:0.93rem;"><strong>Voice tone:</strong> ${e.tone}</p>
+            <p style="margin:0 0 0.25rem;font-size:0.93rem;"><strong>Face:</strong> ${e.face}</p>
+            <p style="margin:0;color:#127B75;font-weight:600;font-size:0.93rem;">${e.meaning}</p>
+          </div>`;
+      }
+      emotions.forEach((e, i) => {
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'm3-chip'; b.textContent = e.label;
+        b.addEventListener('click', () => showEm(i)); eTabs.appendChild(b);
+      });
+      showEm(0);
+
+      // Mirror checklist
+      const mWrap = document.getElementById('mirror-checks');
+      ['Picked a childhood story', 'Used expressive voice tone', 'Adjusted voice volume & pace', 'Matched facial expressions', 'Practised natural eye contact'].forEach((item) => {
+        const b = document.createElement('button'); b.type = 'button'; b.className = 'm3-chip'; b.style.textAlign = 'left'; b.textContent = '☐ ' + item;
+        b.addEventListener('click', () => {
+          const on = b.classList.toggle('is-selected');
+          b.textContent = (on ? '☑ ' : '☐ ') + item;
+        });
+        mWrap.appendChild(b);
+      });
+
+      const store = window.Module3Store;
+      const state = store.loadState();
+      const op = document.getElementById('local-opinions');
+      op.value = state.notes.localOpinions || '';
+      document.getElementById('save-op').addEventListener('click', () => {
+        state.notes.localOpinions = op.value; store.saveState(state);
+        document.getElementById('op-saved').style.display = 'inline';
+      });
+
+      store.renderTakeaways('tk-33', 'l3', [
+        'Facial expressions and voice tone help us communicate emotions clearly.',
+        'Natural eye contact builds connection and confidence while speaking.',
+        'We can share opinions respectfully using phrases like “I feel that…” and “Personally, I think…”.'
+      ], 'l3-fill', 'l3-pct');
+
+      if (window.SkillQuestUI && window.SkillQuestUI.observeReveals) window.SkillQuestUI.observeReveals();
+    });
+  </script>
+</body>
+</html>

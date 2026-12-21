@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 17: Writing Practice Studio — Grammar Academy | SkillQuest</title>
+  <meta name="description" content="Practise 7 essential writing types — sentences, paragraphs, formal emails, chats, applications, descriptions, and transitions — with templates, rule-based checklist, preview, copy, and local save." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/design-system.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="grammar.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header id="site-header" class="site-header">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand-logo" aria-label="SkillQuest Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#FFC857"/><path d="M16 9.5L18.7 13.8L23 16L18.7 18.2L16 22.5L13.3 18.2L9 16L13.3 13.8L16 9.5Z" fill="#FF8066"/><circle cx="16" cy="16" r="2.6" fill="#FFFFFF"/></svg></span>
+        <span class="brand-text"><span class="brand-name">Skill<span>Quest</span></span><span class="brand-tagline">Learn Today. Lead Tomorrow.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Grammar Academy Navigation">
+        <a href="../index.html" class="nav-link">SkillQuest Home</a>
+        <a href="index.html" class="nav-link">Grammar Academy</a>
+        <a href="tenses.html" class="nav-link">12 Tenses</a>
+        <a href="speaking.html" class="nav-link">Speaking</a>
+        <a href="writing.html" class="nav-link is-active">Writing</a>
+        <a href="tools.html" class="nav-link">Tools &amp; Reference</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="index.html#roadmap" class="btn btn-coral btn-sm btn-start-desktop">All 17 Modules &rarr;</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span class="hamburger"><span></span><span></span><span></span></span></button>
+      </div>
+    </div>
+    <div id="scroll-progress" class="scroll-progress"></div>
+  </header>
+
+  <div id="mobile-backdrop" class="mobile-nav-backdrop"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-header"><span class="brand-name">Skill<span>Quest</span></span><button id="drawer-close" class="drawer-close" type="button" aria-label="Close menu">&times;</button></div>
+    <nav class="mobile-nav-links">
+      <a href="../index.html" class="mobile-nav-link">SkillQuest Home</a>
+      <a href="index.html" class="mobile-nav-link">Grammar Academy</a>
+      <a href="tenses.html" class="mobile-nav-link">12 Tenses Dashboard</a>
+      <a href="speaking.html" class="mobile-nav-link">Speaking Studio</a>
+      <a href="writing.html" class="mobile-nav-link">Writing Studio</a>
+      <a href="tools.html" class="mobile-nav-link">Tools &amp; Reference</a>
+    </nav>
+  </aside>
+
+  <main id="main-content">
+    <section class="ga-hero" style="padding-bottom:2.6rem;">
+      <div class="container">
+        <nav class="ga-breadcrumb" aria-label="Breadcrumb">
+          <a href="../index.html">SkillQuest Home</a><span>/</span>
+          <a href="index.html">Grammar Academy</a><span>/</span>
+          <span>Module 17: Writing Practice Studio</span>
+        </nav>
+
+        <div class="hero-enter delay-1" style="max-width:860px;">
+          <span class="ga-badge">MODULE 17 &bull; INTERMEDIATE &bull; 45 MIN</span>
+          <h1 class="ga-title">Writing Practice <span class="text-highlight">Studio</span></h1>
+          <p class="ga-tagline">Emails, Paragraphs, Applications &amp; Professional Messages</p>
+          <p class="ga-subtitle">
+            Pick any writing format, load a starter template, draft your text with a live preview, and verify it using our instant rule-based checklist.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <a href="#workspace" class="btn btn-primary">Open Workspace &darr;</a>
+            <button id="complete-top-btn" type="button" class="btn btn-yellow">Mark Module Complete</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="workspace" class="ga-section ga-section--cream">
+      <div class="container">
+        <div class="ga-filters reveal" id="guide-tabs" role="tablist" aria-label="Select writing guide"></div>
+
+        <div class="ga-grid-2 reveal" style="align-items:start;">
+          <div class="ga-card">
+            <h2 id="guide-title" style="font-size:1.3rem;margin-bottom:0.45rem;"></h2>
+            <div class="ga-note" style="margin-top:0;margin-bottom:1rem;">
+              <strong>Key Tips:</strong> <span id="guide-tips"></span>
+            </div>
+
+            <div class="ga-field">
+              <label for="writing-input">Your Draft</label>
+              <textarea id="writing-input" style="min-height:210px;" placeholder="Start writing here or click Load Template below..."></textarea>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:0.6rem;align-items:center;">
+              <button type="button" id="load-template-btn" class="btn btn-secondary btn-sm">Load Template</button>
+              <button type="button" id="save-draft-btn" class="btn btn-primary btn-sm">Save Draft</button>
+              <button type="button" id="copy-draft-btn" class="btn btn-yellow btn-sm">Copy Text</button>
+              <span id="draft-status" style="font-size:0.82rem;font-weight:600;color:var(--ga-green);"></span>
+            </div>
+          </div>
+
+          <div style="display:flex;flex-direction:column;gap:1.2rem;">
+            <div class="ga-card">
+              <h3 style="font-size:1.1rem;margin-bottom:0.5rem;">Rule-Based Writing Checklist</h3>
+              <p style="font-size:0.84rem;color:var(--sq-text-muted);margin:0 0 0.75rem;">
+                Automatic local checks (no AI or server — everything stays in your browser):
+              </p>
+              <ul id="check-list" style="list-style:none;padding:0;margin:0;display:grid;gap:0.48rem;font-size:0.9rem;"></ul>
+            </div>
+
+            <div class="ga-card">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem;">
+                <h3 style="font-size:1.1rem;margin:0;">Live Preview</h3>
+                <span id="word-count" class="ga-pill ga-pill--blue">0 words</span>
+              </div>
+              <div id="live-preview" style="white-space:pre-wrap;font-size:0.93rem;line-height:1.7;color:var(--sq-navy);background:#F8FAFE;border:1px solid var(--sq-border);border-radius:14px;padding:0.95rem 1.05rem;min-height:120px;">
+                Your formatted draft will appear here as you type.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ga-section ga-section--navy" style="padding:2.5rem 0;">
+      <div class="container">
+        <div class="ga-nav-bar" style="border-top:none;padding-top:0;">
+          <a href="speaking.html" class="btn btn-secondary">&larr; Module 16: Speaking Studio</a>
+          <button id="complete-bottom-btn" type="button" class="btn btn-yellow">Mark Module 17 Complete</button>
+          <a href="index.html" class="btn btn-coral">Back to Grammar Academy &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../index.html" class="brand-logo brand-logo--light">
+            <span class="brand-mark"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#142D52"/><circle cx="16" cy="16" r="3.4" fill="#FFFFFF"/></svg></span>
+            <span class="brand-text"><span class="brand-name">Skill<span>Quest</span></span><span class="brand-tagline">Learn Today. Lead Tomorrow.</span></span>
+          </a>
+          <p>SkillQuest Grammar Academy — complete interactive English grammar for everyday speaking, study, interviews, and workplace writing.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Grammar Academy</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Academy Home</a></li>
+            <li><a href="tenses.html">12 Tenses Dashboard</a></li>
+            <li><a href="speaking.html">Speaking Studio</a></li>
+            <li><a href="tools.html">Tools &amp; Reference</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>SkillQuest</h4>
+          <ul class="footer-links">
+            <li><a href="../index.html">SkillQuest Homepage</a></li>
+            <li><a href="../index.html#modules">Employability Modules</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="yr">2026</span> <strong>SkillQuest</strong> &bull; Grammar Academy</p>
+        <p>Progress saved privately in your browser.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/shared.js"></script>
+  <script src="grammar-store.js"></script>
+  <script src="data-studios.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('yr').textContent = new Date().getFullYear();
+      const store = window.GrammarStore;
+      const MOD = 17;
+      let state = store.markStarted(MOD);
+
+      const topBtn = document.getElementById('complete-top-btn');
+      const botBtn = document.getElementById('complete-bottom-btn');
+      function syncDone(isDone) {
+        topBtn.textContent = isDone ? '✓ Completed' : 'Mark Module Complete';
+        botBtn.textContent = isDone ? '✓ Module 17 Completed' : 'Mark Module 17 Complete';
+        topBtn.classList.toggle('btn-primary', isDone);
+        topBtn.classList.toggle('btn-yellow', !isDone);
+        botBtn.classList.toggle('btn-primary', isDone);
+        botBtn.classList.toggle('btn-yellow', !isDone);
+      }
+      syncDone(state.completed.includes(MOD));
+      [topBtn, botBtn].forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const { nowDone } = store.toggleComplete(MOD);
+          syncDone(nowDone);
+        });
+      });
+
+      const guides = window.WRITING_GUIDES;
+      let current = guides[0];
+      const tabsEl = document.getElementById('guide-tabs');
+      const titleEl = document.getElementById('guide-title');
+      const tipsEl = document.getElementById('guide-tips');
+      const inputEl = document.getElementById('writing-input');
+      const previewEl = document.getElementById('live-preview');
+      const wcEl = document.getElementById('word-count');
+      const checkEl = document.getElementById('check-list');
+      const statusEl = document.getElementById('draft-status');
+
+      function updateAnalysis() {
+        const raw = inputEl.value;
+        const text = raw.trim();
+        const words = text ? text.split(/\s+/).length : 0;
+        wcEl.textContent = `${words} word${words === 1 ? '' : 's'}`;
+        previewEl.textContent = text || 'Your formatted draft will appear here as you type.';
+
+        const startsCap = /^[A-Z]/.test(text);
+        const endsPunct = /[.!?]$/.test(text) || /Sincerely,|Best regards,|Thanks,|Regards,/i.test(text) || /\[Your Full Name\]$/i.test(text);
+        const hasStandaloneLowerI = /(^|\s)i(\s|[,.!?]|$)/.test(text);
+        const hasSlang = /\b(ur|u|omg|btw|idk|gonna|wanna|thx)\b/i.test(text);
+
+        const rules = [
+          { ok: text.length > 0 && startsCap, label: 'Starts with a capital letter' },
+          { ok: text.length > 0 && endsPunct, label: 'Ends with punctuation (. ? !) or formal closing' },
+          { ok: words >= 8, label: 'Has enough detail (8+ words)' },
+          { ok: !hasStandaloneLowerI, label: 'Pronoun “I” is always capitalised' },
+          { ok: !hasSlang, label: 'No casual text slang (ur, omg, thx, etc.)' },
+          { ok: true, label: 'Self-check: read aloud once for Subject-Verb agreement' }
+        ];
+
+        checkEl.innerHTML = rules.map((r) => `
+          <li style="display:flex;align-items:center;gap:0.5rem;padding:0.45rem 0.7rem;border-radius:10px;background:${r.ok ? 'var(--ga-green-soft)' : 'var(--ga-red-soft)'};color:${r.ok ? 'var(--ga-green)' : 'var(--ga-red)'};font-weight:600;">
+            <span>${r.ok ? '✓' : '○'}</span><span>${r.label}</span>
+          </li>
+        `).join('');
+      }
+
+      function selectGuide(g) {
+        current = g;
+        tabsEl.querySelectorAll('.ga-chip').forEach((b) => {
+          b.classList.toggle('is-active', b.dataset.id === g.id);
+        });
+        titleEl.textContent = g.title;
+        tipsEl.textContent = g.tips;
+        state = store.load();
+        inputEl.value = (state.writingDrafts && state.writingDrafts[g.id]) || '';
+        statusEl.textContent = '';
+        updateAnalysis();
+      }
+
+      guides.forEach((g) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'ga-chip';
+        btn.dataset.id = g.id;
+        btn.textContent = g.title.replace(/^\d+\.\s*/, '');
+        btn.addEventListener('click', () => selectGuide(g));
+        tabsEl.appendChild(btn);
+      });
+
+      inputEl.addEventListener('input', updateAnalysis);
+
+      document.getElementById('load-template-btn').addEventListener('click', () => {
+        inputEl.value = current.template;
+        updateAnalysis();
+        statusEl.textContent = 'Template loaded — customise it with your details!';
+      });
+
+      document.getElementById('save-draft-btn').addEventListener('click', () => {
+        store.saveNote('writingDrafts', current.id, inputEl.value);
+        store.recordPractice();
+        statusEl.textContent = '✓ Draft saved in your browser!';
+        setTimeout(() => { statusEl.textContent = ''; }, 2400);
+      });
+
+      document.getElementById('copy-draft-btn').addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText(inputEl.value);
+          statusEl.textContent = '✓ Copied to clipboard!';
+        } catch {
+          statusEl.textContent = 'Select the text and press Ctrl+C to copy.';
+        }
+        setTimeout(() => { statusEl.textContent = ''; }, 2400);
+      });
+
+      selectGuide(guides[0]);
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Priya creating digital art on a laptop tablet">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF8EB"/>
+      <stop offset="50%" stop-color="#F8FBFF"/>
+      <stop offset="100%" stop-color="#EAF3FF"/>
+    </linearGradient>
+    <linearGradient id="art" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFC857"/>
+      <stop offset="55%" stop-color="#FF8066"/>
+      <stop offset="100%" stop-color="#315DA8"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#pbg)"/>
+  <circle cx="620" cy="145" r="110" fill="#FFC857" opacity="0.22"/>
+  <circle cx="170" cy="170" r="85" fill="#1FA8A0" opacity="0.16"/>
+
+  <!-- Floating Idea Lightbulb -->
+  <g transform="translate(465,108)">
+    <circle r="34" fill="#FFF1CC" stroke="#142D52" stroke-width="2.5"/>
+    <path d="M0 -18C-9 -18 -14 -11 -14 -4C-14 2 -10 7 -6 10V15H6V10C10 7 14 2 14 -4C14 -11 9 -18 0 -18Z" fill="#FFC857" stroke="#142D52" stroke-width="2.2"/>
+    <rect x="-5" y="15" width="10" height="5" rx="2" fill="#315DA8"/>
+    <path d="M0 -28V-24M-22 -14L-18 -11M22 -14L18 -11" stroke="#D98F00" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <!-- Color Palette Floating Icon -->
+  <g transform="translate(645,255)">
+    <rect x="-42" y="-38" width="84" height="76" rx="22" fill="#FFFFFF" stroke="#142D52" stroke-width="2.5"/>
+    <circle cx="-16" cy="-12" r="9" fill="#FF8066"/>
+    <circle cx="12" cy="-14" r="9" fill="#FFC857"/>
+    <circle cx="18" cy="12" r="9" fill="#1FA8A0"/>
+    <circle cx="-12" cy="14" r="9" fill="#315DA8"/>
+  </g>
+
+  <!-- Priya Character -->
+  <g transform="translate(300,260)">
+    <!-- Long wavy hair behind -->
+    <path d="M-56 -16C-68 30 -72 86 -52 118C-38 140 38 140 52 118C72 86 68 30 56 -16Z" fill="#182742" stroke="#142D52" stroke-width="2.5"/>
+    <!-- Shoulders / teal top -->
+    <path d="M-92 185C-88 102 -46 68 0 68C46 68 88 102 92 185Z" fill="#1FA8A0" stroke="#142D52" stroke-width="3"/>
+    <path d="M-24 68Q0 96 24 68" fill="#FFF8EB" stroke="#142D52" stroke-width="2.5"/>
+    <!-- Neck & Head -->
+    <rect x="-16" y="24" width="32" height="48" rx="12" fill="#D9986A" stroke="#142D52" stroke-width="2.8"/>
+    <ellipse cx="0" cy="-18" rx="46" ry="52" fill="#E3A578" stroke="#142D52" stroke-width="3"/>
+    <!-- Hair bangs -->
+    <path d="M-46 -26C-44 -68 -14 -78 16 -76C42 -74 52 -52 46 -22C26 -44 -2 -48 -46 -26Z" fill="#182742"/>
+    <circle cx="-16" cy="-16" r="4" fill="#142D52"/>
+    <circle cx="16" cy="-16" r="4" fill="#142D52"/>
+    <path d="M-15 6Q0 22 15 6" fill="none" stroke="#142D52" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="-26" cy="-4" rx="6" ry="3.5" fill="#FF8066" opacity="0.35"/>
+    <ellipse cx="26" cy="-4" rx="6" ry="3.5" fill="#FF8066" opacity="0.35"/>
+  </g>
+
+  <!-- Desk -->
+  <rect x="85" y="445" width="630" height="24" rx="12" fill="#E8C99B" stroke="#142D52" stroke-width="3"/>
+  <rect x="115" y="469" width="570" height="131" fill="#F4E5CE" stroke="#142D52" stroke-width="3"/>
+
+  <!-- Sleek Digital Design Laptop/Tablet -->
+  <g transform="translate(500,348)">
+    <rect x="-112" y="-76" width="224" height="162" rx="16" fill="#142D52" stroke="#142D52" stroke-width="3"/>
+    <rect x="-98" y="-62" width="196" height="134" rx="9" fill="#FFFFFF"/>
+    <!-- Abstract colorful digital art on screen -->
+    <circle cx="-26" cy="-8" r="38" fill="url(#art)" opacity="0.9"/>
+    <polygon points="10,48 54,-38 88,48" fill="#1FA8A0" opacity="0.85"/>
+    <circle cx="48" cy="-32" r="14" fill="#FFC857"/>
+    <path d="M-76 34Q-24 -2 22 24T82 -4" fill="none" stroke="#142D52" stroke-width="3.2" stroke-linecap="round"/>
+    <path d="M-136 86H136L122 104H-122Z" fill="#CBD8EC" stroke="#142D52" stroke-width="2.5" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Sketchbook & Pencils -->
+  <rect x="148" y="410" width="96" height="35" rx="6" fill="#FFFFFF" stroke="#142D52" stroke-width="2.5"/>
+  <rect x="160" y="392" width="10" height="44" rx="3" transform="rotate(-14 165 414)" fill="#FF8066" stroke="#142D52" stroke-width="2"/>
+  <rect x="180" y="388" width="10" height="48" rx="3" transform="rotate(8 185 412)" fill="#FFC857" stroke="#142D52" stroke-width="2"/>
+  <rect x="198" y="394" width="10" height="42" rx="3" transform="rotate(24 203 415)" fill="#315DA8" stroke="#142D52" stroke-width="2"/>
+</svg>
