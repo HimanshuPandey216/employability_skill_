@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ECEBFF"/>
+      <stop offset="55%" stop-color="#F6F9FF"/>
+      <stop offset="100%" stop-color="#E7FAF7"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#142D52"/>
+      <stop offset="100%" stop-color="#5A54D1"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="36" fill="url(#bg)"/>
+  <circle cx="130" cy="110" r="88" fill="#5A54D1" opacity="0.12"/>
+  <circle cx="690" cy="490" r="110" fill="#1FA8A0" opacity="0.13"/>
+  <circle cx="660" cy="120" r="46" fill="#FFC857" opacity="0.28"/>
+
+  <!-- Main Laptop Illustration -->
+  <rect x="200" y="170" width="400" height="255" rx="22" fill="#142D52"/>
+  <rect x="218" y="188" width="364" height="218" rx="12" fill="url(#screen)"/>
+  <!-- Search bar inside screen -->
+  <rect x="255" y="220" width="290" height="42" rx="21" fill="#FFFFFF"/>
+  <circle cx="282" cy="241" r="9" stroke="#5A54D1" stroke-width="3" fill="none"/>
+  <line x1="289" y1="248" x2="296" y2="255" stroke="#5A54D1" stroke-width="3" stroke-linecap="round"/>
+  <rect x="310" y="236" width="150" height="10" rx="5" fill="#CBD5E1"/>
+  <!-- Mini app tiles -->
+  <rect x="255" y="284" width="84" height="86" rx="14" fill="#FFFFFF" opacity="0.16"/>
+  <rect x="275" y="302" width="44" height="32" rx="8" fill="#FFC857"/>
+  <rect x="270" y="346" width="54" height="8" rx="4" fill="#FFFFFF" opacity="0.8"/>
+
+  <rect x="358" y="284" width="84" height="86" rx="14" fill="#FFFFFF" opacity="0.16"/>
+  <circle cx="400" cy="318" r="19" fill="#1FA8A0"/>
+  <path d="M392 318l6 6 11-12" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="373" y="346" width="54" height="8" rx="4" fill="#FFFFFF" opacity="0.8"/>
+
+  <rect x="461" y="284" width="84" height="86" rx="14" fill="#FFFFFF" opacity="0.16"/>
+  <rect x="480" y="302" width="46" height="32" rx="7" fill="#FF8066"/>
+  <path d="M482 305l21 15 21-15" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" fill="none"/>
+  <rect x="476" y="346" width="54" height="8" rx="4" fill="#FFFFFF" opacity="0.8"/>
+
+  <!-- Laptop Base -->
+  <path d="M145 432h510l-22 34H167l-22-34z" fill="#334155"/>
+  <rect x="345" y="432" width="110" height="10" rx="5" fill="#64748B"/>
+
+  <!-- Floating Badge: CPU -->
+  <g>
+    <rect x="64" y="220" width="116" height="88" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <rect x="97" y="238" width="50" height="32" rx="8" fill="#EBEAFE" stroke="#5A54D1" stroke-width="2.5"/>
+    <text x="122" y="259" font-family="Poppins, sans-serif" font-size="13" font-weight="800" fill="#3D37A8" text-anchor="middle">CPU</text>
+    <text x="122" y="292" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#142D52" text-anchor="middle">Computers</text>
+  </g>
+
+  <!-- Floating Badge: SMART Safety -->
+  <g>
+    <rect x="620" y="185" width="128" height="94" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <path d="M684 202l22 8v15c0 13-9 23-22 28-13-5-22-15-22-28v-15l22-8z" fill="#22A06B"/>
+    <path d="M675 227l6 6 13-13" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="684" y="268" font-family="Inter, sans-serif" font-size="12" font-weight="700" fill="#142D52" text-anchor="middle">SMART Safety</text>
+  </g>
+
+  <!-- Floating Badge: Video Meeting -->
+  <g>
+    <rect x="595" y="340" width="150" height="84" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <rect x="622" y="359" width="38" height="28" rx="7" fill="#315DA8"/>
+    <polygon points="660,367 674,359 674,387 660,379" fill="#315DA8"/>
+    <text x="706" y="378" font-family="Poppins, sans-serif" font-size="13" font-weight="800" fill="#142D52" text-anchor="middle">Meet</text>
+    <text x="670" y="408" font-family="Inter, sans-serif" font-size="11.5" font-weight="600" fill="#475569" text-anchor="middle">Online Interviews</text>
+  </g>
+
+  <!-- Floating Badge: Email -->
+  <g>
+    <rect x="55" y="358" width="132" height="76" rx="20" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <rect x="82" y="376" width="44" height="30" rx="6" fill="#FF8066"/>
+    <path d="M84 379l20 14 20-14" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+    <text x="150" y="396" font-family="Poppins, sans-serif" font-size="12.5" font-weight="800" fill="#142D52" text-anchor="middle">@mail</text>
+    <text x="121" y="422" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#475569" text-anchor="middle">CC / BCC / Attach</text>
+  </g>
+</svg>

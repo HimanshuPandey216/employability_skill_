@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesson 5.2: Using Search Engines — Module 05 | SkillQuest</title>
+  <meta name="description" content="Understand how search engines work like a librarian, explore Google, Bing, Yahoo, and DuckDuckGo, and practise using specific keywords." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/design-system.css" />
+  <link rel="stylesheet" href="../../css/animations.css" />
+  <link rel="stylesheet" href="module-05.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header id="site-header" class="site-header">
+    <div class="container nav-inner">
+      <a href="../../index.html" class="brand-logo" aria-label="SkillQuest Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#FFC857"/><path d="M16 9.5L18.7 13.8L23 16L18.7 18.2L16 22.5L13.3 18.2L9 16L13.3 13.8L16 9.5Z" fill="#FF8066"/><circle cx="16" cy="16" r="2.6" fill="#FFFFFF"/></svg></span>
+        <span class="brand-text"><span class="brand-name">Skill<span>Quest</span></span><span class="brand-tagline">Learn Today. Lead Tomorrow.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Module 05 Navigation">
+        <a href="index.html" class="nav-link">Module 05</a>
+        <a href="lesson-5-1.html" class="nav-link">5.1</a>
+        <a href="lesson-5-2.html" class="nav-link is-active">5.2</a>
+        <a href="lesson-5-3.html" class="nav-link">5.3</a>
+        <a href="lesson-5-4.html" class="nav-link">5.4</a>
+        <a href="lesson-5-5.html" class="nav-link">5.5</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="lesson-5-3.html" class="btn btn-coral btn-sm btn-start-desktop">Next Lesson &rarr;</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span class="hamburger"><span></span><span></span><span></span></span></button>
+      </div>
+    </div>
+    <div id="scroll-progress" class="scroll-progress"></div>
+  </header>
+
+  <div id="mobile-backdrop" class="mobile-nav-backdrop"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-header"><span class="brand-name">Skill<span>Quest</span></span><button id="drawer-close" class="drawer-close" type="button" aria-label="Close menu">&times;</button></div>
+    <nav class="mobile-nav-links">
+      <a href="../../index.html" class="mobile-nav-link">Home</a>
+      <a href="index.html" class="mobile-nav-link">Module 05 Overview</a>
+      <a href="lesson-5-1.html" class="mobile-nav-link">5.1 Basics of Computers</a>
+      <a href="lesson-5-2.html" class="mobile-nav-link">5.2 Using Search Engines</a>
+      <a href="lesson-5-3.html" class="mobile-nav-link">5.3 Internet Safety</a>
+      <a href="lesson-5-4.html" class="mobile-nav-link">5.4 Communication Using Email</a>
+      <a href="lesson-5-5.html" class="mobile-nav-link">5.5 Online Meeting Tools</a>
+    </nav>
+  </aside>
+
+  <main id="main-content">
+    <section class="m5-hero" style="padding-bottom:2.6rem;">
+      <div class="container">
+        <nav class="m5-breadcrumb"><a href="../../index.html">Home</a><span>/</span><a href="index.html">Module 05</a><span>/</span><span>Lesson 5.2</span></nav>
+        <div class="hero-enter delay-1" style="max-width:860px;">
+          <span class="m5-badge">LESSON 5.2 &bull; ~1 HOUR</span>
+          <h1 class="m5-title">Using <span class="text-highlight">Search Engines</span></h1>
+          <p class="m5-subtitle">Meet the “librarian of the internet” — learn how search engines work, compare popular tools, and write sharp keywords that find answers fast.</p>
+          <div class="m5-obj-box" style="margin-top:1.1rem;">
+            <h3>In this lesson you will learn:</h3>
+            <div class="m5-obj-list">
+              <div class="m5-obj-item"><span class="m5-obj-num">1</span><span>What are search engines?</span></div>
+              <div class="m5-obj-item"><span class="m5-obj-num">2</span><span>About Google and a few other search engines.</span></div>
+              <div class="m5-obj-item"><span class="m5-obj-num">3</span><span>How to use keywords effectively.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="m5-subnav">
+      <div class="container m5-subnav-inner">
+        <div class="m5-subnav-pills">
+          <a href="#what" class="m5-subnav-pill is-active">Library Example</a>
+          <a href="#engines" class="m5-subnav-pill">Popular Engines</a>
+          <a href="#simulator" class="m5-subnav-pill">Search Simulator</a>
+          <a href="#keywords" class="m5-subnav-pill">Keywords Lab</a>
+          <a href="#activity" class="m5-subnav-pill">Workbook Activity</a>
+        </div>
+        <div class="m5-mini-prog"><span id="l2-mini-pct">0%</span><div class="m5-mini-bar"><div id="l2-mini-fill" class="m5-mini-fill"></div></div></div>
+      </div>
+    </div>
+
+    <!-- Library Analogy -->
+    <section id="what" class="m5-section m5-section--cream">
+      <div class="container">
+        <div class="m5-card" style="margin-bottom:2rem;border-left:5px solid #315DA8;">
+          <span class="m5-stage m5-stage--blue">Thinking Box</span>
+          <h3 style="margin-bottom:0.4rem;">What Were Your Last 3 Searches?</h3>
+          <div class="m5-field" style="margin-bottom:0.5rem;">
+            <textarea id="l2-thinking" style="min-height:76px;" placeholder="List the last 3 things you searched for online..."></textarea>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;">
+            <button type="button" id="l2-save-think" class="btn btn-primary btn-sm">Save Notes</button>
+            <span id="l2-think-status" style="font-size:0.82rem;font-weight:600;color:var(--m5-green);"></span>
+          </div>
+        </div>
+
+        <div class="m5-sec-head">
+          <span class="m5-stage m5-stage--blue">Section 1</span>
+          <h2>A Search Engine Is the Librarian of the Internet</h2>
+          <p>Imagine walking into a huge library with thousands of books on physics, geography, history, science, and art.</p>
+        </div>
+
+        <div class="m5-formula">
+          <div class="m5-f-box">Big Library<br/><small style="opacity:0.85;font-weight:500;">Thousands of books</small></div>
+          <span class="m5-f-arrow">&rarr;</span>
+          <div class="m5-f-box" style="background:rgba(255,200,87,0.22);border-color:#FFC857;">Ask the Librarian<br/><small style="opacity:0.9;font-weight:500;">“History of Greece?”</small></div>
+          <span class="m5-f-arrow">&equals;</span>
+          <div class="m5-f-box">Search Engine<br/><small style="opacity:0.85;font-weight:500;">Finds linked web pages on WWW</small></div>
+        </div>
+
+        <div class="m5-dual" style="margin-top:1.25rem;">
+          <div class="m5-card">
+            <h3>How the World Wide Web (WWW) Works</h3>
+            <p style="color:var(--sq-text-secondary);line-height:1.68;">All information online is stored on <strong>web pages</strong>. These web pages are linked together and stored on the <strong>World Wide Web (WWW)</strong>. You need an internet connection and a search engine to access them quickly.</p>
+          </div>
+          <div class="m5-card">
+            <h3>What the Search Engine Does</h3>
+            <p style="color:var(--sq-text-secondary);line-height:1.68;">Type a few words describing what you need. The search engine looks across the web and shows you the relevant web pages containing those words — saving you years of searching manually!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Popular Search Engines -->
+    <section id="engines" class="m5-section m5-section--indigo">
+      <div class="container">
+        <div class="m5-sec-head">
+          <span class="m5-stage">Section 2</span>
+          <h2>Popular Search Engines</h2>
+          <p>According to the workbook, <strong>Google</strong> is the most used search engine in the world. Here are four popular options:</p>
+        </div>
+
+        <div class="m5-quad">
+          <article class="m5-card" style="border-top:4px solid #315DA8;">
+            <h3>Google</h3>
+            <p style="font-size:0.88rem;color:var(--sq-text-secondary);">The most widely used search engine in the world for quick facts, images, maps, and study help.</p>
+            <div class="m5-note m5-note--info" style="font-size:0.8rem;margin-top:0.6rem;">Try: “Capital of France”</div>
+          </article>
+          <article class="m5-card" style="border-top:4px solid #1FA8A0;">
+            <h3>Bing</h3>
+            <p style="font-size:0.88rem;color:var(--sq-text-secondary);">Microsoft’s search engine featuring web results, news, images, and daily scenic backgrounds.</p>
+            <div class="m5-note" style="font-size:0.8rem;margin-top:0.6rem;background:var(--sq-teal-soft);">Try: “Weather in Chennai”</div>
+          </article>
+          <article class="m5-card" style="border-top:4px solid #5A54D1;">
+            <h3>Yahoo</h3>
+            <p style="font-size:0.88rem;color:var(--sq-text-secondary);">A long-standing web search engine that also connects users to mail, finance, and weather.</p>
+            <div class="m5-note" style="font-size:0.8rem;margin-top:0.6rem;background:var(--m5-accent-soft);">Try: “Basic computer parts”</div>
+          </article>
+          <article class="m5-card" style="border-top:4px solid #E65D41;">
+            <h3>DuckDuckGo</h3>
+            <p style="font-size:0.88rem;color:var(--sq-text-secondary);">A privacy-focused search engine designed to search the web without tracking your activity.</p>
+            <div class="m5-note" style="font-size:0.8rem;margin-top:0.6rem;background:var(--sq-coral-soft);">Try: “Safe browsing tips”</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Search Simulator -->
+    <section id="simulator" class="m5-section">
+      <div class="container">
+        <div class="m5-sec-head">
+          <span class="m5-stage m5-stage--teal">Section 3 &bull; Simulated Practice</span>
+          <h2>How to Use Google Search</h2>
+          <p>Follow the 5 steps: open Google &rarr; find the search bar &rarr; type keywords &rarr; press Enter or click Search &rarr; explore results. Try it safely below!</p>
+        </div>
+
+        <div class="m5-card" style="max-width:780px;">
+          <div style="text-align:center;font-family:var(--sq-font-heading);font-weight:800;font-size:1.75rem;letter-spacing:-0.02em;margin-bottom:0.85rem;">
+            <span style="color:#315DA8;">S</span><span style="color:#E65D41;">k</span><span style="color:#D98F00;">i</span><span style="color:#315DA8;">l</span><span style="color:#22A06B;">l</span><span style="color:#E65D41;">Search</span>
+            <small style="display:block;font-size:0.74rem;font-weight:600;color:var(--sq-text-muted);letter-spacing:0.02em;">Offline learning simulator (no login or data sent)</small>
+          </div>
+          <div style="display:flex;gap:0.6rem;flex-wrap:wrap;">
+            <input id="sim-q" type="text" value="Capital of France" style="flex:1;min-width:220px;padding:0.78rem 1.1rem;border-radius:999px;border:1.5px solid var(--sq-border-strong);font-size:0.95rem;" aria-label="Search simulator input" />
+            <button type="button" id="sim-btn" class="btn btn-primary">Search</button>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.4rem;margin-top:0.7rem;">
+            <button type="button" class="m5-chip" data-sq="Capital of France">Capital of France</button>
+            <button type="button" class="m5-chip" data-sq="Capital of New Zealand">Capital of New Zealand</button>
+            <button type="button" class="m5-chip" data-sq="recipe">recipe</button>
+            <button type="button" class="m5-chip" data-sq="Indian recipe butter paneer">Indian recipe butter paneer</button>
+          </div>
+          <div id="sim-results" style="margin-top:1.1rem;display:grid;gap:0.7rem;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Butter Paneer Keyword Evolution -->
+    <section id="keywords" class="m5-section m5-section--cream">
+      <div class="container">
+        <div class="m5-sec-head">
+          <span class="m5-stage m5-stage--warm">Section 4 &bull; Core Skill</span>
+          <h2>Understanding Keywords: The Butter Paneer Example</h2>
+          <p>Keywords are the important words you type to tell the search engine exactly what you want. Watch how results improve with each step:</p>
+        </div>
+
+        <div class="m5-tri">
+          <article class="m5-card" style="border-top:4px solid #E65D41;">
+            <span class="m5-stage m5-stage--coral">Step 1: Too Broad</span>
+            <h3>“Recipe”</h3>
+            <p style="font-size:0.9rem;color:var(--sq-text-secondary);">Returns thousands of pages with all kinds of recipes (cakes, soups, pasta, biryani...). Hard to find butter paneer!</p>
+          </article>
+          <article class="m5-card" style="border-top:4px solid #D98F00;">
+            <span class="m5-stage m5-stage--warm">Step 2: Better</span>
+            <h3>“Paneer recipe”</h3>
+            <p style="font-size:0.9rem;color:var(--sq-text-secondary);">Narrower! Shows Kadhai Paneer, Paneer Handi, Paneer Mutter, Palak Paneer — still takes extra browsing.</p>
+          </article>
+          <article class="m5-card" style="border-top:4px solid #22A06B;">
+            <span class="m5-stage m5-stage--green">Step 3: Specific &amp; Fast</span>
+            <h3>“Indian recipe butter paneer”</h3>
+            <p style="font-size:0.9rem;color:var(--sq-text-secondary);">Shows the exact Indian-style butter paneer recipe right at the top!</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workbook Activity -->
+    <section id="activity" class="m5-section m5-section--indigo">
+      <div class="container">
+        <div class="m5-sec-head">
+          <span class="m5-stage">Section 5 &bull; Workbook Activity</span>
+          <h2>Choose the Best Keywords</h2>
+          <p>Pick the clearest, most specific keyword phrase for each search goal.</p>
+        </div>
+
+        <div class="m5-dual" id="l2-quiz" style="margin-bottom:1.5rem;"></div>
+
+        <div class="m5-card">
+          <h3>Mini Research Practice (Try on Google)</h3>
+          <p style="font-size:0.9rem;color:var(--sq-text-secondary);margin-bottom:0.85rem;">Note: Current office-holders (like Prime Ministers) can change over time — always verify live using a search engine!</p>
+          <div class="m5-dual">
+            <div class="m5-field"><label for="l2-countries">2 countries you would like to learn more about</label><input id="l2-countries" type="text" placeholder="e.g., Japan, New Zealand" /></div>
+            <div class="m5-field"><label for="l2-people">2 famous people you want to learn about</label><input id="l2-people" type="text" placeholder="e.g., A. P. J. Abdul Kalam, Marie Curie" /></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:0.75rem;">
+            <button type="button" id="l2-save-res" class="btn btn-primary btn-sm">Save Research Notes</button>
+            <span id="l2-res-status" style="font-size:0.82rem;font-weight:600;color:var(--m5-green);"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="m5-section m5-section--navy">
+      <div class="container">
+        <span class="m5-stage" style="background:rgba(255,200,87,0.2);color:#FFC857;">What I Learnt Today</span>
+        <h2 style="margin-bottom:0.5rem;">Lesson 5.2 Key Takeaways</h2>
+        <p style="opacity:0.86;margin-bottom:1.4rem;">Tap each takeaway you understand well to save your Module 05 progress.</p>
+        <div class="m5-tk-grid" id="l2-tk-grid"></div>
+        <div class="m5-lesson-nav">
+          <a href="lesson-5-1.html" class="btn btn-secondary">&larr; Prev: 5.1 Basics of Computers</a>
+          <a href="lesson-5-3.html" class="btn btn-coral">Next: 5.3 Internet Safety &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../js/shared.js"></script>
+  <script src="module-05.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const store = window.Module5Store;
+      const st = store.loadState();
+      const th = document.getElementById('l2-thinking');
+      th.value = st.notes.l2Thinking || '';
+      document.getElementById('l2-save-think').addEventListener('click', () => {
+        const s = store.loadState(); s.notes.l2Thinking = th.value.trim(); store.saveState(s);
+        const el = document.getElementById('l2-think-status'); el.textContent = '✓ Saved!'; setTimeout(() => el.textContent = '', 2000);
+      });
+
+      const cEl = document.getElementById('l2-countries');
+      const pEl = document.getElementById('l2-people');
+      cEl.value = st.notes.l2Countries || ''; pEl.value = st.notes.l2People || '';
+      document.getElementById('l2-save-res').addEventListener('click', () => {
+        const s = store.loadState(); s.notes.l2Countries = cEl.value.trim(); s.notes.l2People = pEl.value.trim(); store.saveState(s);
+        const el = document.getElementById('l2-res-status'); el.textContent = '✓ Saved!'; setTimeout(() => el.textContent = '', 2000);
+      });
+
+      // Simulated search
+      const SIM = {
+        'capital of france': [{ t: 'Paris — Capital of France', u: 'Example reference', d: 'Paris is the capital and most populous city of France.' }],
+        'capital of new zealand': [{ t: 'Wellington — Capital of New Zealand', u: 'Example reference', d: 'Wellington is the capital city of New Zealand (note: not Auckland!).' }],
+        'recipe': [
+          { t: '10,000+ Recipes — Cakes, Soups, Pasta, Snacks', u: 'Broad query warning', d: 'Too general! Add specific keywords like “Indian recipe butter paneer” to narrow results.' },
+          { t: 'Quick Breakfast Recipes', u: 'Generic result', d: 'Many unrelated dishes appear because the keyword is only one broad word.' }
+        ],
+        'indian recipe butter paneer': [
+          { t: 'Authentic Indian Butter Paneer Recipe (Step by Step)', u: 'Exact match!', d: 'Clear, specific keywords bring the exact recipe you want right to the top.' }
+        ]
+      };
+      function runSim() {
+        const q = document.getElementById('sim-q').value.trim().toLowerCase();
+        const box = document.getElementById('sim-results');
+        const hits = SIM[q];
+        if (hits) {
+          box.innerHTML = hits.map((h) => `<div style="background:#F8FAFE;border:1px solid var(--sq-border);border-radius:14px;padding:0.9rem 1.05rem;">
+            <div style="font-size:0.75rem;color:var(--m5-green);font-weight:700;">${h.u}</div>
+            <div style="font-family:var(--sq-font-heading);font-weight:700;color:var(--sq-royal);margin:0.15rem 0;">${h.t}</div>
+            <div style="font-size:0.88rem;color:var(--sq-text-secondary);">${h.d}</div></div>`).join('');
+        } else {
+          const words = q.split(/\s+/).filter(Boolean).length;
+          box.innerHTML = `<div style="background:#F8FAFE;border:1px solid var(--sq-border);border-radius:14px;padding:0.9rem 1.05rem;">
+            <div style="font-size:0.75rem;color:var(--m5-accent-deep);font-weight:700;">Simulated Search Result (${words} keyword${words === 1 ? '' : 's'})</div>
+            <div style="font-size:0.9rem;color:var(--sq-text);margin-top:0.2rem;">${words <= 1 ? 'Tip: One broad word returns lots of mixed pages. Try adding 2–3 more specific keywords!' : 'Nice! Using multiple specific keywords helps search engines find exact, relevant web pages.'}</div></div>`;
+        }
+      }
+      document.getElementById('sim-btn').addEventListener('click', runSim);
+      document.getElementById('sim-q').addEventListener('keydown', (e) => { if (e.key === 'Enter') runSim(); });
+      document.querySelectorAll('[data-sq]').forEach((b) => b.addEventListener('click', () => { document.getElementById('sim-q').value = b.dataset.sq; runSim(); }));
+      runSim();
+
+      // Activity Q1 & Q2
+      const qs = [
+        { q: 'Q1. Birthday of the Prime Minister of India', opts: ['a. Prime Minister of India birthday', 'b. Current Prime Minister of India birthday', 'c. Prime Minister of India'], ans: 1, why: 'Adding “current” and “birthday” gives the most accurate and up-to-date result.' },
+        { q: 'Q2. Address of Hyundai factory in your town', opts: ['a. Hyundai address', 'b. Hyundai factory address', 'c. Hyundai factory address, name of your town'], ans: 2, why: 'Adding both “factory” and your town name filters out showrooms and factories in other cities.' }
+      ];
+      const qBox = document.getElementById('l2-quiz');
+      qs.forEach((item, qi) => {
+        const card = document.createElement('article');
+        card.className = 'm5-card';
+        card.innerHTML = `<h3 style="font-size:1.05rem;margin-bottom:0.7rem;">${item.q}</h3>
+          <div style="display:grid;gap:0.45rem;margin-bottom:0.65rem;">
+            ${item.opts.map((o, oi) => `<button type="button" class="m5-chip" style="text-align:left;border-radius:12px;" data-o="${oi}">${o}</button>`).join('')}
+          </div><div id="l2-qfb-${qi}" style="font-size:0.86rem;"></div>`;
+        qBox.appendChild(card);
+        card.querySelectorAll('button').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            card.querySelectorAll('button').forEach((b) => b.classList.remove('is-selected'));
+            btn.classList.add('is-selected');
+            const ok = Number(btn.dataset.o) === item.ans;
+            const fb = document.getElementById(`l2-qfb-${qi}`);
+            fb.style.color = ok ? 'var(--m5-green)' : 'var(--m5-red)';
+            fb.textContent = (ok ? '✓ Best choice! ' : 'Almost — ') + item.why;
+          });
+        });
+      });
+
+      store.renderTakeaways('l2-tk-grid', 'l2', [
+        'A search engine helps you find data stored on the World Wide Web (WWW).',
+        'The search bar helps you find what you need when you type keywords.',
+        'Google, Bing, Yahoo, and DuckDuckGo are popular search engines.',
+        'Google is the most used search engine in the world.'
+      ], 'l2-mini-fill', 'l2-mini-pct');
+    });
+  </script>
+</body>
+</html>

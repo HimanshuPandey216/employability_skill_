@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesson 5.5: Using Online Meeting Tools for Interviews — Module 05 | SkillQuest</title>
+  <meta name="description" content="Master Zoom and Google Meet walkthroughs, compare both platforms, and practise in a simulated Online Interview Room with preparation checklist." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/design-system.css" />
+  <link rel="stylesheet" href="../../css/animations.css" />
+  <link rel="stylesheet" href="module-05.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header id="site-header" class="site-header">
+    <div class="container nav-inner">
+      <a href="../../index.html" class="brand-logo" aria-label="SkillQuest Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#FFC857"/><path d="M16 9.5L18.7 13.8L23 16L18.7 18.2L16 22.5L13.3 18.2L9 16L13.3 13.8L16 9.5Z" fill="#FF8066"/><circle cx="16" cy="16" r="2.6" fill="#FFFFFF"/></svg></span>
+        <span class="brand-text"><span class="brand-name">Skill<span>Quest</span></span><span class="brand-tagline">Learn Today. Lead Tomorrow.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Module 05 Navigation">
+        <a href="index.html" class="nav-link">Module 05</a>
+        <a href="lesson-5-1.html" class="nav-link">5.1</a>
+        <a href="lesson-5-2.html" class="nav-link">5.2</a>
+        <a href="lesson-5-3.html" class="nav-link">5.3</a>
+        <a href="lesson-5-4.html" class="nav-link">5.4</a>
+        <a href="lesson-5-5.html" class="nav-link is-active">5.5</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-coral btn-sm btn-start-desktop">Module 05 Home &rarr;</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span class="hamburger"><span></span><span></span><span></span></span></button>
+      </div>
+    </div>
+    <div id="scroll-progress" class="scroll-progress"></div>
+  </header>
+
+  <div id="mobile-backdrop" class="mobile-nav-backdrop"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-header"><span class="brand-name">Skill<span>Quest</span></span><button id="drawer-close" class="drawer-close" type="button" aria-label="Close menu">&times;</button></div>
+    <nav class="mobile-nav-links">
+      <a href="../../index.html" class="mobile-nav-link">Home</a>
+      <a href="index.html" class="mobile-nav-link">Module 05 Overview</a>
+      <a href="lesson-5-1.html" class="mobile-nav-link">5.1 Basics of Computers</a>
+      <a href="lesson-5-2.html" class="mobile-nav-link">5.2 Using Search Engines</a>
+      <a href="lesson-5-3.html" class="mobile-nav-link">5.3 Internet Safety</a>
+      <a href="lesson-5-4.html" class="mobile-nav-link">5.4 Communication Using Email</a>
+      <a href="lesson-5-5.html" class="mobile-nav-link">5.5 Online Meeting Tools</a>
+    </nav>
+  </aside>
+
+  <main id="main-content">
+    <section class="m5-hero" style="padding-bottom:2.6rem;">
+      <div class="container">
+        <nav class="m5-breadcrumb"><a href="../../index.html">Home</a><span>/</span><a href="index.html">Module 05</a><span>/</span><span>Lesson 5.5</span></nav>
+        <div class="hero-enter delay-1" style="max-width:860px;">
+          <span class="m5-badge">LESSON 5.5 &bull; ~1 HOUR</span>
+          <h1 class="m5-title">Online Meeting Tools for <span class="text-highlight">Interviews</span></h1>
+          <p class="m5-subtitle">Learn how to start, invite, join, and behave professionally on <strong>Zoom</strong> and <strong>Google Meet</strong> — plus try our simulated Interview Room!</p>
+          <div class="m5-obj-box" style="margin-top:1.1rem;">
+            <h3>In this lesson you will learn:</h3>
+            <div class="m5-obj-list">
+              <div class="m5-obj-item"><span class="m5-obj-num">1</span><span>How to use online meeting tools.</span></div>
+              <div class="m5-obj-item"><span class="m5-obj-num">2</span><span>How to use Zoom (host &amp; join).</span></div>
+              <div class="m5-obj-item"><span class="m5-obj-num">3</span><span>How to use Google Meet &amp; prepare for interviews.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="m5-subnav">
+      <div class="container m5-subnav-inner">
+        <div class="m5-subnav-pills">
+          <a href="#intro" class="m5-subnav-pill is-active">Online Meetings</a>
+          <a href="#zoom" class="m5-subnav-pill">Zoom Guide</a>
+          <a href="#meet" class="m5-subnav-pill">Google Meet</a>
+          <a href="#compare" class="m5-subnav-pill">Zoom vs Meet</a>
+          <a href="#sim" class="m5-subnav-pill">Interview Room</a>
+        </div>
+        <div class="m5-mini-prog"><span id="l5-mini-pct">0%</span><div class="m5-mini-bar"><div id="l5-mini-fill" class="m5-mini-fill"></div></div></div>
+      </div>
+    </div>
+
+    <!-- Intro + 4 Functions -->
+    <section id="intro" class="m5-section m5-section--teal">
+      <div class="container">
+        <div class="m5-sec-head">
+          <span class="m5-stage m5-stage--teal">Section 1</span>
+          <h2>Traditional Meeting vs Online Meeting</h2>
+          <p>Digital meeting apps let interviewers and teams connect over audio and video from anywhere with an internet connection.</p>
+        </div>
+
+        <div class="m5-quad">
+          <div class="m5-card" style="border-top:4px solid #315DA8;"><h3>1. Share Link / ID</h3><p style="font-size:0.88rem;color:var(--sq-text-secondary);">Share a meeting link or ID so others can join.</p></div>
+          <div class="m5-card" style="border-top:4px solid #1FA8A0;"><h3>2. Speak &amp; Hear</h3><p style="font-size:0.88rem;color:var(--sq-text-secondary);">Everyone in the meeting can talk and listen.</p></div>
+          <div class="m5-card" style="border-top:4px solid #5A54D1;"><h3>3. See via Camera</h3><p style="font-size:0.88rem;color:var(--sq-text-secondary);">Participants turn on cameras to see each other.</p></div>
+          <div class="m5-card" style="border-top:4px solid #E65D41;"><h3>4. Close &amp; End</h3><p style="font-size:0.88rem;color:var(--sq-text-secondary);">Close or leave the meeting when finished.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Zoom Walkthrough -->
+    <section id="zoom" class="m5-section">
+      <div class="container">
+        <div class="m5-sec-head">
+          <span class="m5-stage m5-stage--blue">Section 2 &bull; Walkthrough</span>
+          <h2>Using Zoom: Start, Share &amp; Join</h2>
+          <p>Click <strong>Next Step</strong> to step through hosting and inviting on Zoom, or test the simulated Join dialog.</p>
+        </div>
+
+        <div class="m5-dual" style="align-items:start;">
+          <div class="m5-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.75rem;flex-wrap:wrap;gap:0.5rem;">
+              <span class="m5-stage m5-stage--blue" id="z-pill" style="margin:0;">Step 1 of 6</span>
+              <div style="display:flex;gap:0.45rem;">
+                <button type="button" id="z-prev" class="btn btn-secondary btn-sm">&larr; Prev</button>
+                <button type="button" id="z-next" class="btn btn-primary btn-sm">Next Step &rarr;</button>
+              </div>
+            </div>
+            <h3 id="z-title" style="margin-bottom:0.4rem;"></h3>
+            <p id="z-desc" style="color:var(--sq-text-secondary);line-height:1.68;"></p>
+            <div class="m5-note" style="margin-top:0.85rem;font-size:0.84rem;">
+              <strong>Leave vs End:</strong> <em>Leave Meeting</em> exits only you; <em>End Meeting for All</em> closes the meeting for everyone (host only).
+            </div>
+          </div>
+
+          <div class="m5-card" style="background:#F8FAFE;">
+            <span class="m5-stage">Simulated Zoom Join Screen</span>
+            <div class="m5-field"><label for="z-id">Meeting ID (sample)</label><input id="z-id" type="text" value="842 1930 5510" /></div>
+            <div class="m5-field"><label for="z-name">Your Display Name</label><input id="z-name" type="text" placeholder="Enter your name" value="Student Learner" /></div>
+            <button type="button" id="z-join-btn" class="btn btn-primary btn-sm">Simulate Join</button>
+            <div id="z-join-msg" style="margin-top:0.65rem;font-size:0.86rem;font-weight:700;color:var(--m5-green);"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Google Meet Walkthrough -->
+    <section id="meet" class="m5-section m5-section--indigo">
+      <div class="container">
+        <div class="m5-sec-head">
+          <span class="m5-stage m5-stage--green">Section 3 &bull; Walkthrough</span>
+          <h2>Using Google Meet</h2>
+          <p>Use your Gmail account on <a href="https://meet.google.com" target="_blank" rel="noopener noreferrer" style="color:var(--m5-accent-deep);font-weight:700;text-decoration:underline;">meet.google.com</a> to start and share video meetings.</p>
+        </div>
+
+        <div class="m5-card">
+          <ol style="padding-left:1.25rem;display:grid;gap:0.5rem;font-size:0.95rem;color:var(--sq-text);margin-bottom:1.1rem;">
+            <li>Open <strong>www.meet.google.com</strong> and sign in with your Gmail account.</li>
+            <li>Click <strong>New Meeting</strong> &rarr; select <strong>Start an instant meeting</strong>.</li>
+            <li>At the bottom right, open <strong>Meeting Details</strong>.</li>
+            <li>Click <strong>Copy</strong> on the joining link (simulated below!).</li>
+            <li>Paste the meeting details into an email or message and send it to participants.</li>
+          </ol>
+          <div style="display:flex;flex-wrap:wrap;gap:0.65rem;align-items:center;background:#F4F7FC;border:1.5px solid var(--sq-border);border-radius:14px;padding:0.75rem 1rem;">
+            <code id="meet-sample-link" style="font-size:0.9rem;font-weight:700;color:var(--sq-navy);">meet.google.com/abc-demo-xyz (sample only)</code>
+            <button type="button" id="copy-meet-btn" class="btn btn-primary btn-sm">Copy Sample Link</button>
+            <span id="meet-copy-msg" style="font-size:0.82rem;font-weight:700;color:var(--m5-green);"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Comparison Table -->
+    <section id="compare" class="m5-section m5-section--cream">
+      <div class="container">
+        <div class="m5-sec-head">
+          <span class="m5-stage m5-stage--warm">Section 4</span>
+          <h2>Zoom vs Google Meet</h2>
+        </div>
+        <div class="m5-table-wrap">
+          <table class="m5-table">
+            <thead><tr><th>Feature</th><th>Zoom</th><th>Google Meet</th></tr></thead>
+            <tbody>
+              <tr><td><strong>Starting a meeting</strong></td><td>New Meeting (orange icon)</td><td>New Meeting &rarr; Start an instant meeting</td></tr>
+              <tr><td><strong>Joining a meeting</strong></td><td>Meeting link or Meeting ID</td><td>Meeting link or meeting details</td></tr>
+              <tr><td><strong>Sharing invitations</strong></td><td>Participants &rarr; Invite</td><td>Meeting Details &rarr; Copy joining info</td></tr>
+              <tr><td><strong>Audio &amp; Video</strong></td><td>Supported</td><td>Supported</td></tr>
+              <tr><td><strong>Online Interviews</strong></td><td>Supported</td><td>Supported</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simulated Online Interview Room -->
+    <section id="sim" class="m5-section">
+      <div class="container">
+        <div class="m5-sec-head">
+          <span class="m5-stage m5-stage--coral">Section 5 &bull; Simulated Room</span>
+          <h2>Online Interview Preparation Simulator</h2>
+          <p>All controls below are 100% simulated — we never access your real camera or microphone.</p>
+        </div>
+
+        <div class="m5-dual" style="align-items:start;">
+          <div class="m5-meet-room">
+            <div class="m5-meet-grid">
+              <div class="m5-meet-tile is-speaking">
+                <div class="m5-avatar" style="background:#315DA8;">HR</div>
+                <span style="font-size:0.82rem;opacity:0.88;">Interviewer</span>
+                <span class="m5-meet-label">Ms. Ananya (HR)</span>
+              </div>
+              <div class="m5-meet-tile" id="cand-tile">
+                <div class="m5-avatar" style="background:#5A54D1;" id="cand-av">YOU</div>
+                <span style="font-size:0.82rem;opacity:0.88;" id="cand-cam-state">Camera: ON (Simulated)</span>
+                <span class="m5-meet-label" id="cand-mic-label">You • Mic ON</span>
+              </div>
+            </div>
+            <div class="m5-meet-controls">
+              <button type="button" id="sim-mic" class="m5-ctrl-btn is-on">Mic: ON</button>
+              <button type="button" id="sim-cam" class="m5-ctrl-btn is-on">Camera: ON</button>
+              <button type="button" id="sim-leave" class="m5-ctrl-btn is-off">Leave Meeting</button>
+            </div>
+            <p id="room-status" style="text-align:center;font-size:0.82rem;color:#94A3B8;margin:0.7rem 0 0;">Status: Connected (simulated practice room)</p>
+          </div>
+
+          <div class="m5-card">
+            <h3>Before &amp; During Your Online Interview</h3>
+            <ul style="padding-left:1.15rem;font-size:0.9rem;color:var(--sq-text-secondary);display:grid;gap:0.42rem;margin-top:0.6rem;">
+              <li>Check internet, microphone, camera, and battery charge.</li>
+              <li>Choose a quiet place and dress appropriately.</li>
+              <li>Keep your resume and meeting link ready ahead of time.</li>
+              <li>Join on time and mute your mic when not speaking.</li>
+              <li>Look toward the camera, listen carefully, and speak clearly.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="m5-section m5-section--navy">
+      <div class="container">
+        <span class="m5-stage" style="background:rgba(255,200,87,0.2);color:#FFC857;">What I Learnt Today</span>
+        <h2 style="margin-bottom:0.5rem;">Lesson 5.5 Key Takeaways</h2>
+        <p style="opacity:0.86;margin-bottom:1.4rem;">Tap each takeaway you understand well to complete Module 05!</p>
+        <div class="m5-tk-grid" id="l5-tk-grid"></div>
+        <div class="m5-lesson-nav">
+          <a href="lesson-5-4.html" class="btn btn-secondary">&larr; Prev: 5.4 Communication Using Email</a>
+          <a href="index.html" class="btn btn-yellow">Back to Module 05 Overview &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../js/shared.js"></script>
+  <script src="module-05.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const store = window.Module5Store;
+
+      // Zoom walkthrough
+      const zSteps = [
+        { t: 'Open Zoom & Log In', d: 'Launch the Zoom app on your computer or phone and sign in to your account.' },
+        { t: 'Tap “New Meeting” (Orange Icon)', d: 'This immediately starts your online video meeting.' },
+        { t: 'Click “Participants”', d: 'Find the Participants button in the meeting controls along the bottom bar.' },
+        { t: 'Click “Invite”', d: 'At the bottom of the participants panel, click Invite to copy or share the meeting link.' },
+        { t: 'Share the Invitation', d: 'Send the meeting link or ID via email or message to everyone who needs to join.' },
+        { t: 'Joining a Meeting', d: 'Click the host’s link or press “Join”, enter the Meeting ID, and click Join.' }
+      ];
+      let zi = 0;
+      function renderZ() {
+        document.getElementById('z-pill').textContent = `Step ${zi + 1} of ${zSteps.length}`;
+        document.getElementById('z-title').textContent = zSteps[zi].t;
+        document.getElementById('z-desc').textContent = zSteps[zi].d;
+      }
+      document.getElementById('z-prev').addEventListener('click', () => { zi = (zi - 1 + zSteps.length) % zSteps.length; renderZ(); });
+      document.getElementById('z-next').addEventListener('click', () => { zi = (zi + 1) % zSteps.length; renderZ(); });
+      renderZ();
+
+      document.getElementById('z-join-btn').addEventListener('click', () => {
+        const id = document.getElementById('z-id').value.trim();
+        const nm = document.getElementById('z-name').value.trim() || 'Guest';
+        document.getElementById('z-join-msg').textContent = `✓ Simulated join ready for "${nm}" (ID: ${id || '—'}). No live call started.`;
+      });
+
+      document.getElementById('copy-meet-btn').addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText('https://meet.google.com/abc-demo-xyz');
+          document.getElementById('meet-copy-msg').textContent = '✓ Sample link copied!';
+        } catch {
+          document.getElementById('meet-copy-msg').textContent = 'Press Ctrl+C to copy.';
+        }
+        setTimeout(() => document.getElementById('meet-copy-msg').textContent = '', 2200);
+      });
+
+      // Simulated interview room controls
+      let micOn = true, camOn = true, inCall = true;
+      const micBtn = document.getElementById('sim-mic');
+      const camBtn = document.getElementById('sim-cam');
+      const leaveBtn = document.getElementById('sim-leave');
+      const status = document.getElementById('room-status');
+
+      micBtn.addEventListener('click', () => {
+        micOn = !micOn;
+        micBtn.textContent = micOn ? 'Mic: ON' : 'Mic: MUTED';
+        micBtn.className = `m5-ctrl-btn ${micOn ? 'is-on' : 'is-off'}`;
+        document.getElementById('cand-mic-label').textContent = `You • Mic ${micOn ? 'ON' : 'MUTED'}`;
+      });
+      camBtn.addEventListener('click', () => {
+        camOn = !camOn;
+        camBtn.textContent = camOn ? 'Camera: ON' : 'Camera: OFF';
+        camBtn.className = `m5-ctrl-btn ${camOn ? 'is-on' : 'is-off'}`;
+        document.getElementById('cand-cam-state').textContent = camOn ? 'Camera: ON (Simulated)' : 'Camera: OFF (Simulated)';
+        document.getElementById('cand-av').style.opacity = camOn ? '1' : '0.45';
+      });
+      leaveBtn.addEventListener('click', () => {
+        inCall = !inCall;
+        leaveBtn.textContent = inCall ? 'Leave Meeting' : 'Rejoin Simulation';
+        leaveBtn.className = `m5-ctrl-btn ${inCall ? 'is-off' : 'is-on'}`;
+        status.textContent = inCall ? 'Status: Connected (simulated practice room)' : 'Status: You left the simulated meeting.';
+      });
+
+      store.renderTakeaways('l5-tk-grid', 'l5', [
+        'Meetings conducted through the internet are called online meetings.',
+        'Zoom and Google Meet are popular tools for online/virtual meetings.',
+        'Meeting links and IDs let participants join meetings.',
+        'Both tools support audio and video communication.',
+        'Preparing ahead helps you perform confidently in online interviews.'
+      ], 'l5-mini-fill', 'l5-mini-pct');
+    });
+  </script>
+</body>
+</html>

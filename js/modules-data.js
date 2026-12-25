@@ -132,9 +132,15 @@ window.SKILLQUEST_DATA = {
       iconKey: 'laptopPulse',
       accentColor: '#5A54D1',
       softBg: '#EBEAFE',
-      status: 'coming_soon',
-      href: null,
-      chapters: []
+      status: 'available',
+      href: 'chapters/module-05/index.html',
+      chapters: [
+        { id: 'ch-5-1', title: '5.1 Basics of Computers', href: 'chapters/module-05/lesson-5-1.html', duration: '1 Hour' },
+        { id: 'ch-5-2', title: '5.2 Using Search Engines', href: 'chapters/module-05/lesson-5-2.html', duration: '1 Hour' },
+        { id: 'ch-5-3', title: '5.3 Internet Safety', href: 'chapters/module-05/lesson-5-3.html', duration: '1 Hour' },
+        { id: 'ch-5-4', title: '5.4 Communication Using Email', href: 'chapters/module-05/lesson-5-4.html', duration: '1 Hour' },
+        { id: 'ch-5-5', title: '5.5 Using Online Meeting Tools for Interviews', href: 'chapters/module-05/lesson-5-5.html', duration: '1 Hour' }
+      ]
     },
     {
       id: 'module-06',

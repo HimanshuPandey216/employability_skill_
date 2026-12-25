@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesson 5.3: Internet Safety — Module 05 | SkillQuest</title>
+  <meta name="description" content="Follow the SMART rules of internet safety, explore SafeSearch, understand cybercrime, practise Shilpa’s scenario, and learn official Indian reporting channels." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/design-system.css" />
+  <link rel="stylesheet" href="../../css/animations.css" />
+  <link rel="stylesheet" href="module-05.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header id="site-header" class="site-header">
+    <div class="container nav-inner">
+      <a href="../../index.html" class="brand-logo" aria-label="SkillQuest Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#FFC857"/><path d="M16 9.5L18.7 13.8L23 16L18.7 18.2L16 22.5L13.3 18.2L9 16L13.3 13.8L16 9.5Z" fill="#FF8066"/><circle cx="16" cy="16" r="2.6" fill="#FFFFFF"/></svg></span>
+        <span class="brand-text"><span class="brand-name">Skill<span>Quest</span></span><span class="brand-tagline">Learn Today. Lead Tomorrow.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Module 05 Navigation">
+        <a href="index.html" class="nav-link">Module 05</a>
+        <a href="lesson-5-1.html" class="nav-link">5.1</a>
+        <a href="lesson-5-2.html" class="nav-link">5.2</a>
+        <a href="lesson-5-3.html" class="nav-link is-active">5.3</a>
+        <a href="lesson-5-4.html" class="nav-link">5.4</a>
+        <a href="lesson-5-5.html" class="nav-link">5.5</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="lesson-5-4.html" class="btn btn-coral btn-sm btn-start-desktop">Next Lesson &rarr;</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span class="hamburger"><span></span><span></span><span></span></span></button>
+      </div>
+    </div>
+    <div id="scroll-progress" class="scroll-progress"></div>
+  </header>
+
+  <div id="mobile-backdrop" class="mobile-nav-backdrop"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-header"><span class="brand-name">Skill<span>Quest</span></span><button id="drawer-close" class="drawer-close" type="button" aria-label="Close menu">&times;</button></div>
+    <nav class="mobile-nav-links">
+      <a href="../../index.html" class="mobile-nav-link">Home</a>
+      <a href="index.html" class="mobile-nav-link">Module 05 Overview</a>
+      <a href="lesson-5-1.html" class="mobile-nav-link">5.1 Basics of Computers</a>
+      <a href="lesson-5-2.html" class="mobile-nav-link">5.2 Using Search Engines</a>
+      <a href="lesson-5-3.html" class="mobile-nav-link">5.3 Internet Safety</a>
+      <a href="lesson-5-4.html" class="mobile-nav-link">5.4 Communication Using Email</a>
+      <a href="lesson-5-5.html" class="mobile-nav-link">5.5 Online Meeting Tools</a>
+    </nav>
+  </aside>
+
+  <main id="main-content">
+    <section class="m5-hero" style="padding-bottom:2.6rem;">
+      <div class="container">
+        <nav class="m5-breadcrumb"><a href="../../index.html">Home</a><span>/</span><a href="index.html">Module 05</a><span>/</span><span>Lesson 5.3</span></nav>
+        <div class="hero-enter delay-1" style="max-width:860px;">
+          <span class="m5-badge">LESSON 5.3 &bull; ~1 HOUR</span>
+          <h1 class="m5-title">Internet <span class="text-highlight">Safety</span></h1>
+          <p class="m5-subtitle">Stay safe online using the SMART rules, learn how SafeSearch filters unsafe pages, and discover how to recognise and report cybercrime in India.</p>
+          <div class="m5-obj-box" style="margin-top:1.1rem;">
+            <h3>In this lesson you will learn:</h3>
+            <div class="m5-obj-list">
+              <div class="m5-obj-item"><span class="m5-obj-num">1</span><span>The basics of internet safety (SMART rules).</span></div>
+              <div class="m5-obj-item"><span class="m5-obj-num">2</span><span>The importance of SafeSearch.</span></div>
+              <div class="m5-obj-item"><span class="m5-obj-num">3</span><span>Introduction to cybercrime and reporting.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="m5-subnav">
+      <div class="container m5-subnav-inner">
+        <div class="m5-subnav-pills">
+          <a href="#smart" class="m5-subnav-pill is-active">SMART Rules</a>
+          <a href="#safesearch" class="m5-subnav-pill">SafeSearch</a>
+          <a href="#cybercrime" class="m5-subnav-pill">Cybercrime</a>
+          <a href="#shilpa" class="m5-subnav-pill">Shilpa’s Case</a>
+          <a href="#sim" class="m5-subnav-pill">Safety Scenarios</a>
+        </div>
+        <div class="m5-mini-prog"><span id="l3-mini-pct">0%</span><div class="m5-mini-bar"><div id="l3-mini-fill" class="m5-mini-fill"></div></div></div>
+      </div>
+    </div>
+
+    <!-- Thinking Box + SMART Interactive Diagram -->
+    <section id="smart" class="m5-section m5-section--cream">
+      <div class="container">
+        <div class="m5-dual" style="margin-bottom:2rem;">
+          <div class="m5-card" style="border-top:4px solid #22A06B;">
+            <span class="m5-stage m5-stage--green">Safe Behaviour</span>
+            <ul style="padding-left:1.1rem;font-size:0.9rem;color:var(--sq-text);display:grid;gap:0.4rem;">
+              <li>Keep passwords, ID numbers, and bank details private.</li>
+              <li>Verify information using reliable sources before sharing.</li>
+              <li>Block and tell a trusted adult if something feels unsafe.</li>
+            </ul>
+          </div>
+          <div class="m5-card" style="border-top:4px solid #E65D41;">
+            <span class="m5-stage m5-stage--coral">Unsafe Behaviour</span>
+            <ul style="padding-left:1.1rem;font-size:0.9rem;color:var(--sq-text);display:grid;gap:0.4rem;">
+              <li>Sharing home address or OTPs with online strangers.</li>
+              <li>Clicking links promising free money or cryptocurrency coins.</li>
+              <li>Accepting unknown files or pictures from strangers.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="m5-sec-head">
+          <span class="m5-stage">Interactive Diagram</span>
+          <h2>The SMART Rules of Internet Safety</h2>
+          <p>Click each letter below to explore its rule and real-world safety advice.</p>
+        </div>
+
+        <div class="m5-smart-row" id="smart-row">
+          <button type="button" class="m5-smart-btn is-active" style="--s-color:#315DA8;--s-soft:#EAF3FF;" data-smart="S">
+            <div class="m5-smart-letter">S</div><strong>Stay Safe</strong>
+          </button>
+          <button type="button" class="m5-smart-btn" style="--s-color:#E65D41;--s-soft:#FFE6E0;" data-smart="M">
+            <div class="m5-smart-letter">M</div><strong>Don’t Meet Up</strong>
+          </button>
+          <button type="button" class="m5-smart-btn" style="--s-color:#D98F00;--s-soft:#FFF1CC;" data-smart="A">
+            <div class="m5-smart-letter">A</div><strong>Accepting Files</strong>
+          </button>
+          <button type="button" class="m5-smart-btn" style="--s-color:#1FA8A0;--s-soft:#E0F7F5;" data-smart="R">
+            <div class="m5-smart-letter">R</div><strong>Reliable</strong>
+          </button>
+          <button type="button" class="m5-smart-btn" style="--s-color:#5A54D1;--s-soft:#EBEAFE;" data-smart="T">
+            <div class="m5-smart-letter">T</div><strong>Tell Someone</strong>
+          </button>
+        </div>
+
+        <div class="m5-card" id="smart-panel" style="border-top:5px solid #315DA8;">
+          <h3 id="smart-title" style="font-size:1.35rem;margin-bottom:0.5rem;">S — Stay Safe</h3>
+          <p id="smart-body" style="font-size:1rem;color:var(--sq-text-secondary);line-height:1.7;">Don’t give personal information to people you do not know. Never share your home address, ID number, bank details, or passwords on social media.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SafeSearch -->
+    <section id="safesearch" class="m5-section m5-section--indigo">
+      <div class="container">
+        <div class="m5-dual" style="align-items:center;">
+          <div>
+            <span class="m5-stage">Section 2</span>
+            <h2 style="font-size:clamp(1.6rem,2.8vw,2.2rem);margin:0.4rem 0 0.7rem;">SafeSearch Settings</h2>
+            <p style="color:var(--sq-text-secondary);line-height:1.7;">Search engines like Google help us find helpful pages — but some pages online are dangerous or inappropriate. <strong>SafeSearch</strong> is a tool that filters and blocks unsafe pages when you use a search engine.</p>
+          </div>
+          <div class="m5-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:0.8rem;">
+              <div><strong>Simulated SafeSearch Filter</strong><div style="font-size:0.82rem;color:var(--sq-text-muted);">Toggle to preview how search settings work</div></div>
+              <button type="button" id="safe-toggle" class="btn btn-primary btn-sm" style="background:#22A06B;">ON</button>
+            </div>
+            <div class="m5-note" id="safe-msg" style="background:var(--m5-green-soft);border-color:rgba(34,160,107,0.35);">
+              ✓ <strong>SafeSearch is ON:</strong> Unsafe and explicit web pages are filtered out from your search results.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cybercrime + Official Reporting -->
+    <section id="cybercrime" class="m5-section">
+      <div class="container">
+        <div class="m5-sec-head">
+          <span class="m5-stage m5-stage--coral">Section 3</span>
+          <h2>Introduction to Cybercrime</h2>
+          <p>When someone breaks laws on the internet (<strong>cyber laws</strong>), it is called a <strong>cybercrime</strong>. Here are 5 examples from the workbook:</p>
+        </div>
+
+        <div class="m5-tri" style="margin-bottom:1.5rem;">
+          <div class="m5-card" style="border-top:4px solid #E65D41;"><h3>1. Personal Info Theft</h3><p style="font-size:0.9rem;color:var(--sq-text-secondary);">Stealing and using other people’s personal information.</p></div>
+          <div class="m5-card" style="border-top:4px solid #D98F00;"><h3>2. Payment Fraud</h3><p style="font-size:0.9rem;color:var(--sq-text-secondary);">Stealing card payment and financial details.</p></div>
+          <div class="m5-card" style="border-top:4px solid #5A54D1;"><h3>3. Online Bullying</h3><p style="font-size:0.9rem;color:var(--sq-text-secondary);">Bullying and threatening people online.</p></div>
+          <div class="m5-card" style="border-top:4px solid #315DA8;"><h3>4. Sending Viruses</h3><p style="font-size:0.9rem;color:var(--sq-text-secondary);">Sending viruses or malware to other people’s computers.</p></div>
+          <div class="m5-card" style="border-top:4px solid #1FA8A0;"><h3>5. Illegal Online Items</h3><p style="font-size:0.9rem;color:var(--sq-text-secondary);">Selling and distributing illegal items and media online.</p></div>
+        </div>
+
+        <div class="m5-card" style="background:linear-gradient(135deg,#142D52 0%,#264A88 100%);color:#fff;border:none;">
+          <h3 style="color:var(--sq-yellow);margin-bottom:0.5rem;">Reporting Cybercrime in India (Official Channels)</h3>
+          <p style="opacity:0.92;margin-bottom:0.7rem;">If someone steals your online information or commits online fraud, report it through official government channels:</p>
+          <ul style="padding-left:1.2rem;display:grid;gap:0.4rem;font-size:0.95rem;margin-bottom:0.85rem;">
+            <li><strong>Online Portal:</strong> <a href="https://cybercrime.gov.in" target="_blank" rel="noopener noreferrer" style="color:#FFC857;text-decoration:underline;">https://cybercrime.gov.in</a> (National Cyber Crime Reporting Portal)</li>
+            <li><strong>Current Official Helpline:</strong> <strong>1930</strong> (24×7 National Cyber Crime Helpline — replaced the older <strong>155260</strong> number printed in earlier editions of the workbook).</li>
+          </ul>
+          <small style="opacity:0.8;">Verified against official Ministry of Home Affairs / PIB updates. Always check cybercrime.gov.in for the latest instructions.</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shilpa Scenario -->
+    <section id="shilpa" class="m5-section m5-section--coral">
+      <div class="container">
+        <div class="m5-dual" style="align-items:start;">
+          <div class="m5-card">
+            <span class="m5-stage m5-stage--coral">Workbook Scenario</span>
+            <h2 style="font-size:1.45rem;margin:0.3rem 0 0.6rem;">Shilpa’s Bank Fraud Case</h2>
+            <p style="color:var(--sq-text-secondary);line-height:1.68;margin-bottom:0.85rem;">Shilpa notices suspicious activity in her bank account. Large amounts of money have been spent in an online shop she never used. Someone has stolen her bank details online.</p>
+            <div class="m5-field">
+              <label for="l3-shilpa">What must Shilpa do? Write down the steps:</label>
+              <textarea id="l3-shilpa" placeholder="e.g., call her bank immediately, block the card, report to 1930 / cybercrime.gov.in..."></textarea>
+            </div>
+            <div style="display:flex;gap:0.65rem;flex-wrap:wrap;align-items:center;">
+              <button type="button" id="l3-save-shilpa" class="btn btn-primary btn-sm">Save Steps</button>
+              <button type="button" id="l3-show-guide" class="btn btn-secondary btn-sm">Show Recommended Steps</button>
+              <span id="l3-shilpa-st" style="font-size:0.82rem;font-weight:600;color:var(--m5-green);"></span>
+            </div>
+          </div>
+
+          <div class="m5-card" id="shilpa-guide" style="display:none;border-top:5px solid #22A06B;">
+            <span class="m5-stage m5-stage--green">Additional Practical Guidance</span>
+            <h3 style="margin-bottom:0.55rem;">Immediate Response Checklist</h3>
+            <ol style="padding-left:1.2rem;display:grid;gap:0.45rem;font-size:0.92rem;color:var(--sq-text);">
+              <li>Immediately contact your bank through official customer-care channels.</li>
+              <li>Report the suspicious transactions and block affected cards/UPI.</li>
+              <li>Change compromised passwords from a secure, trusted device.</li>
+              <li>Save screenshots, SMS alerts, and transaction IDs as evidence.</li>
+              <li>Call <strong>1930</strong> promptly and file a complaint at <strong>cybercrime.gov.in</strong>.</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SMART Scenarios -->
+    <section id="sim" class="m5-section m5-section--indigo">
+      <div class="container">
+        <div class="m5-sec-head">
+          <span class="m5-stage">Section 4 &bull; Interactive Simulator</span>
+          <h2>What Would You Do?</h2>
+          <p>Tap each real-life situation to reveal the safest action based on the SMART rules.</p>
+        </div>
+        <div class="m5-dual" id="l3-scenarios"></div>
+      </div>
+    </section>
+
+    <section class="m5-section m5-section--navy">
+      <div class="container">
+        <span class="m5-stage" style="background:rgba(255,200,87,0.2);color:#FFC857;">What I Learnt Today</span>
+        <h2 style="margin-bottom:0.5rem;">Lesson 5.3 Key Takeaways</h2>
+        <p style="opacity:0.86;margin-bottom:1.4rem;">Tap each takeaway you understand well to save your Module 05 progress.</p>
+        <div class="m5-tk-grid" id="l3-tk-grid"></div>
+        <div class="m5-lesson-nav">
+          <a href="lesson-5-2.html" class="btn btn-secondary">&larr; Prev: 5.2 Using Search Engines</a>
+          <a href="lesson-5-4.html" class="btn btn-coral">Next: 5.4 Communication Using Email &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../js/shared.js"></script>
+  <script src="module-05.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const store = window.Module5Store;
+      const st = store.loadState();
+
+      // SMART rules interactive
+      const SMART = {
+        S: { c: '#315DA8', t: 'S — Stay Safe', b: 'Don’t give personal information to people you do not know. Do not share important details like home address, ID number, bank details, or passwords on social media.' },
+        M: { c: '#E65D41', t: 'M — Don’t Meet Up', b: 'Online friends are still strangers and may not be who they say they are. Do not meet an online stranger in person, even if you think you know them well.' },
+        A: { c: '#D98F00', t: 'A — Accepting Files', b: 'Do not accept files or pictures from unknown people. Avoid links promising free money, cryptocurrency coins, or prizes — they can carry viruses or steal data.' },
+        R: { c: '#1FA8A0', t: 'R — Reliable', b: 'Always check internet articles and WhatsApp forwards before believing them. Ask: Is it true? Can the source be trusted? Do other reliable sources confirm it?' },
+        T: { c: '#5A54D1', t: 'T — Tell Someone', b: 'If someone or something online makes you uncomfortable or scared, tell a teacher or trusted adult immediately. Stop interacting and block/report the account.' }
+      };
+      document.querySelectorAll('[data-smart]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          document.querySelectorAll('[data-smart]').forEach((b) => b.classList.remove('is-active'));
+          btn.classList.add('is-active');
+          const d = SMART[btn.dataset.smart];
+          document.getElementById('smart-panel').style.borderTopColor = d.c;
+          document.getElementById('smart-title').textContent = d.t;
+          document.getElementById('smart-body').textContent = d.b;
+        });
+      });
+
+      // SafeSearch Toggle
+      let safeOn = true;
+      const sBtn = document.getElementById('safe-toggle');
+      const sMsg = document.getElementById('safe-msg');
+      sBtn.addEventListener('click', () => {
+        safeOn = !safeOn;
+        sBtn.textContent = safeOn ? 'ON' : 'OFF';
+        sBtn.style.background = safeOn ? '#22A06B' : '#E65D41';
+        sMsg.innerHTML = safeOn
+          ? '✓ <strong>SafeSearch is ON:</strong> Unsafe and explicit web pages are filtered out from your search results.'
+          : '⚠ <strong>SafeSearch is OFF:</strong> Unfiltered results may include unsafe or inappropriate web pages. Keep it ON for safe browsing.';
+        sMsg.style.background = safeOn ? 'var(--m5-green-soft)' : 'var(--m5-red-soft)';
+      });
+
+      // Shilpa notes
+      const shEl = document.getElementById('l3-shilpa');
+      shEl.value = st.notes.l3Shilpa || '';
+      document.getElementById('l3-save-shilpa').addEventListener('click', () => {
+        const s = store.loadState(); s.notes.l3Shilpa = shEl.value.trim(); store.saveState(s);
+        const el = document.getElementById('l3-shilpa-st'); el.textContent = '✓ Saved!'; setTimeout(() => el.textContent = '', 2200);
+      });
+      document.getElementById('l3-show-guide').addEventListener('click', () => {
+        const g = document.getElementById('shilpa-guide');
+        g.style.display = g.style.display === 'block' ? 'none' : 'block';
+      });
+
+      // Scenario cards
+      const scens = [
+        { t: 'Scenario A: Stranger asks for your home address on social media.', r: 'S — Stay Safe', fix: 'Do NOT reply or share your address, phone, ID, or bank details. Keep private details protected.' },
+        { t: 'Scenario B: A link promises free cryptocurrency coins.', r: 'A — Accepting Files', fix: 'Do NOT click suspicious reward links! They often install malware or steal login/bank details.' },
+        { t: 'Scenario C: An unknown sender shares a file.', r: 'A — Accepting Files', fix: 'Never download or open files/pictures from strangers.' },
+        { t: 'Scenario D: A WhatsApp forward claims you won a bank reward.', r: 'R — Reliable', fix: 'Check with official bank channels before believing forwards — most viral prize messages are scams.' },
+        { t: 'Scenario E: Someone online makes you feel uncomfortable.', r: 'T — Tell Someone', fix: 'Stop interacting, block/report the account, and tell a teacher or trusted adult right away.' }
+      ];
+      const sBox = document.getElementById('l3-scenarios');
+      scens.forEach((sc) => {
+        const card = document.createElement('article');
+        card.className = 'm5-card';
+        card.innerHTML = `<h3 style="font-size:1.02rem;margin-bottom:0.65rem;">${sc.t}</h3>
+          <button type="button" class="btn btn-primary btn-sm">See Safe Action</button>
+          <div class="m5-note" style="display:none;margin-top:0.75rem;background:var(--m5-green-soft);border-color:rgba(34,160,107,0.35);">
+            <strong>${sc.r}:</strong> ${sc.fix}
+          </div>`;
+        card.querySelector('button').addEventListener('click', (e) => {
+          const n = card.querySelector('.m5-note');
+          const open = n.style.display === 'block';
+          n.style.display = open ? 'none' : 'block';
+          e.currentTarget.textContent = open ? 'See Safe Action' : 'Hide Action';
+        });
+        sBox.appendChild(card);
+      });
+
+      store.renderTakeaways('l3-tk-grid', 'l3', [
+        'Follow SMART internet safety rules online.',
+        'Never share passwords or sensitive personal information.',
+        'Avoid suspicious links and unknown files.',
+        'Verify information before believing or forwarding it.',
+        'SafeSearch helps filter unsafe search results.',
+        'Cybercrime means breaking cyber laws.',
+        'Report cybercrime via cybercrime.gov.in or helpline 1930.'
+      ], 'l3-mini-fill', 'l3-mini-pct');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesson 5.4: Communication Using Email — Module 05 | SkillQuest</title>
+  <meta name="description" content="Learn what email is, walk through creating a Gmail account safely, compose and preview emails, simulate attachments, and master To, CC, and BCC." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/design-system.css" />
+  <link rel="stylesheet" href="../../css/animations.css" />
+  <link rel="stylesheet" href="module-05.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header id="site-header" class="site-header">
+    <div class="container nav-inner">
+      <a href="../../index.html" class="brand-logo" aria-label="SkillQuest Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#FFC857"/><path d="M16 9.5L18.7 13.8L23 16L18.7 18.2L16 22.5L13.3 18.2L9 16L13.3 13.8L16 9.5Z" fill="#FF8066"/><circle cx="16" cy="16" r="2.6" fill="#FFFFFF"/></svg></span>
+        <span class="brand-text"><span class="brand-name">Skill<span>Quest</span></span><span class="brand-tagline">Learn Today. Lead Tomorrow.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Module 05 Navigation">
+        <a href="index.html" class="nav-link">Module 05</a>
+        <a href="lesson-5-1.html" class="nav-link">5.1</a>
+        <a href="lesson-5-2.html" class="nav-link">5.2</a>
+        <a href="lesson-5-3.html" class="nav-link">5.3</a>
+        <a href="lesson-5-4.html" class="nav-link is-active">5.4</a>
+        <a href="lesson-5-5.html" class="nav-link">5.5</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="lesson-5-5.html" class="btn btn-coral btn-sm btn-start-desktop">Next Lesson &rarr;</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span class="hamburger"><span></span><span></span><span></span></span></button>
+      </div>
+    </div>
+    <div id="scroll-progress" class="scroll-progress"></div>
+  </header>
+
+  <div id="mobile-backdrop" class="mobile-nav-backdrop"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-header"><span class="brand-name">Skill<span>Quest</span></span><button id="drawer-close" class="drawer-close" type="button" aria-label="Close menu">&times;</button></div>
+    <nav class="mobile-nav-links">
+      <a href="../../index.html" class="mobile-nav-link">Home</a>
+      <a href="index.html" class="mobile-nav-link">Module 05 Overview</a>
+      <a href="lesson-5-1.html" class="mobile-nav-link">5.1 Basics of Computers</a>
+      <a href="lesson-5-2.html" class="mobile-nav-link">5.2 Using Search Engines</a>
+      <a href="lesson-5-3.html" class="mobile-nav-link">5.3 Internet Safety</a>
+      <a href="lesson-5-4.html" class="mobile-nav-link">5.4 Communication Using Email</a>
+      <a href="lesson-5-5.html" class="mobile-nav-link">5.5 Online Meeting Tools</a>
+    </nav>
+  </aside>
+
+  <main id="main-content">
+    <section class="m5-hero" style="padding-bottom:2.6rem;">
+      <div class="container">
+        <nav class="m5-breadcrumb"><a href="../../index.html">Home</a><span>/</span><a href="index.html">Module 05</a><span>/</span><span>Lesson 5.4</span></nav>
+        <div class="hero-enter delay-1" style="max-width:860px;">
+          <span class="m5-badge">LESSON 5.4 &bull; ~1 HOUR</span>
+          <h1 class="m5-title">Communication Using <span class="text-highlight">Email</span></h1>
+          <p class="m5-subtitle">Understand how Electronic Mail works, practise composing professional emails with attachments, and master To, CC, and BCC visibility.</p>
+          <div class="m5-obj-box" style="margin-top:1.1rem;">
+            <h3>In this lesson you will learn:</h3>
+            <div class="m5-obj-list">
+              <div class="m5-obj-item"><span class="m5-obj-num">1</span><span>The definition and features of email.</span></div>
+              <div class="m5-obj-item"><span class="m5-obj-num">2</span><span>The steps to create and use an email account.</span></div>
+              <div class="m5-obj-item"><span class="m5-obj-num">3</span><span>How to attach files and use CC and BCC.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="m5-subnav">
+      <div class="container m5-subnav-inner">
+        <div class="m5-subnav-pills">
+          <a href="#basics" class="m5-subnav-pill is-active">What Is Email?</a>
+          <a href="#gmail" class="m5-subnav-pill">Create Gmail</a>
+          <a href="#composer" class="m5-subnav-pill">Email Composer</a>
+          <a href="#ccbcc" class="m5-subnav-pill">To / CC / BCC</a>
+          <a href="#check" class="m5-subnav-pill">Knowledge Check</a>
+        </div>
+        <div class="m5-mini-prog"><span id="l4-mini-pct">0%</span><div class="m5-mini-bar"><div id="l4-mini-fill" class="m5-mini-fill"></div></div></div>
+      </div>
+    </div>
+
+    <!-- What Is Email & Email ID -->
+    <section id="basics" class="m5-section m5-section--cream">
+      <div class="container">
+        <div class="m5-sec-head">
+          <span class="m5-stage m5-stage--coral">Section 1</span>
+          <h2>What Is Email (Electronic Mail)?</h2>
+          <p>An email is a digital message sent through the internet — just like a physical letter, but faster and able to carry files, pictures, links, and documents.</p>
+        </div>
+
+        <div class="m5-formula">
+          <div class="m5-f-box">Sender</div><span class="m5-f-arrow">&rarr;</span>
+          <div class="m5-f-box" style="background:rgba(255,200,87,0.22);border-color:#FFC857;">Internet</div><span class="m5-f-arrow">&rarr;</span>
+          <div class="m5-f-box">Receiver’s Inbox</div><span class="m5-f-arrow">&rarr;</span>
+          <div class="m5-f-box">Reply</div>
+        </div>
+
+        <div class="m5-dual" style="margin-top:1.3rem;">
+          <div class="m5-card" style="border-top:4px solid #315DA8;">
+            <h3>Parts of an Email ID</h3>
+            <p style="font-size:1.15rem;font-family:var(--sq-font-heading);font-weight:800;color:var(--sq-navy);background:var(--sq-blue-soft);padding:0.7rem 1rem;border-radius:12px;margin:0.65rem 0;">
+              <span style="color:#E65D41;">johndoe</span><span style="color:#5A54D1;">@</span><span style="color:#15754C;">gmail.com</span>
+            </p>
+            <ul style="padding-left:1.1rem;font-size:0.9rem;color:var(--sq-text-secondary);display:grid;gap:0.35rem;">
+              <li><strong>Unique Username:</strong> e.g. <code>johndoe</code> (use your full name for professional IDs).</li>
+              <li><strong>@ Symbol:</strong> separates your name from the email provider.</li>
+              <li><strong>Provider Domain:</strong> e.g. <code>gmail.com</code> or <code>outlook.com</code>.</li>
+            </ul>
+          </div>
+
+          <div class="m5-card" style="border-top:4px solid #E65D41;">
+            <h3>Workbook Example: Replying to an Email</h3>
+            <div class="m5-note m5-note--info" style="margin-bottom:0.6rem;"><strong>Team Leader:</strong> “Please attend our project meeting on Tuesday.”</div>
+            <div class="m5-note" style="background:var(--m5-green-soft);border-color:rgba(34,160,107,0.35);"><strong>Employee Reply:</strong> “I replied to her email and informed her that I’m on leave on Tuesday.”</div>
+            <p style="font-size:0.86rem;color:var(--sq-text-muted);margin-top:0.65rem;">Your <strong>Inbox</strong> is the digital space where all received emails are stored and viewed.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Create Gmail Walkthrough -->
+    <section id="gmail" class="m5-section m5-section--indigo">
+      <div class="container">
+        <div class="m5-sec-head">
+          <span class="m5-stage">Section 2 &bull; Step-by-Step Guide</span>
+          <h2>Creating a Gmail Account</h2>
+          <p>Always create real accounts directly on Google’s official page (<a href="https://accounts.google.com" target="_blank" rel="noopener noreferrer" style="color:var(--m5-accent-deep);font-weight:700;text-decoration:underline;">accounts.google.com</a>). Never enter real passwords into learning simulators!</p>
+        </div>
+
+        <div class="m5-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;margin-bottom:0.75rem;">
+            <span class="m5-stage" id="gm-step-pill" style="margin:0;">Step 1 of 7</span>
+            <div style="display:flex;gap:0.5rem;">
+              <button type="button" id="gm-prev" class="btn btn-secondary btn-sm">&larr; Prev</button>
+              <button type="button" id="gm-next" class="btn btn-primary btn-sm">Next Step &rarr;</button>
+            </div>
+          </div>
+          <h3 id="gm-title" style="font-size:1.25rem;margin-bottom:0.35rem;"></h3>
+          <p id="gm-desc" style="color:var(--sq-text-secondary);line-height:1.68;"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Email Composer -->
+    <section id="composer" class="m5-section">
+      <div class="container">
+        <div class="m5-sec-head">
+          <span class="m5-stage m5-stage--coral">Section 3 &bull; Hands-On Simulator</span>
+          <h2>Interactive Email Composer</h2>
+          <p>Practise writing, attaching a sample file, previewing, and copying an email. (No real emails are sent.)</p>
+        </div>
+
+        <div class="m5-dual" style="align-items:start;">
+          <div class="m5-card">
+            <div style="display:flex;flex-wrap:wrap;gap:0.45rem;margin-bottom:0.9rem;">
+              <button type="button" class="m5-chip is-active" id="tpl-classmate">Activity A: Classmate</button>
+              <button type="button" class="m5-chip" id="tpl-recruiter">Activity B: Recruiter</button>
+            </div>
+            <div class="m5-field"><label for="em-to">To</label><input id="em-to" type="text" /></div>
+            <div class="m5-dual" style="gap:0.75rem;">
+              <div class="m5-field"><label for="em-cc">CC (Visible copy)</label><input id="em-cc" type="text" placeholder="partner@example.com" /></div>
+              <div class="m5-field"><label for="em-bcc">BCC (Hidden copy)</label><input id="em-bcc" type="text" placeholder="mentor@example.com" /></div>
+            </div>
+            <div class="m5-field"><label for="em-sub">Subject</label><input id="em-sub" type="text" /></div>
+            <div class="m5-field"><label for="em-body">Message</label><textarea id="em-body" style="min-height:130px;"></textarea></div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:0.55rem;align-items:center;margin-bottom:0.85rem;">
+              <button type="button" id="em-attach" class="btn btn-secondary btn-sm">&#128206; Simulate Attach File</button>
+              <span id="em-att-label" style="font-size:0.82rem;color:var(--m5-accent-deep);font-weight:700;"></span>
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:0.6rem;align-items:center;">
+              <button type="button" id="em-save" class="btn btn-primary btn-sm">Save Draft</button>
+              <button type="button" id="em-copy" class="btn btn-yellow btn-sm">Copy Email</button>
+              <button type="button" id="em-reset" class="btn btn-secondary btn-sm">Reset</button>
+              <span id="em-status" style="font-size:0.82rem;font-weight:700;color:var(--m5-green);"></span>
+            </div>
+          </div>
+
+          <div class="m5-card" style="background:#F8FAFE;">
+            <span class="m5-stage m5-stage--blue">Live Email Preview</span>
+            <div style="font-size:0.88rem;display:grid;gap:0.35rem;padding-bottom:0.75rem;border-bottom:1px solid var(--sq-border);margin-bottom:0.75rem;">
+              <div><strong>To:</strong> <span id="pv-to">—</span></div>
+              <div id="pv-cc-row" style="display:none;"><strong>CC:</strong> <span id="pv-cc"></span></div>
+              <div id="pv-bcc-row" style="display:none;"><strong>BCC (hidden from others):</strong> <span id="pv-bcc"></span></div>
+              <div><strong>Subject:</strong> <span id="pv-sub">—</span></div>
+              <div id="pv-att-row" style="display:none;color:var(--m5-accent-deep);"><strong>Attachment:</strong> <span id="pv-att"></span></div>
+            </div>
+            <div id="pv-body" style="white-space:pre-wrap;font-size:0.93rem;line-height:1.7;color:var(--sq-navy);min-height:130px;"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- To / CC / BCC Visual Comparison -->
+    <section id="ccbcc" class="m5-section m5-section--cream">
+      <div class="container">
+        <div class="m5-sec-head">
+          <span class="m5-stage m5-stage--warm">Section 4 &bull; Visibility Guide</span>
+          <h2>Understanding To, CC, and BCC</h2>
+          <p>See who receives your email — and who can see everyone else’s email address.</p>
+        </div>
+
+        <div class="m5-tri">
+          <article class="m5-card" style="border-top:4px solid #315DA8;">
+            <h3>To (Main Recipient)</h3>
+            <p style="font-size:0.9rem;color:var(--sq-text-secondary);">The primary person(s) the email is written for. Every address in <strong>To</strong> is visible to all recipients (except BCC privacy).</p>
+          </article>
+          <article class="m5-card" style="border-top:4px solid #22A06B;">
+            <h3>CC (Carbon Copy)</h3>
+            <p style="font-size:0.9rem;color:var(--sq-text-secondary);">Sends a copy to someone you want kept informed (e.g., emailing your teacher and CC-ing project partners). <strong>Visible to everyone.</strong></p>
+          </article>
+          <article class="m5-card" style="border-top:4px solid #5A54D1;">
+            <h3>BCC (Blind Carbon Copy)</h3>
+            <p style="font-size:0.9rem;color:var(--sq-text-secondary);">Sends a copy <strong>without</strong> the other recipients seeing the BCC address. Ideal when emailing large groups privately.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Knowledge Check -->
+    <section id="check" class="m5-section m5-section--indigo">
+      <div class="container">
+        <div class="m5-sec-head">
+          <span class="m5-stage">Section 5 &bull; Workbook Knowledge Check</span>
+          <h2>Quick Check: Email Basics</h2>
+        </div>
+        <div class="m5-dual" id="l4-quiz"></div>
+      </div>
+    </section>
+
+    <section class="m5-section m5-section--navy">
+      <div class="container">
+        <span class="m5-stage" style="background:rgba(255,200,87,0.2);color:#FFC857;">What I Learnt Today</span>
+        <h2 style="margin-bottom:0.5rem;">Lesson 5.4 Key Takeaways</h2>
+        <p style="opacity:0.86;margin-bottom:1.4rem;">Tap each takeaway you understand well to save your Module 05 progress.</p>
+        <div class="m5-tk-grid" id="l4-tk-grid"></div>
+        <div class="m5-lesson-nav">
+          <a href="lesson-5-3.html" class="btn btn-secondary">&larr; Prev: 5.3 Internet Safety</a>
+          <a href="lesson-5-5.html" class="btn btn-coral">Next: 5.5 Online Meeting Tools &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../js/shared.js"></script>
+  <script src="module-05.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const store = window.Module5Store;
+
+      // Gmail walkthrough
+      const gmSteps = [
+        { t: 'Visit accounts.google.com', d: 'Open a web browser and go directly to Google’s official account creation page: accounts.google.com.' },
+        { t: 'Click Create Account', d: 'Select “Create account” and choose “For my personal use” to set up your personal Gmail ID.' },
+        { t: 'Enter Basic Details', d: 'Fill in your first name and last name on the official sign-up form.' },
+        { t: 'Pick a Professional Username', d: 'Choose a unique, easy-to-remember username. For jobs, using your full name (e.g., kavya.ravi@gmail.com) works best.' },
+        { t: 'Set a Strong Password (On Google Only)', d: 'Create and confirm a strong password directly on Google’s page — never share it or type it on third-party sites.' },
+        { t: 'Add Recovery / Requested Info', d: 'Enter mobile number, date of birth, and requested verification details so you can recover your account safely.' },
+        { t: 'Review & Agree to Terms', d: 'Read the Terms & Conditions and click “I agree” to finish creating your Gmail inbox.' }
+      ];
+      let gi = 0;
+      function renderGM() {
+        document.getElementById('gm-step-pill').textContent = `Step ${gi + 1} of ${gmSteps.length}`;
+        document.getElementById('gm-title').textContent = gmSteps[gi].t;
+        document.getElementById('gm-desc').textContent = gmSteps[gi].d;
+      }
+      document.getElementById('gm-prev').addEventListener('click', () => { gi = (gi - 1 + gmSteps.length) % gmSteps.length; renderGM(); });
+      document.getElementById('gm-next').addEventListener('click', () => { gi = (gi + 1) % gmSteps.length; renderGM(); });
+      renderGM();
+
+      // Email composer
+      const TPL = {
+        classmate: {
+          to: 'priya@example.com', cc: 'partner@example.com', bcc: '',
+          subject: 'Something interesting I learnt this week',
+          body: 'Hi Priya,\n\nThis week in SkillQuest, I learnt how to use specific keywords on search engines and how CC and BCC work in email. It saves so much time!\n\nSee you in class,\n[Your Name]'
+        },
+        recruiter: {
+          to: 'hr@company.example', cc: '', bcc: 'mentor@example.com',
+          subject: 'Application for Office Assistant Role – [Your Name]',
+          body: 'Dear Sir/Madam,\n\nI am writing to express my interest in the Office Assistant position. I have attached my updated resume for your review.\n\nThank you for your time and consideration.\n\nBest regards,\n[Your Full Name]'
+        }
+      };
+      const f = {
+        to: document.getElementById('em-to'),
+        cc: document.getElementById('em-cc'),
+        bcc: document.getElementById('em-bcc'),
+        sub: document.getElementById('em-sub'),
+        body: document.getElementById('em-body')
+      };
+      let attachment = '';
+
+      function syncPreview() {
+        document.getElementById('pv-to').textContent = f.to.value.trim() || '—';
+        document.getElementById('pv-cc').textContent = f.cc.value.trim();
+        document.getElementById('pv-cc-row').style.display = f.cc.value.trim() ? 'block' : 'none';
+        document.getElementById('pv-bcc').textContent = f.bcc.value.trim();
+        document.getElementById('pv-bcc-row').style.display = f.bcc.value.trim() ? 'block' : 'none';
+        document.getElementById('pv-sub').textContent = f.sub.value.trim() || '—';
+        document.getElementById('pv-body').textContent = f.body.value;
+        document.getElementById('pv-att').textContent = attachment;
+        document.getElementById('pv-att-row').style.display = attachment ? 'block' : 'none';
+        document.getElementById('em-att-label').textContent = attachment ? `Attached: ${attachment}` : '';
+      }
+
+      function applyTpl(key) {
+        const d = TPL[key];
+        f.to.value = d.to; f.cc.value = d.cc; f.bcc.value = d.bcc; f.sub.value = d.subject; f.body.value = d.body;
+        attachment = key === 'recruiter' ? 'Resume_Sample.pdf' : '';
+        document.getElementById('tpl-classmate').classList.toggle('is-active', key === 'classmate');
+        document.getElementById('tpl-recruiter').classList.toggle('is-active', key === 'recruiter');
+        syncPreview();
+      }
+      document.getElementById('tpl-classmate').addEventListener('click', () => applyTpl('classmate'));
+      document.getElementById('tpl-recruiter').addEventListener('click', () => applyTpl('recruiter'));
+
+      Object.values(f).forEach((el) => el.addEventListener('input', syncPreview));
+      const files = ['Resume_Sample.pdf', 'Assignment_Notes.docx', 'Project_Chart.png'];
+      let fi = 0;
+      document.getElementById('em-attach').addEventListener('click', () => {
+        attachment = files[fi % files.length]; fi++; syncPreview();
+      });
+      document.getElementById('em-save').addEventListener('click', () => {
+        const s = store.loadState();
+        s.notes.l4Email = { to: f.to.value, cc: f.cc.value, bcc: f.bcc.value, subject: f.sub.value, body: f.body.value };
+        store.saveState(s);
+        const st = document.getElementById('em-status'); st.textContent = '✓ Draft saved!'; setTimeout(() => st.textContent = '', 2200);
+      });
+      document.getElementById('em-copy').addEventListener('click', async () => {
+        const txt = `To: ${f.to.value}\n${f.cc.value ? 'CC: ' + f.cc.value + '\n' : ''}${f.bcc.value ? 'BCC: ' + f.bcc.value + '\n' : ''}Subject: ${f.sub.value}\n\n${f.body.value}`;
+        try { await navigator.clipboard.writeText(txt); document.getElementById('em-status').textContent = '✓ Copied to clipboard!'; }
+        catch { document.getElementById('em-status').textContent = 'Select & press Ctrl+C'; }
+        setTimeout(() => document.getElementById('em-status').textContent = '', 2200);
+      });
+      document.getElementById('em-reset').addEventListener('click', () => applyTpl('classmate'));
+
+      // Load saved or default
+      const saved = store.loadState().notes.l4Email;
+      if (saved && saved.body) {
+        f.to.value = saved.to || ''; f.cc.value = saved.cc || ''; f.bcc.value = saved.bcc || ''; f.sub.value = saved.subject || ''; f.body.value = saved.body || '';
+        syncPreview();
+      } else { applyTpl('classmate'); }
+
+      // Knowledge check
+      const qs = [
+        { q: 'Q1. How can a file be sent in an email?', opts: ['a. Attach the file to the email', 'b. Write a thank-you message in the email'], ans: 0, why: 'Click the paperclip icon to attach PDFs, documents, or images.' },
+        { q: 'Q2. What does CC stand for?', opts: ['a. Blind Carbon Copy', 'b. Carbon Copy'], ans: 1, why: 'CC = Carbon Copy (visible copy). BCC = Blind Carbon Copy (hidden copy).' }
+      ];
+      const qb = document.getElementById('l4-quiz');
+      qs.forEach((item, qi) => {
+        const c = document.createElement('article'); c.className = 'm5-card';
+        c.innerHTML = `<h3 style="font-size:1.05rem;margin-bottom:0.65rem;">${item.q}</h3>
+          <div style="display:grid;gap:0.45rem;margin-bottom:0.6rem;">${item.opts.map((o, oi) => `<button type="button" class="m5-chip" style="text-align:left;border-radius:12px;" data-o="${oi}">${o}</button>`).join('')}</div>
+          <div id="l4-qfb-${qi}" style="font-size:0.86rem;"></div>`;
+        qb.appendChild(c);
+        c.querySelectorAll('button').forEach((btn) => btn.addEventListener('click', () => {
+          c.querySelectorAll('button').forEach((b) => b.classList.remove('is-selected')); btn.classList.add('is-selected');
+          const ok = Number(btn.dataset.o) === item.ans;
+          const fb = document.getElementById(`l4-qfb-${qi}`);
+          fb.style.color = ok ? 'var(--m5-green)' : 'var(--m5-red)';
+          fb.textContent = (ok ? '✓ Correct! ' : 'Try again — ') + item.why;
+        }));
+      });
+
+      store.renderTakeaways('l4-tk-grid', 'l4', [
+        'Email stands for Electronic Mail.',
+        'A unique email ID is required to send and receive emails.',
+        'The inbox stores emails that you receive.',
+        'Gmail accounts are created via accounts.google.com.',
+        'Files can be attached using the paperclip icon.',
+        'CC means Carbon Copy (visible to recipients).',
+        'BCC means Blind Carbon Copy (hidden from other recipients).'
+      ], 'l4-mini-fill', 'l4-mini-pct');
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Module 05: Essential Digital Skills — SkillQuest</title>
+  <meta name="description" content="Master digital skills, explore the internet safely, communicate using email, and get ready for online interviews with Zoom and Google Meet." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/design-system.css" />
+  <link rel="stylesheet" href="../../css/animations.css" />
+  <link rel="stylesheet" href="module-05.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header id="site-header" class="site-header">
+    <div class="container nav-inner">
+      <a href="../../index.html" class="brand-logo" aria-label="SkillQuest Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#FFC857"/><path d="M16 9.5L18.7 13.8L23 16L18.7 18.2L16 22.5L13.3 18.2L9 16L13.3 13.8L16 9.5Z" fill="#FF8066"/><circle cx="16" cy="16" r="2.6" fill="#FFFFFF"/></svg></span>
+        <span class="brand-text"><span class="brand-name">Skill<span>Quest</span></span><span class="brand-tagline">Learn Today. Lead Tomorrow.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="../../index.html" class="nav-link">Home</a>
+        <a href="../../index.html#modules" class="nav-link is-active">Explore Learning</a>
+        <a href="lesson-5-1.html" class="nav-link">5.1</a>
+        <a href="lesson-5-2.html" class="nav-link">5.2</a>
+        <a href="lesson-5-3.html" class="nav-link">5.3</a>
+        <a href="lesson-5-4.html" class="nav-link">5.4</a>
+        <a href="lesson-5-5.html" class="nav-link">5.5</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="lesson-5-1.html" class="btn btn-coral btn-sm btn-start-desktop">Start Learning &rarr;</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span class="hamburger"><span></span><span></span><span></span></span></button>
+      </div>
+    </div>
+    <div id="scroll-progress" class="scroll-progress"></div>
+  </header>
+
+  <div id="mobile-backdrop" class="mobile-nav-backdrop"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-header"><span class="brand-name">Skill<span>Quest</span></span><button id="drawer-close" class="drawer-close" type="button" aria-label="Close menu">&times;</button></div>
+    <nav class="mobile-nav-links">
+      <a href="../../index.html" class="mobile-nav-link">Home</a>
+      <a href="../../index.html#modules" class="mobile-nav-link">All Modules</a>
+      <a href="lesson-5-1.html" class="mobile-nav-link">5.1 Basics of Computers</a>
+      <a href="lesson-5-2.html" class="mobile-nav-link">5.2 Using Search Engines</a>
+      <a href="lesson-5-3.html" class="mobile-nav-link">5.3 Internet Safety</a>
+      <a href="lesson-5-4.html" class="mobile-nav-link">5.4 Communication Using Email</a>
+      <a href="lesson-5-5.html" class="mobile-nav-link">5.5 Online Meeting Tools</a>
+    </nav>
+    <div class="mobile-drawer-footer"><a href="lesson-5-1.html" class="btn btn-coral" data-close-drawer>Start Learning</a></div>
+  </aside>
+
+  <main id="main-content">
+    <section class="m5-hero">
+      <div class="container">
+        <nav class="m5-breadcrumb"><a href="../../index.html">Home</a><span>/</span><a href="../../index.html#modules">Employability Skills</a><span>/</span><span>Module 05</span></nav>
+        <div class="m5-hero-grid">
+          <div class="hero-enter delay-1">
+            <span class="m5-badge">MODULE 05</span>
+            <h1 class="m5-title">Essential <span class="text-highlight">Digital Skills</span></h1>
+            <p class="m5-subtitle"><strong>Master Digital Skills. Explore the Internet. Work Smarter.</strong> Learn how computers work, search the web effectively, stay safe online, write professional emails, and attend virtual interviews with confidence.</p>
+            <div class="m5-stats">
+              <span class="m5-stat">5 Interactive Lessons</span>
+              <span class="m5-stat">Duration: 5 Hours</span>
+              <span class="m5-stat">Email &amp; Meeting Simulators</span>
+            </div>
+            <div class="m5-progress-box" aria-live="polite">
+              <div class="m5-progress-top"><span>Module 05 Progress</span><span id="m5-pct" style="color:var(--m5-accent-deep);">0%</span></div>
+              <div class="m5-progress-track"><div id="m5-fill" class="m5-progress-fill"></div></div>
+              <p id="m5-hint" style="margin:0.45rem 0 0;font-size:0.78rem;color:var(--sq-text-muted);">Check off Key Takeaways across all 5 lessons to track your progress!</p>
+            </div>
+          </div>
+          <div class="hero-enter-visual delay-2">
+            <div class="m5-art-card float-slow">
+              <img src="assets/module05-hero.svg" alt="Laptop with CPU, SMART safety shield, email, and online meeting tiles" width="800" height="600" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="m5-section">
+      <div class="container">
+        <div class="m5-obj-box reveal">
+          <h2>Module 05 Learning Objectives</h2>
+          <div class="m5-obj-list">
+            <div class="m5-obj-item"><span class="m5-obj-num">1</span><span>Recognise desktop &amp; laptop parts and understand Input &rarr; CPU &rarr; Output units.</span></div>
+            <div class="m5-obj-item"><span class="m5-obj-num">2</span><span>Use search engines like Google and write specific keywords for accurate results.</span></div>
+            <div class="m5-obj-item"><span class="m5-obj-num">3</span><span>Follow SMART safety rules, enable SafeSearch, and understand cybercrime reporting.</span></div>
+            <div class="m5-obj-item"><span class="m5-obj-num">4</span><span>Create and send professional emails with attachments, To, CC, and BCC.</span></div>
+            <div class="m5-obj-item"><span class="m5-obj-num">5</span><span>Use Zoom &amp; Google Meet and prepare confidently for online interviews.</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="lessons" class="m5-section m5-section--indigo">
+      <div class="container">
+        <div class="section-header-center reveal">
+          <span class="m5-stage">5 Interactive Lessons</span>
+          <h2 class="section-heading">Inside Module 05</h2>
+          <p class="section-subheading">Hands-on diagrams, simulators, safety scenarios, and real workplace digital skills.</p>
+        </div>
+
+        <div class="m5-lessons-grid">
+          <article class="m5-lesson-card" style="--l-color:#5A54D1; --l-soft:#EBEAFE;">
+            <div class="m5-lesson-top"><span class="m5-lesson-num">Lesson 5.1</span><span id="st-l1" class="m5-lesson-status">0%</span></div>
+            <h3>Basics of Computers</h3>
+            <p>Compare desktops and laptops, click every computer part to learn its job, and explore the Input &rarr; CPU &rarr; Output flow.</p>
+            <div class="m5-lesson-footer">
+              <span style="font-size:0.84rem;font-weight:600;color:var(--sq-text-muted);">~1 Hour</span>
+              <a href="lesson-5-1.html" class="btn btn-primary btn-sm" style="background:#5A54D1;">Start Lesson &rarr;</a>
+            </div>
+          </article>
+
+          <article class="m5-lesson-card" style="--l-color:#315DA8; --l-soft:#EAF3FF;">
+            <div class="m5-lesson-top"><span class="m5-lesson-num">Lesson 5.2</span><span id="st-l2" class="m5-lesson-status">0%</span></div>
+            <h3>Using Search Engines</h3>
+            <p>Discover how search engines work like librarians, compare Google/Bing/Yahoo/DuckDuckGo, and master keywords with butter paneer!</p>
+            <div class="m5-lesson-footer">
+              <span style="font-size:0.84rem;font-weight:600;color:var(--sq-text-muted);">~1 Hour</span>
+              <a href="lesson-5-2.html" class="btn btn-primary btn-sm">Start Lesson &rarr;</a>
+            </div>
+          </article>
+
+          <article class="m5-lesson-card" style="--l-color:#22A06B; --l-soft:#E3F7EE;">
+            <div class="m5-lesson-top"><span class="m5-lesson-num">Lesson 5.3</span><span id="st-l3" class="m5-lesson-status">0%</span></div>
+            <h3>Internet Safety</h3>
+            <p>Master the SMART safety rules, explore SafeSearch settings, learn about cybercrime, and practise responding to Shilpa’s bank fraud scenario.</p>
+            <div class="m5-lesson-footer">
+              <span style="font-size:0.84rem;font-weight:600;color:var(--sq-text-muted);">~1 Hour</span>
+              <a href="lesson-5-3.html" class="btn btn-primary btn-sm" style="background:#22A06B;">Start Lesson &rarr;</a>
+            </div>
+          </article>
+
+          <article class="m5-lesson-card" style="--l-color:#E65D41; --l-soft:#FFE6E0;">
+            <div class="m5-lesson-top"><span class="m5-lesson-num">Lesson 5.4</span><span id="st-l4" class="m5-lesson-status">0%</span></div>
+            <h3>Communication Using Email</h3>
+            <p>Walk through creating a Gmail account, practise in an interactive Email Composer with attachments, and simulate To / CC / BCC visibility.</p>
+            <div class="m5-lesson-footer">
+              <span style="font-size:0.84rem;font-weight:600;color:var(--sq-text-muted);">~1 Hour</span>
+              <a href="lesson-5-4.html" class="btn btn-coral btn-sm">Start Lesson &rarr;</a>
+            </div>
+          </article>
+
+          <article class="m5-lesson-card" style="--l-color:#1FA8A0; --l-soft:#E0F7F5;">
+            <div class="m5-lesson-top"><span class="m5-lesson-num">Lesson 5.5</span><span id="st-l5" class="m5-lesson-status">0%</span></div>
+            <h3>Using Online Meeting Tools for Interviews</h3>
+            <p>Step through Zoom and Google Meet walkthroughs, compare both tools, and prepare in the simulated Online Interview Room.</p>
+            <div class="m5-lesson-footer">
+              <span style="font-size:0.84rem;font-weight:600;color:var(--sq-text-muted);">~1 Hour</span>
+              <a href="lesson-5-5.html" class="btn btn-primary btn-sm" style="background:#1FA8A0;">Start Lesson &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="../../index.html" class="brand-logo brand-logo--light">
+            <span class="brand-mark"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#142D52"/><circle cx="16" cy="16" r="3.4" fill="#FFFFFF"/></svg></span>
+            <span class="brand-text"><span class="brand-name">Skill<span>Quest</span></span><span class="brand-tagline">Learn Today. Lead Tomorrow.</span></span>
+          </a>
+          <p>Module 05: Essential Digital Skills — computers, search engines, internet safety, email, and online meeting tools for interviews.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Module 05 Lessons</h4>
+          <ul class="footer-links">
+            <li><a href="lesson-5-1.html">5.1 Basics of Computers</a></li>
+            <li><a href="lesson-5-2.html">5.2 Using Search Engines</a></li>
+            <li><a href="lesson-5-3.html">5.3 Internet Safety</a></li>
+            <li><a href="lesson-5-4.html">5.4 Communication Using Email</a></li>
+            <li><a href="lesson-5-5.html">5.5 Online Meeting Tools</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="../../index.html">SkillQuest Home</a></li>
+            <li><a href="../module-04/index.html">Module 04: Communication</a></li>
+            <li><a href="../../grammar/index.html">Grammar Academy</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="yr">2026</span> <strong>SkillQuest</strong> &bull; Module 05</p>
+        <p>Progress saved privately in your browser.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../../js/shared.js"></script>
+  <script src="module-05.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      document.getElementById('yr').textContent = new Date().getFullYear();
+      const s = window.Module5Store.loadState();
+      const pct = window.Module5Store.getModulePct(s);
+      document.getElementById('m5-pct').textContent = `${pct}%`;
+      document.getElementById('m5-fill').style.width = `${pct}%`;
+      if (pct === 100) document.getElementById('m5-hint').textContent = 'Amazing! You completed all Module 05 Essential Digital Skills takeaways.';
+      ['l1', 'l2', 'l3', 'l4', 'l5'].forEach((k) => {
+        const el = document.getElementById(`st-${k}`);
+        const lp = window.Module5Store.getLessonPct(s, k);
+        if (el) { el.textContent = lp === 100 ? '✓ Done' : `${lp}%`; if (lp === 100) el.classList.add('is-done'); }
+      });
+    });
+  </script>
+</body>
+</html>
