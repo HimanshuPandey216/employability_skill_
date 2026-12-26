@@ -151,9 +151,13 @@ window.SKILLQUEST_DATA = {
       iconKey: 'walletShield',
       accentColor: '#22A06B',
       softBg: '#E3F7EE',
-      status: 'coming_soon',
-      href: null,
-      chapters: []
+      status: 'available',
+      href: 'chapters/module-06/index.html',
+      chapters: [
+        { id: 'ch-6-1', title: '6.1 Introduction to Money Management', href: 'chapters/module-06/lesson-6-1.html', duration: '1 Hour' },
+        { id: 'ch-6-2', title: '6.2 Online Banking and Digital Transactions', href: 'chapters/module-06/lesson-6-2.html', duration: '1 Hour' },
+        { id: 'ch-6-3', title: '6.3 Legal Literacy', href: 'chapters/module-06/lesson-6-3.html', duration: '1 Hour' }
+      ]
     },
     {
       id: 'module-07',

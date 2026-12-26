@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lesson 6.2: Online Banking and Digital Transactions — Module 06 | SkillQuest</title>
+  <meta name="description" content="Explore online banking options, compare cash vs digital transactions, simulate a ₹500 UPI/card/wallet payment, and learn essential payment safety." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../../css/design-system.css" />
+  <link rel="stylesheet" href="../../css/animations.css" />
+  <link rel="stylesheet" href="module-06.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header id="site-header" class="site-header">
+    <div class="container nav-inner">
+      <a href="../../index.html" class="brand-logo" aria-label="SkillQuest Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#FFC857"/><path d="M16 9.5L18.7 13.8L23 16L18.7 18.2L16 22.5L13.3 18.2L9 16L13.3 13.8L16 9.5Z" fill="#FF8066"/><circle cx="16" cy="16" r="2.6" fill="#FFFFFF"/></svg></span>
+        <span class="brand-text"><span class="brand-name">Skill<span>Quest</span></span><span class="brand-tagline">Learn Today. Lead Tomorrow.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Module 06 Navigation">
+        <a href="index.html" class="nav-link">Module 06</a>
+        <a href="lesson-6-1.html" class="nav-link">6.1</a>
+        <a href="lesson-6-2.html" class="nav-link is-active">6.2</a>
+        <a href="lesson-6-3.html" class="nav-link">6.3</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="lesson-6-3.html" class="btn btn-coral btn-sm btn-start-desktop">Next Lesson &rarr;</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span class="hamburger"><span></span><span></span><span></span></span></button>
+      </div>
+    </div>
+    <div id="scroll-progress" class="scroll-progress"></div>
+  </header>
+
+  <div id="mobile-backdrop" class="mobile-nav-backdrop"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-header"><span class="brand-name">Skill<span>Quest</span></span><button id="drawer-close" class="drawer-close" type="button" aria-label="Close menu">&times;</button></div>
+    <nav class="mobile-nav-links">
+      <a href="../../index.html" class="mobile-nav-link">Home</a>
+      <a href="index.html" class="mobile-nav-link">Module 06 Overview</a>
+      <a href="lesson-6-1.html" class="mobile-nav-link">6.1 Money Management</a>
+      <a href="lesson-6-2.html" class="mobile-nav-link">6.2 Online Banking &amp; Digital</a>
+      <a href="lesson-6-3.html" class="mobile-nav-link">6.3 Legal Literacy</a>
+    </nav>
+  </aside>
+
+  <main id="main-content">
+    <section class="m6-hero" style="padding-bottom:2.6rem;">
+      <div class="container">
+        <nav class="m6-breadcrumb"><a href="../../index.html">Home</a><span>/</span><a href="index.html">Module 06</a><span>/</span><span>Lesson 6.2</span></nav>
+        <div class="hero-enter delay-1" style="max-width:860px;">
+          <span class="m6-badge">LESSON 6.2 &bull; ~1 HOUR</span>
+          <h1 class="m6-title">Online Banking &amp; <span class="text-highlight">Digital Transactions</span></h1>
+          <p class="m6-subtitle">Learn how net banking works, explore the 5 popular digital payment methods in India, and stay protected against payment scams.</p>
+          <div class="m6-obj-box" style="margin-top:1.1rem;">
+            <h3>In this lesson you will learn:</h3>
+            <div class="m6-obj-list">
+              <div class="m6-obj-item"><span class="m6-obj-num">1</span><span>What is Online Banking (net banking / web banking).</span></div>
+              <div class="m6-obj-item"><span class="m6-obj-num">2</span><span>How to perform digital transactions safely.</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="m6-subnav">
+      <div class="container m6-subnav-inner">
+        <div class="m6-subnav-pills">
+          <a href="#banking" class="m6-subnav-pill is-active">Online Banking</a>
+          <a href="#dashboard" class="m6-subnav-pill">Banking Dashboard</a>
+          <a href="#payments" class="m6-subnav-pill">Payment Simulator</a>
+          <a href="#activity" class="m6-subnav-pill">Cash or Digital?</a>
+          <a href="#safety" class="m6-subnav-pill">Safety Tips</a>
+        </div>
+        <div class="m6-mini-prog"><span id="l2-mini-pct">0%</span><div class="m6-mini-bar"><div id="l2-mini-fill" class="m6-mini-fill"></div></div></div>
+      </div>
+    </div>
+
+    <!-- Online Banking Intro -->
+    <section id="banking" class="m6-section m6-section--cream">
+      <div class="container">
+        <div class="m6-dual" style="align-items:start;">
+          <div class="m6-card">
+            <span class="m6-stage">Section A</span>
+            <h2 style="font-size:1.55rem;margin:0.35rem 0 0.65rem;">What Is Online Banking?</h2>
+            <p style="color:var(--sq-text-secondary);line-height:1.7;">Also called <strong>net banking</strong> or <strong>web banking</strong>, online banking lets you do normal bank activities over the internet using your phone or computer:</p>
+            <ul style="padding-left:1.15rem;margin-top:0.65rem;display:grid;gap:0.32rem;font-size:0.92rem;">
+              <li>Open a bank account</li>
+              <li>Apply for a debit card</li>
+              <li>Send money to another person</li>
+              <li>Check your bank statement &amp; transactions</li>
+            </ul>
+          </div>
+          <div class="m6-card" style="border-top:5px solid #315DA8;">
+            <span class="m6-stage m6-stage--blue">Section B &bull; Benefits</span>
+            <h3 style="margin-bottom:0.6rem;">Why People Use It</h3>
+            <ul style="padding-left:1.15rem;display:grid;gap:0.4rem;font-size:0.92rem;color:var(--sq-text);">
+              <li>Bank activity can be checked conveniently on phone or computer.</li>
+              <li>Payments can be made easily.</li>
+              <li>Money can be transferred quickly.</li>
+              <li>Loan applications can be processed faster.</li>
+            </ul>
+            <div class="m6-note m6-note--info" style="margin-top:0.85rem;"><strong>Digital India Goal:</strong> “Faceless, Paperless, Cashless” — encouraging safe cashless digital transactions across India.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Simulated Banking Dashboard -->
+    <section id="dashboard" class="m6-section m6-section--blue">
+      <div class="container">
+        <div class="m6-sec-head">
+          <span class="m6-stage m6-stage--blue">Simulated Dashboard</span>
+          <h2>Understanding Online Banking Options</h2>
+          <p>Click each option below to learn what it does. (Demonstration only — never connects to any real bank.)</p>
+        </div>
+
+        <div class="m6-card">
+          <div style="display:flex;flex-wrap:wrap;gap:0.65rem;margin-bottom:1rem;">
+            <button type="button" class="m6-chip is-active" id="bk-stmt">Account Statement</button>
+            <button type="button" class="m6-chip" id="bk-pay">Payments / Transfers</button>
+          </div>
+          <div id="bk-panel" class="m6-note m6-note--info" style="font-size:0.95rem;">
+            <strong>Account Statement:</strong> Shows all the transactions made in your bank account (money received, money spent, dates, and remaining balance).
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Digital Payment Simulator -->
+    <section id="payments" class="m6-section">
+      <div class="container">
+        <div class="m6-sec-head">
+          <span class="m6-stage">Section C &bull; Interactive Simulator</span>
+          <h2>₹500 Shop Purchase — Choose a Payment Method</h2>
+          <p>Examples from the workbook: <strong>Johny</strong> buys a book (cash or QR scan) and <strong>Shwetha</strong> books a train ticket (cash, debit card, or net banking). Try all 6 options below!</p>
+        </div>
+
+        <div class="m6-card">
+          <div style="display:flex;flex-wrap:wrap;gap:0.5rem;margin-bottom:1.1rem;" id="pay-tabs">
+            <button type="button" class="m6-chip is-active" data-pay="cash">Cash</button>
+            <button type="button" class="m6-chip" data-pay="upi">UPI (QR Scan)</button>
+            <button type="button" class="m6-chip" data-pay="debit">Debit Card</button>
+            <button type="button" class="m6-chip" data-pay="credit">Credit Card</button>
+            <button type="button" class="m6-chip" data-pay="wallet">Digital Wallet</button>
+            <button type="button" class="m6-chip" data-pay="net">Online Banking</button>
+          </div>
+          <div id="pay-flow" class="m6-note m6-note--green" style="font-size:0.96rem;line-height:1.7;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cash vs Digital Activity -->
+    <section id="activity" class="m6-section m6-section--green">
+      <div class="container">
+        <div class="m6-sec-head">
+          <span class="m6-stage">Workbook Activity</span>
+          <h2>Cash Transaction or Digital Transaction?</h2>
+          <p>Decide whether each real-life scenario uses physical cash or electronic transfer.</p>
+        </div>
+        <div class="m6-tri" id="l2-quiz"></div>
+      </div>
+    </section>
+
+    <!-- Financial Safety -->
+    <section id="safety" class="m6-section m6-section--cream">
+      <div class="container">
+        <div class="m6-card" style="border-top:5px solid #E65D41;">
+          <span class="m6-stage m6-stage--coral">Financial Safety Awareness</span>
+          <h2 style="font-size:1.45rem;margin:0.35rem 0 0.65rem;">Stay Safe During Digital Payments</h2>
+          <ul style="padding-left:1.2rem;display:grid;gap:0.42rem;font-size:0.94rem;color:var(--sq-text);">
+            <li><strong>Never share</strong> an OTP, ATM PIN, UPI PIN, or banking password with anyone.</li>
+            <li>Always <strong>verify the receiver’s name</strong> before confirming a payment.</li>
+            <li>Avoid clicking suspicious payment or cashback links.</li>
+            <li>Double-check the amount and details before tapping Pay.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="m6-section m6-section--navy">
+      <div class="container">
+        <span class="m6-stage" style="background:rgba(255,200,87,0.2);color:#FFC857;">What I Learnt Today</span>
+        <h2 style="margin-bottom:0.5rem;">Lesson 6.2 Key Takeaways</h2>
+        <p style="opacity:0.86;margin-bottom:1.4rem;">Tap each takeaway you understand well to save your Module 06 progress.</p>
+        <div class="m6-tk-grid" id="l2-tk-grid"></div>
+        <div class="m6-lesson-nav">
+          <a href="lesson-6-1.html" class="btn btn-secondary">&larr; Prev: 6.1 Money Management</a>
+          <a href="lesson-6-3.html" class="btn btn-coral">Next: 6.3 Legal Literacy &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../../js/shared.js"></script>
+  <script src="module-06.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Banking dashboard options
+      const stmtBtn = document.getElementById('bk-stmt');
+      const payBtn = document.getElementById('bk-pay');
+      const panel = document.getElementById('bk-panel');
+      stmtBtn.addEventListener('click', () => {
+        stmtBtn.classList.add('is-active'); payBtn.classList.remove('is-active');
+        panel.innerHTML = '<strong>Account Statement:</strong> Shows all the transactions made in your bank account (money received, money spent, dates, and remaining balance).';
+      });
+      payBtn.addEventListener('click', () => {
+        payBtn.classList.add('is-active'); stmtBtn.classList.remove('is-active');
+        panel.innerHTML = '<strong>Payments / Transfers:</strong> Used to transfer money electronically from your account to another bank account safely.';
+      });
+
+      // Digital payment simulator
+      const FLOWS = {
+        cash: '<strong>Cash Transaction (Physical):</strong> Hand a ₹500 note to the shopkeeper &rarr; Shopkeeper gives a receipt/change &rarr; Purchase complete. No electronic transfer used.',
+        upi: '<strong>UPI QR Scan (Simulated Demo):</strong> Open UPI app &rarr; Scan shop QR code &rarr; Verify shop name &amp; enter ₹500 &rarr; Enter PIN (never shared!) &rarr; <strong>✓ ₹500 Paid (Demo only — not a real transaction).</strong>',
+        debit: '<strong>Debit Card (Digital):</strong> Tap/insert debit card or enter details securely &rarr; Amount is deducted straight from your linked bank account &rarr; Receipt generated.',
+        credit: '<strong>Credit Card (Digital):</strong> Pay using your card’s credit limit &rarr; Bank pays the shop now &rarr; You repay the credit card bill later.',
+        wallet: '<strong>Digital Wallet (Digital):</strong> Open your mobile wallet app &rarr; Send ₹500 from your loaded wallet balance to the vendor’s wallet &rarr; Instant digital confirmation.',
+        net: '<strong>Online / Net Banking (Digital):</strong> Log in to your bank portal &rarr; Select Payments/Transfers &rarr; Transfer ₹500 electronically &rarr; Save transaction confirmation.'
+      };
+      const pf = document.getElementById('pay-flow');
+      function showFlow(k) { pf.innerHTML = FLOWS[k]; }
+      document.querySelectorAll('[data-pay]').forEach((b) => b.addEventListener('click', () => {
+        document.querySelectorAll('[data-pay]').forEach((x) => x.classList.remove('is-active'));
+        b.classList.add('is-active'); showFlow(b.dataset.pay);
+      }));
+      showFlow('cash');
+
+      // Cash vs Digital quiz
+      const qs = [
+        { q: '1. Divya books bus tickets on a mobile app using her credit card.', ans: 'Digital', why: 'Paid electronically using a credit card — no physical cash exchanged.' },
+        { q: '2. Rekha pays a restaurant bill with a ₹500 note.', ans: 'Cash', why: 'Physical currency note is handed over.' },
+        { q: '3. Akash buys onions and pays using a digital wallet on his phone.', ans: 'Digital', why: 'Money moves electronically through a mobile digital wallet.' }
+      ];
+      const qb = document.getElementById('l2-quiz');
+      qs.forEach((item, qi) => {
+        const c = document.createElement('article'); c.className = 'm6-card';
+        c.innerHTML = `<p style="font-weight:600;color:var(--sq-navy);margin-bottom:0.75rem;">${item.q}</p>
+          <div style="display:flex;gap:0.5rem;margin-bottom:0.6rem;">
+            <button type="button" class="m6-chip" data-a="Cash">Cash</button>
+            <button type="button" class="m6-chip" data-a="Digital">Digital</button>
+          </div>
+          <div id="l2-fb-${qi}" style="font-size:0.85rem;font-weight:600;"></div>`;
+        qb.appendChild(c);
+        c.querySelectorAll('button').forEach((btn) => btn.addEventListener('click', () => {
+          c.querySelectorAll('button').forEach((b) => b.classList.remove('is-selected')); btn.classList.add('is-selected');
+          const ok = btn.dataset.a === item.ans;
+          const fb = document.getElementById(`l2-fb-${qi}`);
+          fb.style.color = ok ? 'var(--m6-accent-deep)' : 'var(--m6-red)';
+          fb.textContent = (ok ? '✓ Correct! ' : 'Not quite — ') + item.why;
+        }));
+      });
+
+      window.Module6Store.renderTakeaways('l2-tk-grid', 'l2', [
+        'Online banking helps us do banking activities on the internet.',
+        'Online banking is convenient and easy to use.',
+        'Digital transactions are done electronically, without physical cash.'
+      ], 'l2-mini-fill', 'l2-mini-pct');
+    });
+  </script>
+</body>
+</html>
