@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Self-Assessment &amp; Final Challenge — Professionalism | SkillQuest</title>
+  <meta name="description" content="Reflect across all 8 characteristics of professionalism and solve the Final Workplace Challenge with detailed feedback." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="../css/design-system.css" />
+  <link rel="stylesheet" href="../css/animations.css" />
+  <link rel="stylesheet" href="professionalism.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+  <header id="site-header" class="site-header">
+    <div class="container nav-inner">
+      <a href="../index.html" class="brand-logo" aria-label="SkillQuest Home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 4L20.5 11.5L28 16L20.5 20.5L16 28L11.5 20.5L4 16L11.5 11.5L16 4Z" fill="#FFC857"/><path d="M16 9.5L18.7 13.8L23 16L18.7 18.2L16 22.5L13.3 18.2L9 16L13.3 13.8L16 9.5Z" fill="#FF8066"/><circle cx="16" cy="16" r="2.6" fill="#FFFFFF"/></svg></span>
+        <span class="brand-text"><span class="brand-name">Skill<span>Quest</span></span><span class="brand-tagline">Learn Today. Lead Tomorrow.</span></span>
+      </a>
+      <nav class="nav-links" aria-label="Professionalism Navigation">
+        <a href="../index.html" class="nav-link">SkillQuest Home</a>
+        <a href="index.html" class="nav-link">Overview &amp; Ch 1</a>
+        <a href="characteristics.html" class="nav-link">8 Characteristics</a>
+        <a href="challenge.html" class="nav-link is-active">Assessment &amp; Challenge</a>
+      </nav>
+      <div class="nav-actions">
+        <a href="../index.html" class="btn btn-coral btn-sm btn-start-desktop">SkillQuest Home &rarr;</a>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-drawer"><span class="hamburger"><span></span><span></span><span></span></span></button>
+      </div>
+    </div>
+    <div id="scroll-progress" class="scroll-progress"></div>
+  </header>
+
+  <div id="mobile-backdrop" class="mobile-nav-backdrop"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" aria-hidden="true">
+    <div class="mobile-drawer-header"><span class="brand-name">Skill<span>Quest</span></span><button id="drawer-close" class="drawer-close" type="button" aria-label="Close menu">&times;</button></div>
+    <nav class="mobile-nav-links">
+      <a href="../index.html" class="mobile-nav-link">SkillQuest Home</a>
+      <a href="index.html" class="mobile-nav-link">Overview &amp; Chapter 1</a>
+      <a href="characteristics.html" class="mobile-nav-link">8 Core Characteristics</a>
+      <a href="challenge.html" class="mobile-nav-link">Assessment &amp; Challenge</a>
+    </nav>
+  </aside>
+
+  <main id="main-content">
+    <section class="pr-hero" style="padding-bottom:2.4rem;">
+      <div class="container">
+        <nav class="pr-breadcrumb"><a href="../index.html">Home</a><span>/</span><a href="index.html">Professionalism</a><span>/</span><span>Assessment &amp; Final Challenge</span></nav>
+        <div class="hero-enter delay-1" style="max-width:860px;">
+          <span class="pr-badge">SELF-ASSESSMENT &amp; FINAL CHALLENGE</span>
+          <h1 class="pr-title">Put <span>Professionalism</span> Into Action</h1>
+          <p class="pr-subtitle">Rate your current habits across all 8 characteristics, then solve the combined workplace scenario.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Self Assessment -->
+    <section class="pr-section pr-section--cream">
+      <div class="container">
+        <div class="pr-sec-head">
+          <span class="pr-stage">Activity 1 &bull; Self-Reflection</span>
+          <h2>Professionalism Self-Assessment (All 8 Traits)</h2>
+          <p>Rate how consistently you practise each trait today (1 = Just starting, 5 = Strong daily habit).</p>
+        </div>
+        <div class="pr-card">
+          <div class="pr-dual" id="sa-grid"></div>
+          <div style="margin-top:1.1rem;display:flex;align-items:center;gap:0.8rem;flex-wrap:wrap;">
+            <button type="button" id="sa-save" class="btn btn-primary btn-sm">Save Self-Assessment</button>
+            <span id="sa-fb" style="font-weight:700;font-size:0.9rem;color:var(--pr-green);"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Workplace Challenge -->
+    <section class="pr-section">
+      <div class="container">
+        <div class="pr-sec-head">
+          <span class="pr-stage pr-stage--coral">Activity 2 &bull; Final Workplace Challenge</span>
+          <h2>Combined Workplace Scenario</h2>
+          <p>“A new employee joins a company. They are technically capable but often arrive late, do not communicate task delays, react emotionally to feedback, and sometimes blame colleagues when mistakes happen. They also need to improve their workplace communication and appearance.”</p>
+        </div>
+
+        <div class="pr-card">
+          <div class="pr-field">
+            <label for="chal-text">Write your advice: Which traits are missing, which accountability habits help, how should they handle feedback, and how can they build trust?</label>
+            <textarea id="chal-text" style="min-height:140px;" placeholder="Share your practical improvement plan for this new employee..."></textarea>
+          </div>
+          <div style="display:flex;gap:0.65rem;flex-wrap:wrap;align-items:center;">
+            <button type="button" id="chal-save" class="btn btn-primary btn-sm">Submit &amp; Save Response</button>
+            <button type="button" id="chal-fb-btn" class="btn btn-yellow btn-sm">Show Detailed Feedback</button>
+            <span id="chal-st" style="font-weight:700;font-size:0.86rem;color:var(--pr-green);"></span>
+          </div>
+
+          <div id="chal-feedback" class="pr-note pr-note--green" style="display:none;margin-top:1rem;">
+            <strong>Detailed Feedback:</strong>
+            <ul style="padding-left:1.15rem;margin:0.45rem 0 0;display:grid;gap:0.3rem;">
+              <li><strong>Missing Traits:</strong> Reliability (punctuality), Accountability (owning mistakes), Emotional Intelligence (calm response to feedback), Respect (not blaming teammates), Effective Communication (7 Cs), and Professional Appearance.</li>
+              <li><strong>Accountability Habits to Use:</strong> <em>Flag Risks Early</em>, <em>Share Progress</em>, <em>Clarify Commitments</em>, and <em>Model Calm Ownership</em>.</li>
+              <li><strong>Handling Feedback:</strong> Pause and breathe (<em>Respond, Don’t React</em>), practice active listening, thank the supervisor, and ask how to improve.</li>
+              <li><strong>Building Trust:</strong> Arrive on time consistently, communicate delays proactively, follow through on promises, and treat colleagues with dignity.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 14 THANK YOU CLOSING -->
+    <section class="pr-section pr-section--navy" style="text-align:center;padding:3.8rem 0;">
+      <div class="container">
+        <span class="pr-badge" style="margin-bottom:0.8rem;">SLIDE 14 &bull; COMPLETE</span>
+        <h2 style="font-size:clamp(2rem,4vw,3rem);color:var(--sq-yellow);margin-bottom:0.65rem;">THANK YOU!</h2>
+        <p style="max-width:620px;margin:0 auto 1.6rem;opacity:0.9;line-height:1.7;">
+          You have explored all 14 slides of <strong>Professionalism</strong> — from the meaning of trust and the 8 Core Characteristics to the 12 Habits of Accountability, 6 EI Practices, Appearance, and the 7 Cs of Effective Communication.
+        </p>
+        <div class="pr-nav-bar" style="justify-content:center;border-top-color:rgba(255,255,255,0.2);">
+          <a href="characteristics.html" class="btn btn-secondary">&larr; Review 8 Characteristics</a>
+          <a href="../index.html" class="btn btn-yellow">Return to SkillQuest Home &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="../js/shared.js"></script>
+  <script src="professionalism.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const store = window.ProfStore;
+      const st = store.load();
+      const traits = ['Competence', 'Reliability', 'Integrity & Ethics', 'Accountability', 'Respect', 'Emotional Intelligence', 'Professional Appearance', 'Effective Communication'];
+      const grid = document.getElementById('sa-grid');
+
+      traits.forEach((t) => {
+        const div = document.createElement('div'); div.className = 'pr-field';
+        const val = (st.assessmentScores && st.assessmentScores[t]) || 3;
+        div.innerHTML = `<label for="sa-${t}">${t}: <strong id="sav-${t}">${val} / 5</strong></label>
+          <input id="sa-${t}" type="range" min="1" max="5" value="${val}" style="padding:0;" />`;
+        grid.appendChild(div);
+        div.querySelector('input').addEventListener('input', (e) => {
+          document.getElementById(`sav-${t}`).textContent = `${e.target.value} / 5`;
+        });
+      });
+
+      document.getElementById('sa-save').addEventListener('click', () => {
+        const s = store.load(); s.assessmentScores = {};
+        traits.forEach((t) => { s.assessmentScores[t] = Number(document.getElementById(`sa-${t}`).value); });
+        store.save(s);
+        document.getElementById('sa-fb').textContent = '✓ Self-assessment saved in your browser!';
+      });
+
+      const ct = document.getElementById('chal-text');
+      ct.value = st.challengeText || '';
+      document.getElementById('chal-save').addEventListener('click', () => {
+        const s = store.load(); s.challengeText = ct.value.trim(); store.save(s);
+        document.getElementById('chal-st').textContent = '✓ Saved!';
+        setTimeout(() => document.getElementById('chal-st').textContent = '', 2200);
+      });
+      document.getElementById('chal-fb-btn').addEventListener('click', () => {
+        const f = document.getElementById('chal-feedback');
+        f.style.display = f.style.display === 'block' ? 'none' : 'block';
+      });
+    });
+  </script>
+</body>
+</html>

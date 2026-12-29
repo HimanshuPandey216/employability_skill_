@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E3A6D"/>
+      <stop offset="100%" stop-color="#0F2544"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE082"/>
+      <stop offset="100%" stop-color="#D98F00"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" rx="34" fill="url(#pbg)"/>
+  <circle cx="400" cy="295" r="195" fill="#FFC857" opacity="0.1"/>
+  <circle cx="400" cy="295" r="142" stroke="#FFC857" stroke-opacity="0.32" stroke-width="2" stroke-dasharray="8 8"/>
+
+  <!-- Central Handshake Shield -->
+  <path d="M400 120l112 42v98c0 78-48 138-112 168-64-30-112-90-112-168v-98l112-42z" fill="#183661" stroke="url(#gold)" stroke-width="6"/>
+  <!-- Stylized Handshake Arms -->
+  <path d="M312 268l56-28 32 22 32-22 56 28-24 44-40-18-24 22-24-22-40 18-24-44z" fill="url(#gold)"/>
+  <circle cx="400" cy="196" r="22" fill="#1FA8A0"/>
+  <path d="M390 196l7 7 14-14" stroke="#FFFFFF" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400" y="362" font-family="Poppins, sans-serif" font-size="18" font-weight="800" fill="#FFC857" text-anchor="middle" letter-spacing="2">TRUST &amp; ETHICS</text>
+
+  <!-- Floating Pills -->
+  <g>
+    <rect x="64" y="130" width="166" height="58" rx="16" fill="#FFFFFF" opacity="0.12" stroke="#FFC857" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="147" y="165" font-family="Poppins, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">8 Core Traits</text>
+  </g>
+  <g>
+    <rect x="570" y="130" width="166" height="58" rx="16" fill="#FFFFFF" opacity="0.12" stroke="#99F6E4" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="653" y="165" font-family="Poppins, sans-serif" font-size="15" font-weight="700" fill="#99F6E4" text-anchor="middle">12 Habits</text>
+  </g>
+  <g>
+    <rect x="58" y="405" width="176" height="58" rx="16" fill="#FFFFFF" opacity="0.12" stroke="#99F6E4" stroke-opacity="0.55" stroke-width="1.5"/>
+    <text x="146" y="440" font-family="Poppins, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle">6 EI Practices</text>
+  </g>
+  <g>
+    <rect x="566" y="405" width="176" height="58" rx="16" fill="#FFFFFF" opacity="0.12" stroke="#FFC857" stroke-opacity="0.45" stroke-width="1.5"/>
+    <text x="654" y="440" font-family="Poppins, sans-serif" font-size="15" font-weight="700" fill="#FFC857" text-anchor="middle">7 Cs Comm.</text>
+  </g>
+
+  <text x="400" y="535" font-family="Inter, sans-serif" font-size="17" font-weight="600" fill="#E2E8F0" text-anchor="middle">Respect &bull; Trust &bull; Accountability &bull; Success</text>
+</svg>
